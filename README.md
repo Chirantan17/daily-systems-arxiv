@@ -15,4 +15,4 @@
 ---
 *Updated automatically via GitHub Actions.*
 
-*Last checked: `2026-11-30`*
+*Last checked: `2026-12-01` (No new announcements or API busy)*
