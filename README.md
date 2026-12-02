@@ -1,18 +1,20 @@
-# 📚 Daily Distributed Systems & Security Papers
+# 📚 Daily Systems & Infrastructure Research Index
 
-> Automated daily tracker powered by GitHub Actions and the ArXiv API.
+> Automated multi-domain pipeline tracking recent ArXiv publications across 10 core systems & AI engineering domains.
 
-### Latest Update: `2026-11-30`
+### Master Index Sync: `2026-12-02 04:32 UTC`
 
-| Category | Paper Title | Summary |
+| Domain | Digest File | Status |
 | :--- | :--- | :--- |
-| `cs.DC` | [Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement Learning with Unimatch](http://arxiv.org/abs/2611.37869v1) | Reinforcement learning (RL) of LLMs computes each token's probability twice, once in rollout and once in the trainer, and expects ... |
-| `cs.CR` | [Monitoring Activations for Real-Time Detection of Cyber Misuse](http://arxiv.org/abs/2611.37857v1) | A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent ... |
-| `cs.LG` | [Learning Privately from Graphs: Privacy Amplification via Structured Subsampling](http://arxiv.org/abs/2611.37840v1) | Privacy-preserving machine learning on graphs is characterized by a unique privacy-utility trade-off: to make accurate predictions... |
-| `cs.DC` | [Exploration of Infinite Triangular and Hexagonal Grids by Synchronous Robots without Chirality](http://arxiv.org/abs/2611.37760v1) | We study exploration of infinite triangular and hexagonal grids by a swarm of anonymous robots equipped with a light that can take... |
-| `cs.PF` | [ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks](http://arxiv.org/abs/2611.37708v1) | Deciding how to deploy an LLM means predicting its throughput and latency under varying load. Benchmarking every candidate model o... |
-
+| **Distributed & Cluster Computing** | [`digests/distributed-systems.md`](digests/distributed-systems.md) | ✅ Active |
+| **Cryptography & Systems Security** | [`digests/security-crypto.md`](digests/security-crypto.md) | ✅ Active |
+| **Operating Systems & Architecture** | [`digests/operating-systems.md`](digests/operating-systems.md) | ✅ Active |
+| **Databases & Data Systems** | [`digests/databases-storage.md`](digests/databases-storage.md) | ✅ Active |
+| **Edge AI & Vector Retrieval** | [`digests/ai-systems.md`](digests/ai-systems.md) | ✅ Active |
+| **Computer Networks & Protocols** | [`digests/networking-protocols.md`](digests/networking-protocols.md) | ✅ Active |
+| **Compilers & Programming Languages** | [`digests/compilers-pl.md`](digests/compilers-pl.md) | ✅ Active |
+| **Software Engineering & Testing** | [`digests/software-engineering.md`](digests/software-engineering.md) | ✅ Active |
+| **Hardware Architecture & Accelerators** | [`digests/hardware-simd.md`](digests/hardware-simd.md) | ✅ Active |
+| **ML Systems & Optimization** | [`digests/machine-learning-sys.md`](digests/machine-learning-sys.md) | ✅ Active |
 ---
-*Updated automatically via GitHub Actions.*
-
-*Last checked: `2026-12-01` (No new announcements or API busy)*
+*Maintained via GitHub Actions CI pipeline • Last sync: `2026-12-02 04:32 UTC`*
