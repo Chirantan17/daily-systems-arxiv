@@ -2,9 +2,11 @@
 
 on:
   schedule:
-    # Runs twice daily at 03:40 UTC and 14:20 UTC for realistic activity spread
-    - cron: '40 3 * * *'
-    - cron: '20 14 * * *'
+    # 4 staggered runs per day (3-4 commits per run = 12-16 commits/day)
+    - cron: '17 2 * * *'
+    - cron: '43 7 * * *'
+    - cron: '11 13 * * *'
+    - cron: '52 18 * * *'
   workflow_dispatch:
 
 jobs:
@@ -26,15 +28,14 @@ jobs:
 
       - name: Sync Domain Digests (Modular Commits)
         run: |
-          TOPICS=("distributed-systems" "security-crypto" "operating-systems" "databases-storage" "ai-systems")
-          # Randomly pick 2 to 3 topics per run (4 to 6 commits per day across 2 runs)
+          TOPICS=("distributed-systems" "security-crypto" "operating-systems" "databases-storage" "ai-systems" "networking-protocols" "compilers-pl" "software-engineering" "hardware-simd" "machine-learning-sys")
           COUNT=$((RANDOM % 2 + 2))
           SELECTED=($(shuf -e "${TOPICS[@]}" -n $COUNT))
           
           for topic in "${SELECTED[@]}"; do
             python scripts/fetch_papers.py "$topic"
             git add "digests/${topic}.md"
-            git diff --quiet && git diff --staged --quiet || git commit -m "docs(${topic}): sync arxiv index for $(date +'%Y-%m-%d')"
+            git diff --quiet && git diff --staged --quiet || git commit -m "docs(${topic}): sync arxiv index ($(date -u +'%H:%M UTC'))"
             sleep 2
           done
 
@@ -42,5 +43,5 @@ jobs:
         run: |
           python scripts/fetch_papers.py index
           git add README.md
-          git diff --quiet && git diff --staged --quiet || git commit -m "ci(index): update master research directory for $(date +'%Y-%m-%d')"
+          git diff --quiet && git diff --staged --quiet || git commit -m "ci(index): refresh master directory ($(date -u +'%Y-%m-%d %H:%M UTC'))"
           git push

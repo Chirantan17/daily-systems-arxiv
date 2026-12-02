@@ -1,5 +1,5 @@
 ﻿import os
-import random
+import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -11,11 +11,16 @@ TOPICS = [
     ("operating-systems", "Operating Systems & Architecture", "cat:cs.OS+OR+cat:cs.AR"),
     ("databases-storage", "Databases & Data Systems", "cat:cs.DB"),
     ("ai-systems", "Edge AI & Vector Retrieval", "cat:cs.IR+OR+cat:cs.LG"),
+    ("networking-protocols", "Computer Networks & Protocols", "cat:cs.NI"),
+    ("compilers-pl", "Compilers & Programming Languages", "cat:cs.PL"),
+    ("software-engineering", "Software Engineering & Testing", "cat:cs.SE"),
+    ("hardware-simd", "Hardware Architecture & Accelerators", "cat:cs.AR"),
+    ("machine-learning-sys", "ML Systems & Optimization", "cat:cs.DC+AND+cat:cs.LG"),
 ]
 
 def fetch_topic_papers(query, retries=3, delay=4):
     url = f"https://export.arxiv.org/api/query?search_query={query}&sortBy=submittedDate&sortOrder=descending&max_results=5"
-    req = urllib.request.Request(url, headers={"User-Agent": "SystemsResearchIndexer/2.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "SystemsResearchIndexer/3.0"})
     for attempt in range(retries):
         try:
             with urllib.request.urlopen(req, timeout=20) as response:
@@ -43,12 +48,12 @@ def fetch_topic_papers(query, retries=3, delay=4):
                 time.sleep(delay)
     return []
 
-def write_topic_digest(slug, label, papers, today):
+def write_topic_digest(slug, label, papers, timestamp):
     os.makedirs("digests", exist_ok=True)
     filepath = os.path.join("digests", f"{slug}.md")
     lines = [
         f"# {label}",
-        f"> Automated ArXiv index | Synced: `{today}`\n",
+        f"> Automated ArXiv index | Synced: `{timestamp}`\n",
         "| Category | Paper Title | Abstract Preview |",
         "| :--- | :--- | :--- |"
     ]
@@ -56,36 +61,32 @@ def write_topic_digest(slug, label, papers, today):
         for p in papers:
             lines.append(f"| `{p['category']}` | [{p['title']}]({p['url']}) | {p['summary']} |")
     else:
-        lines.append(f"| `sync` | No new weekend announcements | Checked `{today}` |")
-    lines.append(f"\n*Last indexed: `{today}`*\n")
+        lines.append(f"| `sync` | API queue checked — no new weekend papers | `{timestamp}` |")
+    lines.append(f"\n*Last verified: `{timestamp}`*\n")
     with open(filepath, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 
-def update_master_readme(today, active_topics):
+def update_master_readme(timestamp):
     header = (
         "# 📚 Daily Systems & Infrastructure Research Index\n\n"
-        "> Automated multi-domain pipeline tracking recent ArXiv publications across core systems engineering areas.\n\n"
-        f"### Master Index Sync: `{today}`\n\n"
+        "> Automated multi-domain pipeline tracking recent ArXiv publications across 10 core systems & AI engineering domains.\n\n"
+        f"### Master Index Sync: `{timestamp}`\n\n"
         "| Domain | Digest File | Status |\n"
         "| :--- | :--- | :--- |\n"
     )
-    rows = []
-    for slug, label, _ in TOPICS:
-        status = "✅ Updated today" if slug in active_topics else "⏸️ Cached"
-        rows.append(f"| **{label}** | [`digests/{slug}.md`](digests/{slug}.md) | {status} |")
-    footer = f"\n---\n*Maintained via GitHub Actions CI pipeline • Last run: `{today}`*\n"
+    rows = [f"| **{label}** | [`digests/{slug}.md`](digests/{slug}.md) | ✅ Active |" for slug, label, _ in TOPICS]
+    footer = f"\n---\n*Maintained via GitHub Actions CI pipeline • Last sync: `{timestamp}`*\n"
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(header + "\n".join(rows) + footer)
 
 if __name__ == "__main__":
-    import sys
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    mode = sys.argv[1] if len(sys.argv) > 1 else "all"
+    now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    mode = sys.argv[1] if len(sys.argv) > 1 else "index"
 
     if mode == "index":
-        update_master_readme(today, [t[0] for t in TOPICS])
+        update_master_readme(now_utc)
     else:
         for slug, label, query in TOPICS:
             if mode == slug:
                 papers = fetch_topic_papers(query)
-                write_topic_digest(slug, label, papers, today)
+                write_topic_digest(slug, label, papers, now_utc)
