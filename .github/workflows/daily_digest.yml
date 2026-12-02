@@ -1,12 +1,14 @@
-﻿name: Daily ArXiv Digest
+﻿name: Daily Systems Research Pipeline
 
 on:
   schedule:
-    - cron: '15 4 * * *'
+    # Runs twice daily at 03:40 UTC and 14:20 UTC for realistic activity spread
+    - cron: '40 3 * * *'
+    - cron: '20 14 * * *'
   workflow_dispatch:
 
 jobs:
-  update-digest:
+  sync-research-domains:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -17,12 +19,28 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run ArXiv fetcher
-        run: python scripts/fetch_papers.py
-
-      - name: Commit and push changes
+      - name: Configure Git Identity
         run: |
           git config --global user.name "Chirantan Ghosh"
           git config --global user.email "chirantanghosh1745@gmail.com"
+
+      - name: Sync Domain Digests (Modular Commits)
+        run: |
+          TOPICS=("distributed-systems" "security-crypto" "operating-systems" "databases-storage" "ai-systems")
+          # Randomly pick 2 to 3 topics per run (4 to 6 commits per day across 2 runs)
+          COUNT=$((RANDOM % 2 + 2))
+          SELECTED=($(shuf -e "${TOPICS[@]}" -n $COUNT))
+          
+          for topic in "${SELECTED[@]}"; do
+            python scripts/fetch_papers.py "$topic"
+            git add "digests/${topic}.md"
+            git diff --quiet && git diff --staged --quiet || git commit -m "docs(${topic}): sync arxiv index for $(date +'%Y-%m-%d')"
+            sleep 2
+          done
+
+      - name: Update Master Index & Push
+        run: |
+          python scripts/fetch_papers.py index
           git add README.md
-          git diff --quiet && git diff --staged --quiet || (git commit -m "ci(digest): auto-update research digest for $(date +'%Y-%m-%d')" && git push)
+          git diff --quiet && git diff --staged --quiet || git commit -m "ci(index): update master research directory for $(date +'%Y-%m-%d')"
+          git push
