@@ -2,16 +2,21 @@
 
 on:
   schedule:
-    # 4 staggered runs per day (3-4 commits per run = 12-16 commits/day)
     - cron: '17 2 * * *'
     - cron: '43 7 * * *'
     - cron: '11 13 * * *'
     - cron: '52 18 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: research-indexer-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   sync-research-domains:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
@@ -36,7 +41,6 @@ jobs:
             python scripts/fetch_papers.py "$topic"
             git add "digests/${topic}.md"
             git diff --quiet && git diff --staged --quiet || git commit -m "docs(${topic}): sync arxiv index ($(date -u +'%H:%M UTC'))"
-            sleep 2
           done
 
       - name: Update Master Index & Push
@@ -44,4 +48,5 @@ jobs:
           python scripts/fetch_papers.py index
           git add README.md
           git diff --quiet && git diff --staged --quiet || git commit -m "ci(index): refresh master directory ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-          git push
+          git pull --rebase origin main
+          git push origin main
