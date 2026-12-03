@@ -1,5 +1,5 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-03 15:48 UTC`
+> Automated ArXiv index | Synced: `2026-12-03 20:00 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DB` | [A privacy-assessed synthetic cohort of longitudinal laboratory and diabetes-clinic histories: generation, fidelity, usefulness and limits](http://arxiv.org/abs/2612.03551v1) | Longitudinal laboratory and diabetes-clinic records from Iran are not available for independent research. We describe a synthetic cohor... |
 | `cs.DB` | [Supporting Time Series and Tabular Foundation Models in BigQuery](http://arxiv.org/abs/2612.03125v1) | Traditional database machine learning (DBMS-ML) systems rely on task-specific model training, which introduces operational complexity, ... |
 
-*Last verified: `2026-12-03 15:48 UTC`*
+*Last verified: `2026-12-03 20:00 UTC`*
