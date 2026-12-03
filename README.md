@@ -2,14 +2,14 @@
 
 > Automated multi-domain pipeline tracking recent ArXiv publications across 10 core systems & AI engineering domains.
 
-### Master Index Sync: `2026-12-03 09:26 UTC`
+### Master Index Sync: `2026-12-03 15:49 UTC`
 
 | Domain | Digest File | Status |
 | :--- | :--- | :--- |
 | **Distributed & Cluster Computing** | `digests/distributed-systems.md` | ⏳ Queued |
 | **Cryptography & Systems Security** | [`digests/security-crypto.md`](digests/security-crypto.md) | ✅ Active |
 | **Operating Systems & Architecture** | `digests/operating-systems.md` | ⏳ Queued |
-| **Databases & Data Systems** | `digests/databases-storage.md` | ⏳ Queued |
+| **Databases & Data Systems** | [`digests/databases-storage.md`](digests/databases-storage.md) | ✅ Active |
 | **Edge AI & Vector Retrieval** | [`digests/ai-systems.md`](digests/ai-systems.md) | ✅ Active |
 | **Computer Networks & Protocols** | [`digests/networking-protocols.md`](digests/networking-protocols.md) | ✅ Active |
 | **Compilers & Programming Languages** | [`digests/compilers-pl.md`](digests/compilers-pl.md) | ✅ Active |
@@ -17,4 +17,4 @@
 | **Hardware Architecture & Accelerators** | `digests/hardware-simd.md` | ⏳ Queued |
 | **ML Systems & Optimization** | [`digests/machine-learning-sys.md`](digests/machine-learning-sys.md) | ✅ Active |
 ---
-*Maintained via GitHub Actions CI pipeline • Last sync: `2026-12-03 09:26 UTC`*
+*Maintained via GitHub Actions CI pipeline • Last sync: `2026-12-03 15:49 UTC`*
