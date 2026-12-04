@@ -1,12 +1,12 @@
 # Compilers & Programming Languages
-> Automated ArXiv index | Synced: `2026-12-03 09:26 UTC`
+> Automated ArXiv index | Synced: `2026-12-04 16:24 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.PL` | [Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction](http://arxiv.org/abs/2612.04180v1) | E-graph extraction requires an acyclic program, yet equality saturation naturally introduces cycles. Existing extractors either enforce... |
-| `cs.PL` | [Evaluating Stack Switching in WebAssembly](http://arxiv.org/abs/2612.03634v1) | Compiling control-flow abstractions like light-weight threads, async/await, and generators to WebAssembly typically requires whole-prog... |
-| `cs.AR` | [svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA](http://arxiv.org/abs/2612.03431v1) | VLSI frontend flows parse the same chip five times across SystemVerilog, UPF, SDC, SystemRDL/IP-XACT, and SystemC. Disconnected tools m... |
-| `cs.PL` | [TensorRace: Verifying Data-Race Freedom of Modern GPU Kernels](http://arxiv.org/abs/2612.03145v1) | GPU kernels are the computational core of modern AI, yet a single data race can silently violate the integrity of training and inferenc... |
-| `cs.PL` | [A SymPL Program Logic for Geometric Numerical Integrators](http://arxiv.org/abs/2612.02781v1) | Geometric numerical integrators are key algorithms for simulating differential equations and are used routinely across science and engi... |
+| `cs.PL` | [Tracepiler: Reasoning Traces as Programs: A Language and Checked Verdicts for Natural-Language Reasoning](http://arxiv.org/abs/2612.05963v1) | Language models now write out their reasoning, and people act on it. Yet a right answer can rest on a step that is false, or on one tha... |
+| `cs.PL` | [Semantically Descriptive Similarity](http://arxiv.org/abs/2612.05851v1) | Program equivalence is a notoriously undecidable problem, consequently, all approaches to determining whether two programs are equivale... |
+| `cs.LO` | [Towards Formalizing the Semantics of Lifting Argument Frames When Evaluating Remora Expressions](http://arxiv.org/abs/2612.05775v1) | Based on APL, Remora is a rank-polymorphic language designed to simplify the task of writing efficient, GPU-aware code. As such, it avo... |
+| `cs.LO` | [Verifying RustCrypto's Fixsliced AES-128 in ACL2: An Aeneas Backend and an Executable MIR Semantics](http://arxiv.org/abs/2612.05755v1) | Aeneas translates safe Rust programs into pure functional code by symbolically resolving borrows, with existing backends for F*, Rocq, ... |
+| `cs.PL` | [Erlang in ACL2: A Continuation-Passing Style Evaluator](http://arxiv.org/abs/2612.05751v1) | We present an evaluator in ACL2 for Erlang, a functional language for concurrent programming. The evaluator is written in two parts: an... |
 
-*Last verified: `2026-12-03 09:26 UTC`*
+*Last verified: `2026-12-04 16:24 UTC`*
