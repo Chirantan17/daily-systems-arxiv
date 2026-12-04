@@ -1,12 +1,12 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-04 03:15 UTC`
+> Automated ArXiv index | Synced: `2026-12-04 21:27 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DC` | [ScaleWeave: Unified 2D Scaling for Large Model Training in Scale-up Domains](http://arxiv.org/abs/2612.04762v1) | Scale-up domains are emerging as a promising foundation for large model development, as they interconnect tens to hundreds of GPUs thro... |
-| `cs.NI` | [Dynamic Cell Sizing Beyond Load: Deadline Pressure for Heterogeneous 6G Traffic](http://arxiv.org/abs/2612.04586v1) | Dynamic cell sizing (DCS) adapts cell coverage to changing network conditions, but traditional load-based control may not effectively c... |
-| `cs.NI` | [In-Network PTP: Offloading IEEE-1588 to SmartNIC for Heterogeneous Cloud Environments](http://arxiv.org/abs/2612.04149v1) | Precise time synchronization is critical for dis- tributed cloud systems and data center applications, yet re- mains challenging in het... |
-| `cs.NI` | [Feed the Hungriest Robot First, but Not All at Once: De-synchronising Uploads for Robot Fleets Sharing Wi-Fi and an Edge GPU](http://arxiv.org/abs/2612.03963v1) | Robot fleets that share an edge GPU must coordinate observation uploads with batched inference and buffered action execution. GPU batch... |
-| `cs.NI` | [A Systematization of Synthetic Network Data Augmentation](http://arxiv.org/abs/2612.03911v1) | The scarcity of high-quality labeled data has significantly challenged the training of robust models for networking applications, such ... |
+| `cs.NI` | [A Model-Guided Testing of Client-Side DNS Resource Record Handling](http://arxiv.org/abs/2612.06221v1) | The Domain Name System (DNS) is rapidly evolving with new features such as SVCB/HTTPS resource records, Encrypted Client Hello (ECH), a... |
+| `cs.NI` | [Unified Remote Lifecycle Management of Kernel-Level Network Programs](http://arxiv.org/abs/2612.05843v1) | Extended Berkeley Packet Filter (eBPF) programs are increasingly used for networking, observability, and security in cloud systems, but... |
+| `cs.CR` | [A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange](http://arxiv.org/abs/2612.05462v1) | Organisations migrating to post-quantum cryptography use TLS scanners to check whether their servers negotiate hybrid or post-quantum k... |
+| `cs.CR` | [NASReplayLab: An Experimental Analysis of Downlink NAS Replay Protection in the srsRAN 4G UE](http://arxiv.org/abs/2612.05449v1) | Once NAS security is active, LTE signalling between a device (UE) and the Mobility Management Entity (MME) is integrity protected, and ... |
+| `cs.DC` | [Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix](http://arxiv.org/abs/2612.05370v1) | KV cache management is critical for efficient LLM serving, enabling computational reduction and request-level reuse in autoregressive d... |
 
-*Last verified: `2026-12-04 03:15 UTC`*
+*Last verified: `2026-12-04 21:27 UTC`*
