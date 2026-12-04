@@ -1,5 +1,5 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-03 20:00 UTC`
+> Automated ArXiv index | Synced: `2026-12-04 03:15 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DC` | [An Obstruction-Free Implementation of test-and-set from Registers with Constant Solo Step Complexity](http://arxiv.org/abs/2612.04240v1) | Determining the expected step complexity of Leader Election and test-and-set from read/write registers against a strong adversary is on... |
 | `cs.DC` | [Composable Content-Oblivious Leader Election on Eulerian Graphs](http://arxiv.org/abs/2612.04090v1) | In content-oblivious computation, nodes communicate over an asynchronous network by sending pulses, i.e., messages without content. Des... |
 
-*Last verified: `2026-12-03 20:00 UTC`*
+*Last verified: `2026-12-04 03:15 UTC`*
