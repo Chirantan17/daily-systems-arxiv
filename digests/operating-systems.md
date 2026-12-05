@@ -1,5 +1,5 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-04 16:24 UTC`
+> Automated ArXiv index | Synced: `2026-12-05 10:47 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.AR` | [SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization](http://arxiv.org/abs/2612.05716v1) | To improve GPU utilization, modern large language model (LLM) serving systems leverage hybrid batching and chunked prefill techniques t... |
 | `cs.AR` | [Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls](http://arxiv.org/abs/2612.05714v1) | On-device large language model (LLM) inference on heterogeneous edge systems-on-chip (SoCs) can improve privacy, latency, and energy ef... |
 
-*Last verified: `2026-12-04 16:24 UTC`*
+*Last verified: `2026-12-05 10:47 UTC`*
