@@ -1,5 +1,5 @@
 # ML Systems & Optimization
-> Automated ArXiv index | Synced: `2026-12-05 10:47 UTC`
+> Automated ArXiv index | Synced: `2026-12-05 21:15 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DC` | [Strassen-Winograd Matrix Multiplies and Apple Silicon: Two Fast Things That Go Fast Together](http://arxiv.org/abs/2612.03052v1) | Matrix multiplication accounts for 84--94% of prompt-processing (prefill) runtime in local large language model (LLM) serving on Apple ... |
 | `cs.LG` | [Multi-Signal Internal-State Online Quality Monitoring for LLM Serving](http://arxiv.org/abs/2612.03021v1) | Internal-state probes can flag hallucinations, unsafe outputs, and prompt injections while an LLM is still generating, at a fraction of... |
 
-*Last verified: `2026-12-05 10:47 UTC`*
+*Last verified: `2026-12-05 21:15 UTC`*
