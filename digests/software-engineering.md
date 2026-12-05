@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-03 09:26 UTC`
+> Automated ArXiv index | Synced: `2026-12-05 16:35 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.SE` | [ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions](http://arxiv.org/abs/2612.04314v1) | We present ClarifySDK, a benchmark and development kit for developing and evaluating coding assistants that detect and clarify defectiv... |
-| `cs.SE` | [When Structure Hurts and Meaning Helps: Auditing the Gemma 4 Code Graph for Bug Localization](http://arxiv.org/abs/2612.04270v1) | The Gemma 4 Developer Agent competition ships a code graph and 256-dimensional node embeddings for every task, together with three agen... |
-| `cs.SE` | [Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System](http://arxiv.org/abs/2612.04234v1) | AI coding agents can produce code that passes tests but still contains defects found during human testing. We examine these defects in ... |
-| `cs.AI` | [Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use](http://arxiv.org/abs/2612.04217v1) | We consider a personal assistant agent that works on the same computer as its user. A request states only part of what the user means. ... |
-| `cs.CR` | [Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services](http://arxiv.org/abs/2612.04147v1) | Blockchain-based services rely on oracles to incorporate external information into on-chain execution. While the literature has mainly ... |
+| `cs.SE` | [Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs](http://arxiv.org/abs/2612.06203v1) | Large Language Models (LLMs) have recently shown promise for automating requirements-test (RT) trace generation, a task that supports s... |
+| `cs.SE` | [Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations](http://arxiv.org/abs/2612.06202v1) | Code migrations recur as platforms, dependencies, and architectural requirements change, and they are costly in legacy code. When each ... |
+| `cs.AI` | [Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests](http://arxiv.org/abs/2612.06172v1) | AI coding agents now open millions of pull requests (PRs) on GitHub, and their descriptions often contain emoji. If each agent uses emo... |
+| `cs.CR` | [PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?](http://arxiv.org/abs/2612.06106v1) | Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC). Migration requires changes to how soft... |
+| `cs.SE` | [Not Affected, Says Who? An Empirical Study of the Transparency and Verifiability of Vulnerability Exploitability eXchange (VEX) Claims](http://arxiv.org/abs/2612.06042v1) | Context: Software suppliers publish Vulnerability Exploitability eXchange (VEX) documents: machine-readable software artifacts that tel... |
 
-*Last verified: `2026-12-03 09:26 UTC`*
+*Last verified: `2026-12-05 16:35 UTC`*
