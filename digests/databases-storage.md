@@ -1,12 +1,12 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-03 20:00 UTC`
+> Automated ArXiv index | Synced: `2026-12-05 21:15 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DB` | [Benchmarking Topological Queries in Pangenome Graphs](http://arxiv.org/abs/2612.04185v1) | Pangenome graphs represent the complete genomes of multiple individuals as annotated graphs. Their nodes represent nucleotide (A, C, G,... |
-| `cs.DB` | [MergePipe: A Budget-Aware Data Management System for Scalable LLM Merging](http://arxiv.org/abs/2612.04074v1) | Large language model (LLM) merging has become a key technique in modern LLM development pipelines, enabling the integration of multiple... |
-| `cs.DB` | [VISTA: Verifiable Index Synthesis for Trusted ANN](http://arxiv.org/abs/2612.03847v1) | Zero-knowledge (ZK) proofs can be used by a vector-search service to verify approximate nearest-neighbor (ANN) search over a committed ... |
-| `cs.DB` | [A privacy-assessed synthetic cohort of longitudinal laboratory and diabetes-clinic histories: generation, fidelity, usefulness and limits](http://arxiv.org/abs/2612.03551v1) | Longitudinal laboratory and diabetes-clinic records from Iran are not available for independent research. We describe a synthetic cohor... |
-| `cs.DB` | [Supporting Time Series and Tabular Foundation Models in BigQuery](http://arxiv.org/abs/2612.03125v1) | Traditional database machine learning (DBMS-ML) systems rely on task-specific model training, which introduces operational complexity, ... |
+| `cs.DB` | [E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search](http://arxiv.org/abs/2612.06162v1) | Vector quantization is widely used in vector search systems to reduce storage and computation costs by encoding high-dimensional vector... |
+| `cs.DB` | [Resource Utilisation and Optimization for Sustainable Computing](http://arxiv.org/abs/2612.06143v1) | Scientific, smart city, and modern IoT applications continuously generate enormous amounts of heterogeneous data at high velocity. For ... |
+| `cs.CR` | [SPHENE: Rethinking Oblivious ANN Indexes with Differential Privacy](http://arxiv.org/abs/2612.05609v1) | Outsourcing large, sensitive vector datasets to the cloud is a common deployment model for approximate nearest-neighbor (ANN) search. E... |
+| `cs.DC` | [Toward an Adaptive Optimizer for Generative Inference with Large Language Models](http://arxiv.org/abs/2612.05420v1) | LLM inference systems expose a growing set of optimizations for memory, compute, scheduling, and execution, making it increasingly diff... |
+| `cs.DB` | [SemMV: Materialized Views for Semantic Query Processing over Evolving Data](http://arxiv.org/abs/2612.05260v1) | Semantic query processing extends databases with semantic predicates evaluated by large language models (LLMs). Since LLM inference dom... |
 
-*Last verified: `2026-12-03 20:00 UTC`*
+*Last verified: `2026-12-05 21:15 UTC`*
