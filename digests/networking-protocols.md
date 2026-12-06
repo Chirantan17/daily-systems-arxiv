@@ -1,5 +1,5 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-05 01:26 UTC`
+> Automated ArXiv index | Synced: `2026-12-06 16:35 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.CR` | [NASReplayLab: An Experimental Analysis of Downlink NAS Replay Protection in the srsRAN 4G UE](http://arxiv.org/abs/2612.05449v1) | Once NAS security is active, LTE signalling between a device (UE) and the Mobility Management Entity (MME) is integrity protected, and ... |
 | `cs.DC` | [Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix](http://arxiv.org/abs/2612.05370v1) | KV cache management is critical for efficient LLM serving, enabling computational reduction and request-level reuse in autoregressive d... |
 
-*Last verified: `2026-12-05 01:26 UTC`*
+*Last verified: `2026-12-06 16:35 UTC`*
