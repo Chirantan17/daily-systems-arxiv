@@ -1,5 +1,5 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-06 10:27 UTC`
+> Automated ArXiv index | Synced: `2026-12-06 21:15 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DC` | [Toward an Adaptive Optimizer for Generative Inference with Large Language Models](http://arxiv.org/abs/2612.05420v1) | LLM inference systems expose a growing set of optimizations for memory, compute, scheduling, and execution, making it increasingly diff... |
 | `cs.DB` | [SemMV: Materialized Views for Semantic Query Processing over Evolving Data](http://arxiv.org/abs/2612.05260v1) | Semantic query processing extends databases with semantic predicates evaluated by large language models (LLMs). Since LLM inference dom... |
 
-*Last verified: `2026-12-06 10:27 UTC`*
+*Last verified: `2026-12-06 21:15 UTC`*
