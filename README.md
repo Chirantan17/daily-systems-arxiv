@@ -2,7 +2,7 @@
 
 > Automated multi-domain pipeline tracking recent ArXiv publications across 10 core systems & AI engineering domains.
 
-### Master Index Sync: `2026-12-06 00:39 UTC`
+### Master Index Sync: `2026-12-06 10:27 UTC`
 
 | Domain | Digest File | Status |
 | :--- | :--- | :--- |
@@ -17,4 +17,4 @@
 | **Hardware Architecture & Accelerators** | [`digests/hardware-simd.md`](digests/hardware-simd.md) | ✅ Active |
 | **ML Systems & Optimization** | [`digests/machine-learning-sys.md`](digests/machine-learning-sys.md) | ✅ Active |
 ---
-*Maintained via GitHub Actions CI pipeline • Last sync: `2026-12-06 00:39 UTC`*
+*Maintained via GitHub Actions CI pipeline • Last sync: `2026-12-06 10:27 UTC`*
