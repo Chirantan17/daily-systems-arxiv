@@ -1,5 +1,5 @@
 # Compilers & Programming Languages
-> Automated ArXiv index | Synced: `2026-12-05 16:35 UTC`
+> Automated ArXiv index | Synced: `2026-12-06 16:35 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.LO` | [Verifying RustCrypto's Fixsliced AES-128 in ACL2: An Aeneas Backend and an Executable MIR Semantics](http://arxiv.org/abs/2612.05755v1) | Aeneas translates safe Rust programs into pure functional code by symbolically resolving borrows, with existing backends for F*, Rocq, ... |
 | `cs.PL` | [Erlang in ACL2: A Continuation-Passing Style Evaluator](http://arxiv.org/abs/2612.05751v1) | We present an evaluator in ACL2 for Erlang, a functional language for concurrent programming. The evaluator is written in two parts: an... |
 
-*Last verified: `2026-12-05 16:35 UTC`*
+*Last verified: `2026-12-06 16:35 UTC`*
