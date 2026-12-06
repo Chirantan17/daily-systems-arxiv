@@ -1,12 +1,12 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-03 15:49 UTC`
+> Automated ArXiv index | Synced: `2026-12-06 00:38 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CR` | [Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface](http://arxiv.org/abs/2612.04309v1) | Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment state... |
-| `cs.CR` | [Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services](http://arxiv.org/abs/2612.04147v1) | Blockchain-based services rely on oracles to incorporate external information into on-chain execution. While the literature has mainly ... |
-| `cs.CV` | [Behavioral Hijacking of World Models](http://arxiv.org/abs/2612.04135v1) | Video-generative world models have demonstrated remarkable capabilities in synthesizing realistic and physically plausible videos. Yet ... |
-| `cs.CR` | [Partial Parameter Recovery from Gemma-Style Architectures via Black-Box Queries: Identifiability and Limits](http://arxiv.org/abs/2612.04026v1) | Open-weight models increasingly power proprietary AI services whose weights remain confidential behind inference APIs. Even under stric... |
-| `cs.CR` | [Computational Bernoulli Smoothing and Worst-Case Errors in LPN Reductions](http://arxiv.org/abs/2612.04023v1) | Learning Parity with Noise (LPN) is a central problem in modern post-quantum cryptography. Recently, Aggarwal et al. (TCC 2026) propose... |
+| `cs.CR` | [Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking](http://arxiv.org/abs/2612.06234v1) | Grover's algorithm is widely regarded as a significant threat to password security because it reduces the complexity of unstructured se... |
+| `quant-ph` | [Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem](http://arxiv.org/abs/2612.06198v1) | We prove that public-key encryption (PKE) with classical keys cannot exist in the quantum-accessible random oracle model (QROM), even w... |
+| `cs.CR` | [Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents](http://arxiv.org/abs/2612.06137v1) | Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict ge... |
+| `cs.CR` | [Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs](http://arxiv.org/abs/2612.06132v1) | GPUs have emerged as the preferred platform for FHE acceleration. However, modern GPU architectures differ in memory bandwidth, arithme... |
+| `cs.CR` | [PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?](http://arxiv.org/abs/2612.06106v1) | Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC). Migration requires changes to how soft... |
 
-*Last verified: `2026-12-03 15:49 UTC`*
+*Last verified: `2026-12-06 00:38 UTC`*
