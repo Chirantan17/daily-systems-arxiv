@@ -1,5 +1,5 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-05 16:35 UTC`
+> Automated ArXiv index | Synced: `2026-12-06 21:14 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.CR` | [PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?](http://arxiv.org/abs/2612.06106v1) | Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC). Migration requires changes to how soft... |
 | `cs.SE` | [Not Affected, Says Who? An Empirical Study of the Transparency and Verifiability of Vulnerability Exploitability eXchange (VEX) Claims](http://arxiv.org/abs/2612.06042v1) | Context: Software suppliers publish Vulnerability Exploitability eXchange (VEX) documents: machine-readable software artifacts that tel... |
 
-*Last verified: `2026-12-05 16:35 UTC`*
+*Last verified: `2026-12-06 21:14 UTC`*
