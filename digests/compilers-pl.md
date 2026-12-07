@@ -1,12 +1,12 @@
 # Compilers & Programming Languages
-> Automated ArXiv index | Synced: `2026-12-07 00:44 UTC`
+> Automated ArXiv index | Synced: `2026-12-07 20:59 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.PL` | [Tracepiler: Reasoning Traces as Programs: A Language and Checked Verdicts for Natural-Language Reasoning](http://arxiv.org/abs/2612.05963v1) | Language models now write out their reasoning, and people act on it. Yet a right answer can rest on a step that is false, or on one tha... |
-| `cs.PL` | [Semantically Descriptive Similarity](http://arxiv.org/abs/2612.05851v1) | Program equivalence is a notoriously undecidable problem, consequently, all approaches to determining whether two programs are equivale... |
-| `cs.LO` | [Towards Formalizing the Semantics of Lifting Argument Frames When Evaluating Remora Expressions](http://arxiv.org/abs/2612.05775v1) | Based on APL, Remora is a rank-polymorphic language designed to simplify the task of writing efficient, GPU-aware code. As such, it avo... |
-| `cs.LO` | [Verifying RustCrypto's Fixsliced AES-128 in ACL2: An Aeneas Backend and an Executable MIR Semantics](http://arxiv.org/abs/2612.05755v1) | Aeneas translates safe Rust programs into pure functional code by symbolically resolving borrows, with existing backends for F*, Rocq, ... |
-| `cs.PL` | [Erlang in ACL2: A Continuation-Passing Style Evaluator](http://arxiv.org/abs/2612.05751v1) | We present an evaluator in ACL2 for Erlang, a functional language for concurrent programming. The evaluator is written in two parts: an... |
+| `cs.LO` | [Cover semantics beyond distributivity](http://arxiv.org/abs/2612.07785v1) | Cover semantics is an approach to modelling non-classical logics, pioneered by Goldblatt, that can be understood as a generalisation of... |
+| `cs.PL` | [Making Separation Logic Verification Scale: Strategies and Lessons from a Large-Scale Case Study](http://arxiv.org/abs/2612.07538v1) | SMT-based verifiers make it possible to verify complex properties of real-world code with a high degree of automation. This automation ... |
+| `cs.PL` | [Verified Compilation Modulo Custom Type and Function Implementations](http://arxiv.org/abs/2612.07505v1) | In order to be run, programs verified in an interactive theorem prover are often extracted to an executable language. Existing verified... |
+| `cs.PL` | [A Probability-Based Static Analysis to Lower Overhead in Floating-Point Exception Detection in NVIDIA GPUs](http://arxiv.org/abs/2612.06994v1) | Floating-point exceptions, including NaN, infinity, and division by zero, present significant challenges to GPU-accelerated programs. T... |
+| `cs.CR` | [HyperCryptis: A Separation Logic for Indistinguishability in the Dolev-Yao Model](http://arxiv.org/abs/2612.06558v1) | Cryptographic protocol verification in the symbolic model in the style of Dolev and Yao has been widely successful in verifying the sec... |
 
-*Last verified: `2026-12-07 00:44 UTC`*
+*Last verified: `2026-12-07 20:59 UTC`*
