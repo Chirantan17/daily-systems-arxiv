@@ -1,5 +1,5 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-06 00:38 UTC`
+> Automated ArXiv index | Synced: `2026-12-07 00:43 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `quant-ph` | [Low-entanglement tensor-network reservoir computing with memory provided by width](http://arxiv.org/abs/2612.06309v1) | We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its ow... |
 | `quant-ph` | [Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information](http://arxiv.org/abs/2612.06305v1) | We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different... |
 
-*Last verified: `2026-12-06 00:38 UTC`*
+*Last verified: `2026-12-07 00:43 UTC`*
