@@ -1,5 +1,5 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-08 13:18 UTC`
+> Automated ArXiv index | Synced: `2026-12-08 19:45 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.CR` | [Obfuscation as the Next Stage of Prompt Injections](http://arxiv.org/abs/2612.11588v1) | Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does. Malware started out the sa... |
 | `cs.AR` | [End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference](http://arxiv.org/abs/2612.11503v1) | Zero-knowledge proofs (ZKPs) enable verifiable inference without revealing private model weights, but generating proofs remains orders ... |
 
-*Last verified: `2026-12-08 13:18 UTC`*
+*Last verified: `2026-12-08 19:45 UTC`*
