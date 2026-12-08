@@ -1,5 +1,5 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-08 13:18 UTC`
+> Automated ArXiv index | Synced: `2026-12-08 19:45 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DC` | [A Space and Time Optimal Population Protocol for $O(Δ)$-Colouring Graphs](http://arxiv.org/abs/2612.11611v1) | We consider graphical population protocols for properly colouring the nodes of a graph with $n$ nodes and $m$ edges. For any graph with... |
 | `cs.DC` | [TriBIT: Triangle Counting Using Binary Tensor Core Operations](http://arxiv.org/abs/2612.11591v1) | The graph Triangle Counting (TC) problem appears frequently in scientific computing domains such as large-scale graph processing, bioin... |
 
-*Last verified: `2026-12-08 13:18 UTC`*
+*Last verified: `2026-12-08 19:45 UTC`*
