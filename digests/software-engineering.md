@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-07 20:59 UTC`
+> Automated ArXiv index | Synced: `2026-12-08 06:17 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.SE` | [Generate First, Fix Together: A Future for Open Source? Insights from Mining the Agentic Development of ArtCraft](http://arxiv.org/abs/2612.07731v1) | ArtCraft is an open-source project in which a small core team used coding agents to build replicas of widely used commercial applicatio... |
-| `cs.SE` | [Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models](http://arxiv.org/abs/2612.07680v1) | Rollback-capable diffusion language models (DLMs) can retract and correct erroneous tokens. However, rolling back a single token can ch... |
-| `cs.SE` | [DriftKaller: Drift-Aware PoC Migration to Downstream Linux Kernels](http://arxiv.org/abs/2612.07666v1) | Downstream Linux kernels inherit upstream vulnerabilities. Verifying their triggerability requires migrating proof-of-concept (PoC) pro... |
-| `cs.CR` | ["The Secret Is in the Sauce": Partitioning Agent Skills to Protect Core Logic](http://arxiv.org/abs/2612.07652v1) | Agent Skills enable large language model (LLM) agents to reuse domain expertise, but distributing Skills exposes proprietary logic, whi... |
-| `cs.SE` | [Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents](http://arxiv.org/abs/2612.07624v1) | Coding agents open many pull requests (PRs), and some redo work that is already open, costing maintainers a needless review. Jinx is an... |
+| `cs.AI` | [OAK-Forge: Measuring and Mitigating Verdict Errors in AI-Infrastructure Agents](http://arxiv.org/abs/2612.09760v1) | AI-infrastructure agents that tune GPU kernels or quantize models rely on automated verdicts to promote and deliver candidates, yet har... |
+| `cs.SE` | [Scenarios as Modelling Unit for Grammar-Constrained Model Generation with Large Language Models](http://arxiv.org/abs/2612.09756v1) | Large language models (LLMs) are increasingly used to turn textual descriptions into models (process models, domain models, state machi... |
+| `cs.LG` | [Splice Editor: Co-Designing Inference and Training for Agents That Write Code in Edits](http://arxiv.org/abs/2612.09699v1) | Long-horizon coding agents spend much of a run writing files, and every edit is two jobs: change what was asked, and reproduce the rest... |
+| `cs.AR` | [Hardware-to-Software Interface Tutorial for Processing In Memory](http://arxiv.org/abs/2612.09519v1) | A memory array can return the correct dot product while an application reads the wrong output row or uses a result before it is ready. ... |
+| `cs.AR` | [HarnessArch: An Agentic Framework for Requirement-driven Architecture Design and Exploration](http://arxiv.org/abs/2612.09503v1) | Architecture design space exploration (DSE) typically assumes that experts have already selected an architecture through its simulator ... |
 
-*Last verified: `2026-12-07 20:59 UTC`*
+*Last verified: `2026-12-08 06:17 UTC`*
