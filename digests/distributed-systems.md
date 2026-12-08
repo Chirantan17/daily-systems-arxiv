@@ -1,12 +1,12 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-08 06:17 UTC`
+> Automated ArXiv index | Synced: `2026-12-08 13:18 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DC` | [PYRAMID: Progressive DPU-Offloaded Combinatorial Optimization on Dynamic Graphs](http://arxiv.org/abs/2612.10344v1) | Combinatorial optimization problems on dynamic graphs, such as Maximal Independent Set (M), Graph Coloring (GC), and Maximal Matching (... |
-| `physics.optics` | [How Mixture-of-Experts (MoE) Workloads Shape Reconfiguration Timing in Optical Interconnects](http://arxiv.org/abs/2612.10301v1) | Mixture-of-experts models dispatch token activations to selected experts across accelerators and combine their outputs. Optical circuit... |
-| `cs.DC` | [GPU-Initiated CPU Expert Offload on Intel GPUs: Device-Side Hand-off Pitfalls and the Exposed CPU Step](http://arxiv.org/abs/2612.10247v1) | Hybrid CPU-GPU inference serves a Mixture-of-Experts (MoE) model that does not fit in GPU memory by computing some experts on the host ... |
-| `cs.DC` | [Beyond GPU memory at in-core speed: streaming PDE solvers from near-node flash](http://arxiv.org/abs/2612.10012v1) | Large time-advanced PDE simulations on GPU devices are often limited by the device memory. On El Capitan-class systems, each CPU-GPU de... |
-| `cs.DC` | [Multiplying Boolean Matrices on the GPU with Bicliques](http://arxiv.org/abs/2612.09930v1) | In a large graph, many vertices often point to the same neighbours. These vertices and their common neighbours form a biclique, which c... |
+| `cs.DC` | [StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU and Read-Back Limits](http://arxiv.org/abs/2612.11707v1) | CPU-GPU superchips such as GH200 and GB200 connect the GPU to up to 480 GB of LPDDR5X through NVLink-C2C at 450 GB/s per direction, so ... |
+| `cs.DC` | [FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access](http://arxiv.org/abs/2612.11697v1) | Concurrent programming is central to modern language ecosystems, including Java, C++, Rust, and Go. Multi-producer multi-consumer (MPMC... |
+| `cs.DC` | [Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill](http://arxiv.org/abs/2612.11674v1) | In agentic LLM serving, most prefills append new tokens to a long, mostly cached context. Sparse attention bounds the work per query, a... |
+| `cs.DC` | [A Space and Time Optimal Population Protocol for $O(Δ)$-Colouring Graphs](http://arxiv.org/abs/2612.11611v1) | We consider graphical population protocols for properly colouring the nodes of a graph with $n$ nodes and $m$ edges. For any graph with... |
+| `cs.DC` | [TriBIT: Triangle Counting Using Binary Tensor Core Operations](http://arxiv.org/abs/2612.11591v1) | The graph Triangle Counting (TC) problem appears frequently in scientific computing domains such as large-scale graph processing, bioin... |
 
-*Last verified: `2026-12-08 06:17 UTC`*
+*Last verified: `2026-12-08 13:18 UTC`*
