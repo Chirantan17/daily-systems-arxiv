@@ -1,12 +1,12 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-05 21:15 UTC`
+> Automated ArXiv index | Synced: `2026-12-08 06:17 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.GR` | [Automatic Data Parallel Rendering using ANARI Auto-Splitting](http://arxiv.org/abs/2612.06267v1) | One of the dominant challenges in sci-vis rendering is the size of data, in particular so when rendering is supposed to be done on GPUs... |
-| `cs.DC` | [Pegasus: Probabilistic Performance Guarantees for On-Demand Provisioning of Service Compositions](http://arxiv.org/abs/2612.06197v1) | Service providers commonly need to bound performance goals, such as the probability that tail latency will stay below a threshold. Such... |
-| `cs.AI` | [Scaling Neural Network Verification with Distributed $αβ$-CROWN](http://arxiv.org/abs/2612.06067v1) | Neural network verification provides formal guarantees on model behavior, yet hard verification problems still take hours to days becau... |
-| `cs.DC` | [XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](http://arxiv.org/abs/2612.05921v1) | Native sparse attention reduces per-step computation and KV reads, yet still retains the full KV history, exhausting GPU HBM before lon... |
-| `cs.DC` | [Offloading Scientific Workflow Jobs Across Multi-Cluster Environments via Prediction-Based Makespan Simulation](http://arxiv.org/abs/2612.05917v1) | Scientific workflows require substantial computa- tional resources, while scientists expect their results to be avail- able in short tu... |
+| `cs.DC` | [PYRAMID: Progressive DPU-Offloaded Combinatorial Optimization on Dynamic Graphs](http://arxiv.org/abs/2612.10344v1) | Combinatorial optimization problems on dynamic graphs, such as Maximal Independent Set (M), Graph Coloring (GC), and Maximal Matching (... |
+| `physics.optics` | [How Mixture-of-Experts (MoE) Workloads Shape Reconfiguration Timing in Optical Interconnects](http://arxiv.org/abs/2612.10301v1) | Mixture-of-experts models dispatch token activations to selected experts across accelerators and combine their outputs. Optical circuit... |
+| `cs.DC` | [GPU-Initiated CPU Expert Offload on Intel GPUs: Device-Side Hand-off Pitfalls and the Exposed CPU Step](http://arxiv.org/abs/2612.10247v1) | Hybrid CPU-GPU inference serves a Mixture-of-Experts (MoE) model that does not fit in GPU memory by computing some experts on the host ... |
+| `cs.DC` | [Beyond GPU memory at in-core speed: streaming PDE solvers from near-node flash](http://arxiv.org/abs/2612.10012v1) | Large time-advanced PDE simulations on GPU devices are often limited by the device memory. On El Capitan-class systems, each CPU-GPU de... |
+| `cs.DC` | [Multiplying Boolean Matrices on the GPU with Bicliques](http://arxiv.org/abs/2612.09930v1) | In a large graph, many vertices often point to the same neighbours. These vertices and their common neighbours form a biclique, which c... |
 
-*Last verified: `2026-12-05 21:15 UTC`*
+*Last verified: `2026-12-08 06:17 UTC`*
