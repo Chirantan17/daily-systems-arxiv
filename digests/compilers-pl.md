@@ -1,5 +1,5 @@
 # Compilers & Programming Languages
-> Automated ArXiv index | Synced: `2026-12-07 20:59 UTC`
+> Automated ArXiv index | Synced: `2026-12-08 02:55 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.PL` | [A Probability-Based Static Analysis to Lower Overhead in Floating-Point Exception Detection in NVIDIA GPUs](http://arxiv.org/abs/2612.06994v1) | Floating-point exceptions, including NaN, infinity, and division by zero, present significant challenges to GPU-accelerated programs. T... |
 | `cs.CR` | [HyperCryptis: A Separation Logic for Indistinguishability in the Dolev-Yao Model](http://arxiv.org/abs/2612.06558v1) | Cryptographic protocol verification in the symbolic model in the style of Dolev and Yao has been widely successful in verifying the sec... |
 
-*Last verified: `2026-12-07 20:59 UTC`*
+*Last verified: `2026-12-08 02:55 UTC`*
