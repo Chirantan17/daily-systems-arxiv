@@ -1,12 +1,12 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-06 00:38 UTC`
+> Automated ArXiv index | Synced: `2026-12-08 13:18 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CR` | [Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking](http://arxiv.org/abs/2612.06234v1) | Grover's algorithm is widely regarded as a significant threat to password security because it reduces the complexity of unstructured se... |
-| `quant-ph` | [Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem](http://arxiv.org/abs/2612.06198v1) | We prove that public-key encryption (PKE) with classical keys cannot exist in the quantum-accessible random oracle model (QROM), even w... |
-| `cs.CR` | [Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents](http://arxiv.org/abs/2612.06137v1) | Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict ge... |
-| `cs.CR` | [Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs](http://arxiv.org/abs/2612.06132v1) | GPUs have emerged as the preferred platform for FHE acceleration. However, modern GPU architectures differ in memory bandwidth, arithme... |
-| `cs.CR` | [PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?](http://arxiv.org/abs/2612.06106v1) | Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC). Migration requires changes to how soft... |
+| `cs.LG` | [BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack](http://arxiv.org/abs/2612.11681v1) | Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misc... |
+| `cs.CR` | [Exact Prefix Counts and Conditional Collision Costs for 39-Step SHA-256](http://arxiv.org/abs/2612.11613v1) | We study two-block collisions for SHA-256 reduced to 39 steps from the standard initial value. Extending the joint message-word pinning... |
+| `cs.CR` | [Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026](http://arxiv.org/abs/2612.11607v1) | The emergence of agentic offensive frameworks, i.e., open-source tools which hand the conduct of an intrusion to a large language model... |
+| `cs.CR` | [Obfuscation as the Next Stage of Prompt Injections](http://arxiv.org/abs/2612.11588v1) | Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does. Malware started out the sa... |
+| `cs.AR` | [End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference](http://arxiv.org/abs/2612.11503v1) | Zero-knowledge proofs (ZKPs) enable verifiable inference without revealing private model weights, but generating proofs remains orders ... |
 
-*Last verified: `2026-12-06 00:38 UTC`*
+*Last verified: `2026-12-08 13:18 UTC`*
