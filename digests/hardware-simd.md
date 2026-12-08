@@ -1,12 +1,12 @@
 # Hardware Architecture & Accelerators
-> Automated ArXiv index | Synced: `2026-12-08 02:55 UTC`
+> Automated ArXiv index | Synced: `2026-12-08 06:17 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CR` | [ResiliTFHE: A Resilient Framework for Torus Fully Homomorphic Encryption Evaluation on CPUs](http://arxiv.org/abs/2612.08522v1) | As cloud outsourcing becomes increasingly prevalent, Torus Fully Homomorphic Encryption (TFHE) has become an important fully homomorphi... |
-| `cs.AR` | [hls4ml-trainable: generating on-chip training hardware from Keras models with hls4ml](http://arxiv.org/abs/2612.08425v1) | hls4ml translates trained neural networks into high-level-synthesis ready C++, but the hardware it produces can only run inference. We ... |
-| `cs.AR` | [RaBitQ Vector Search on the Arm Cores of a CXL Memory Device: Costs, Energy, and a Hot Tier](http://arxiv.org/abs/2612.08375v1) | Some CXL memory devices carry processors. We measure two-stage RaBitQ vector search on one, Marvell's Structera A with 16 Arm cores. It... |
-| `cs.AR` | [RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference](http://arxiv.org/abs/2612.07388v1) | Large language model (LLM) inference serves ever longer contexts. In decoding, every new token reads all weights and the keys and value... |
-| `cs.AR` | [The Model Draws, the Tools Decide: A Fully Open-Source, AI-Driven Extension of the 130nm IHP SG13G2 PDK](http://arxiv.org/abs/2612.07261v1) | Large language model (LLM) agents now write code for many steps of the chip design flow, but anything that reaches silicon must be corr... |
+| `cs.AI` | [EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories](http://arxiv.org/abs/2612.10971v1) | Assertion-based verification (ABV) is widely used to verify the intended behavior of hardware designs. However, writing high-quality Sy... |
+| `cs.AR` | [Compression of Constant Matrix Multiplication with Column-Paired Common Subexpression-based Quantization](http://arxiv.org/abs/2612.10603v1) | Post-Training Quantization (PTQ) is widely used to reduce the memory and latency cost of Artificial Intelligence (AI) applications. A c... |
+| `cs.AR` | [All Roads Lead to Radix: Boosting Address Translation Locality with Accordion Page Tables](http://arxiv.org/abs/2612.10432v1) | The rapid growth of datacenter memory capacity and the rise of memory-intensive workloads have amplified the cost of virtual memory tra... |
+| `cs.AR` | [SHARE: A Stage-Aware Hybrid CAM Accelerator with Redundancy Exploitation for Hyperdimensional Computing](http://arxiv.org/abs/2612.10378v1) | Existing hyperdimensional computing (HDC) accelerators do not fully exploit the redundancy inherent in HDC operations. To address this ... |
+| `cs.AR` | [Prism: Agent-Collaborative Hybrid Cost Model Design for AI Accelerators](http://arxiv.org/abs/2612.10324v1) | Design space exploration (DSE) for AI accelerators requires cost models that are both accurate and fast to query. White-box methods bui... |
 
-*Last verified: `2026-12-08 02:55 UTC`*
+*Last verified: `2026-12-08 06:17 UTC`*
