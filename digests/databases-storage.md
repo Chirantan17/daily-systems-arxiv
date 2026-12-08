@@ -1,12 +1,12 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-06 21:15 UTC`
+> Automated ArXiv index | Synced: `2026-12-08 13:17 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DB` | [E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search](http://arxiv.org/abs/2612.06162v1) | Vector quantization is widely used in vector search systems to reduce storage and computation costs by encoding high-dimensional vector... |
-| `cs.DB` | [Resource Utilisation and Optimization for Sustainable Computing](http://arxiv.org/abs/2612.06143v1) | Scientific, smart city, and modern IoT applications continuously generate enormous amounts of heterogeneous data at high velocity. For ... |
-| `cs.CR` | [SPHENE: Rethinking Oblivious ANN Indexes with Differential Privacy](http://arxiv.org/abs/2612.05609v1) | Outsourcing large, sensitive vector datasets to the cloud is a common deployment model for approximate nearest-neighbor (ANN) search. E... |
-| `cs.DC` | [Toward an Adaptive Optimizer for Generative Inference with Large Language Models](http://arxiv.org/abs/2612.05420v1) | LLM inference systems expose a growing set of optimizations for memory, compute, scheduling, and execution, making it increasingly diff... |
-| `cs.DB` | [SemMV: Materialized Views for Semantic Query Processing over Evolving Data](http://arxiv.org/abs/2612.05260v1) | Semantic query processing extends databases with semantic predicates evaluated by large language models (LLMs). Since LLM inference dom... |
+| `cs.IR` | [Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL](http://arxiv.org/abs/2612.11688v1) | Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query retu... |
+| `cs.DB` | [The Case for Synthesizing Dataset-Specific Indexes](http://arxiv.org/abs/2612.11649v1) | A longstanding theme in the design of index data structures is specialization: exploiting properties of the workload, dataset, and oper... |
+| `cs.DB` | [TriviumDB: Resource-Bounded Embedded Vector, Graph, and Document Storage for Agentic Data Engineering](http://arxiv.org/abs/2612.11517v1) | Long-running autonomous agents maintain evolving memory across dense embeddings, document attributes, sparse text, and entity-relations... |
+| `cs.DB` | [An Evaluation of Consistency-Aware Transactions](http://arxiv.org/abs/2612.10991v1) | Multi-model systems maintain multiple coupled models that semantically overlap. To ensure cross-model consistency, multi-model systems ... |
+| `cs.DB` | [Can Bag Semantics Be Declarative?](http://arxiv.org/abs/2612.10929v1) | While first-order logic has a well-established declarative semantics that aligns with relational algebra under set interpretation, sema... |
 
-*Last verified: `2026-12-06 21:15 UTC`*
+*Last verified: `2026-12-08 13:17 UTC`*
