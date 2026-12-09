@@ -1,12 +1,12 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-06 16:35 UTC`
+> Automated ArXiv index | Synced: `2026-12-09 22:44 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.NI` | [A Model-Guided Testing of Client-Side DNS Resource Record Handling](http://arxiv.org/abs/2612.06221v1) | The Domain Name System (DNS) is rapidly evolving with new features such as SVCB/HTTPS resource records, Encrypted Client Hello (ECH), a... |
-| `cs.NI` | [Unified Remote Lifecycle Management of Kernel-Level Network Programs](http://arxiv.org/abs/2612.05843v1) | Extended Berkeley Packet Filter (eBPF) programs are increasingly used for networking, observability, and security in cloud systems, but... |
-| `cs.CR` | [A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange](http://arxiv.org/abs/2612.05462v1) | Organisations migrating to post-quantum cryptography use TLS scanners to check whether their servers negotiate hybrid or post-quantum k... |
-| `cs.CR` | [NASReplayLab: An Experimental Analysis of Downlink NAS Replay Protection in the srsRAN 4G UE](http://arxiv.org/abs/2612.05449v1) | Once NAS security is active, LTE signalling between a device (UE) and the Mobility Management Entity (MME) is integrity protected, and ... |
-| `cs.DC` | [Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix](http://arxiv.org/abs/2612.05370v1) | KV cache management is critical for efficient LLM serving, enabling computational reduction and request-level reuse in autoregressive d... |
+| `cs.NI` | [ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks](http://arxiv.org/abs/2612.13674v1) | Future Low Earth Orbit (LEO) satellites will pro- cess imagery in orbit to deliver near-real-time analysis without downlinking raw data... |
+| `cs.NI` | [B-LEgato: Seamless Handover for Wide-Area Auracast](http://arxiv.org/abs/2612.13668v1) | Auracast brings connectionless, one-to-many audio to Bluetooth Low Energy (BLE) and enables public announcements and assistive listenin... |
+| `cs.AI` | [Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds](http://arxiv.org/abs/2612.13520v1) | Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry le... |
+| `cs.NI` | [CLIC: Closed-Loop Iterative Communications for Split Inference](http://arxiv.org/abs/2612.13387v1) | Split computing divides a neural network model between an edge device and a server, enabling distributed inference using intermediate a... |
+| `cs.NI` | [Experimental Study of End-to-End (E2E) Performance for Multi-Vendor 5G Open RAN Systems in Indoor and Outdoor Urban Environments](http://arxiv.org/abs/2612.13275v1) | Open Radio Access Network (Open RAN) is gaining prominence as a revolutionary architecture and shaping the evolution of next-generation... |
 
-*Last verified: `2026-12-06 16:35 UTC`*
+*Last verified: `2026-12-09 22:44 UTC`*
