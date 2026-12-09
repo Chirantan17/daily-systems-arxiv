@@ -1,5 +1,5 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-09 14:57 UTC`
+> Automated ArXiv index | Synced: `2026-12-09 22:44 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `hep-ph` | [Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders](http://arxiv.org/abs/2612.13657v1) | Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the k... |
 | `cs.LG` | [When Early Offline Evaluation Rejects Better Conversion Models](http://arxiv.org/abs/2612.13650v1) | Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the mod... |
 
-*Last verified: `2026-12-09 14:57 UTC`*
+*Last verified: `2026-12-09 22:44 UTC`*
