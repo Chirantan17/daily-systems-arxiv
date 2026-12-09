@@ -1,12 +1,12 @@
 # ML Systems & Optimization
-> Automated ArXiv index | Synced: `2026-12-09 00:01 UTC`
+> Automated ArXiv index | Synced: `2026-12-09 03:56 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
+| `cs.LG` | [Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations](http://arxiv.org/abs/2612.12468v1) | Components of large language model (LLM) systems that should compute the same function do not: a training engine that rescores reinforc... |
+| `cs.LG` | [Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100](http://arxiv.org/abs/2612.12081v1) | Sparse weight matrices can reduce the cost of a transformer's MLP, which holds most of the model's weights. However, a dense kernel sti... |
+| `cs.LG` | [Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning](http://arxiv.org/abs/2612.11932v1) | Federated learning (FL) is mainly designed to train a single model architecture across many clients. An attacker who controls a few of ... |
 | `cs.AI` | [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](http://arxiv.org/abs/2612.11567v1) | Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastr... |
 | `cs.DC` | [SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload](http://arxiv.org/abs/2612.11196v1) | Supercomputing centers and GPU clusters now operate LLM inference services for thousands of users, and agentic applications send them l... |
-| `cs.LG` | [FedInteract: Shapley Interactions Shape Learning Coalitions in Federated Learning](http://arxiv.org/abs/2612.10914v1) | Existing Shapley value-based Federated Learning (FL) methods assign each client a single contribution score, yet a client with limited ... |
-| `cs.DC` | [Sillage: Fast Serving of Block-Diffusion Mixture-of-Experts Language Models](http://arxiv.org/abs/2612.10463v1) | Diffusion large language models (dLLMs) have recently emerged as an alternative to autoregressive models, predicting multiple masked to... |
-| `cs.DC` | [End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions](http://arxiv.org/abs/2612.10434v1) | The emergence of large language models (LLMs), vision-language models (VLMs), vision-language-action models (VLAs), and agentic AI is r... |
 
-*Last verified: `2026-12-09 00:01 UTC`*
+*Last verified: `2026-12-09 03:56 UTC`*
