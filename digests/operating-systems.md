@@ -1,12 +1,12 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-05 10:47 UTC`
+> Automated ArXiv index | Synced: `2026-12-09 00:00 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CR` | [Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs](http://arxiv.org/abs/2612.06132v1) | GPUs have emerged as the preferred platform for FHE acceleration. However, modern GPU architectures differ in memory bandwidth, arithme... |
-| `quant-ph` | [Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC](http://arxiv.org/abs/2612.05937v1) | Fault-tolerant quantum computing (FTQC) requires fine-grained interaction between a classical host CPU and quantum controller to orches... |
-| `cs.LO` | [Arrayset Revisited](http://arxiv.org/abs/2612.05746v1) | Rust has gained significant popularity as a modern, type-safe, memory-safe, and formally analyzable programming language.  We also see ... |
-| `cs.AR` | [SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization](http://arxiv.org/abs/2612.05716v1) | To improve GPU utilization, modern large language model (LLM) serving systems leverage hybrid batching and chunked prefill techniques t... |
-| `cs.AR` | [Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls](http://arxiv.org/abs/2612.05714v1) | On-device large language model (LLM) inference on heterogeneous edge systems-on-chip (SoCs) can improve privacy, latency, and energy ef... |
+| `cs.DC` | [SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors](http://arxiv.org/abs/2612.11575v1) | LLM inference is deterministic when the same model checkpoint, prompt, and seed always yield bit-identical tokens and log-probabilities... |
+| `cs.AR` | [End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference](http://arxiv.org/abs/2612.11503v1) | Zero-knowledge proofs (ZKPs) enable verifiable inference without revealing private model weights, but generating proofs remains orders ... |
+| `cs.AR` | [Can Area and Delay Feedback Improve Four-Run Logic Synthesis?](http://arxiv.org/abs/2612.11467v1) | A designer with four synthesis attempts can commit to four recipes in advance or use the first two outcomes to choose the last two. We ... |
+| `cs.AR` | [Repurposing Microcontroller Graphics Engines for Deep Learning Inference](http://arxiv.org/abs/2612.10988v1) | Modern wearable devices and home appliances increasingly incorporate display screens to visualize information. These displays are drive... |
+| `cs.AI` | [EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories](http://arxiv.org/abs/2612.10971v1) | Assertion-based verification (ABV) is widely used to verify the intended behavior of hardware designs. However, writing high-quality Sy... |
 
-*Last verified: `2026-12-05 10:47 UTC`*
+*Last verified: `2026-12-09 00:00 UTC`*
