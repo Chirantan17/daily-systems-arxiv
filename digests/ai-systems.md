@@ -1,12 +1,12 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-09 03:57 UTC`
+> Automated ArXiv index | Synced: `2026-12-09 14:57 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CV` | [SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification](http://arxiv.org/abs/2612.12943v1) | Quality grading in the down and feather industry depends on classifying waterfowl samples under the microscope. Classifying these micro... |
-| `cs.LG` | [Advancing broad learning through structured feature generation](http://arxiv.org/abs/2612.12941v1) | Deep neural networks achieve strong performance in big data scenarios, while requiring extensive iterative parameter optimization, maki... |
-| `cs.LG` | [Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention](http://arxiv.org/abs/2612.12939v1) | In linear attention, pruning channels from recurrent states reduces memory and decoding costs, but uniform pruning can severely degrade... |
-| `cs.LG` | [Sharp Minimax Regret for General Classes with Unbounded Weights](http://arxiv.org/abs/2612.12938v1) | In online learning, a learner sequentially predicts labels over $T$ rounds, incurring loss at each step. The \emph{regret} measures the... |
-| `cs.LG` | [Poisson-Kernel Attention Initialization for Sparse MoE Pretraining](http://arxiv.org/abs/2612.12933v1) | Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are ob... |
+| `cs.LG` | [Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue](http://arxiv.org/abs/2612.13673v1) | AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Me... |
+| `cs.LG` | [Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](http://arxiv.org/abs/2612.13667v1) | Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studi... |
+| `cs.LG` | [Why Does Deep Learning Generalize? Coherent Fitting](http://arxiv.org/abs/2612.13660v1) | Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a rat... |
+| `hep-ph` | [Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders](http://arxiv.org/abs/2612.13657v1) | Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the k... |
+| `cs.LG` | [When Early Offline Evaluation Rejects Better Conversion Models](http://arxiv.org/abs/2612.13650v1) | Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the mod... |
 
-*Last verified: `2026-12-09 03:57 UTC`*
+*Last verified: `2026-12-09 14:57 UTC`*
