@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-08 06:17 UTC`
+> Automated ArXiv index | Synced: `2026-12-09 14:57 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.AI` | [OAK-Forge: Measuring and Mitigating Verdict Errors in AI-Infrastructure Agents](http://arxiv.org/abs/2612.09760v1) | AI-infrastructure agents that tune GPU kernels or quantize models rely on automated verdicts to promote and deliver candidates, yet har... |
-| `cs.SE` | [Scenarios as Modelling Unit for Grammar-Constrained Model Generation with Large Language Models](http://arxiv.org/abs/2612.09756v1) | Large language models (LLMs) are increasingly used to turn textual descriptions into models (process models, domain models, state machi... |
-| `cs.LG` | [Splice Editor: Co-Designing Inference and Training for Agents That Write Code in Edits](http://arxiv.org/abs/2612.09699v1) | Long-horizon coding agents spend much of a run writing files, and every edit is two jobs: change what was asked, and reproduce the rest... |
-| `cs.AR` | [Hardware-to-Software Interface Tutorial for Processing In Memory](http://arxiv.org/abs/2612.09519v1) | A memory array can return the correct dot product while an application reads the wrong output row or uses a result before it is ready. ... |
-| `cs.AR` | [HarnessArch: An Agentic Framework for Requirement-driven Architecture Design and Exploration](http://arxiv.org/abs/2612.09503v1) | Architecture design space exploration (DSE) typically assumes that experts have already selected an architecture through its simulator ... |
+| `cs.RO` | [Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics](http://arxiv.org/abs/2612.13548v1) | Robotics papers increasingly say that their source code is available, but how many actually point to it, what that code needs in order ... |
+| `cs.PL` | [Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component Boundaries](http://arxiv.org/abs/2612.13498v1) | The Wasm Interface Type (WIT) language lets separately compiled components agree on the shape of exchanged values. How can an interface... |
+| `cs.SE` | [Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation](http://arxiv.org/abs/2612.13330v1) | Natural language visualization (NL2Vis) systems increasingly answer a request by generating chart code, yet generated code does not alw... |
+| `cs.SE` | [SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation](http://arxiv.org/abs/2612.13254v1) | Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and ... |
+| `cs.SE` | [Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization](http://arxiv.org/abs/2612.13150v1) | Software issue localization is essential to bug repair, and coding agents are increasingly capable of performing it through iterative r... |
 
-*Last verified: `2026-12-08 06:17 UTC`*
+*Last verified: `2026-12-09 14:57 UTC`*
