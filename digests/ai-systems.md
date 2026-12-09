@@ -1,12 +1,12 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-07 00:43 UTC`
+> Automated ArXiv index | Synced: `2026-12-09 03:57 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CL` | [Learning to Learn Experiential Knowledge](http://arxiv.org/abs/2612.06319v1) | Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accum... |
-| `cs.CV` | [Sphere Encoders for One-Step Text-to-Image Generation](http://arxiv.org/abs/2612.06311v1) | One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them f... |
-| `cs.RO` | [Introspective Features for Failure Prediction in Vision-Language-Action Models](http://arxiv.org/abs/2612.06308v1) | Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outp... |
-| `quant-ph` | [Low-entanglement tensor-network reservoir computing with memory provided by width](http://arxiv.org/abs/2612.06309v1) | We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its ow... |
-| `quant-ph` | [Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information](http://arxiv.org/abs/2612.06305v1) | We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different... |
+| `cs.CV` | [SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification](http://arxiv.org/abs/2612.12943v1) | Quality grading in the down and feather industry depends on classifying waterfowl samples under the microscope. Classifying these micro... |
+| `cs.LG` | [Advancing broad learning through structured feature generation](http://arxiv.org/abs/2612.12941v1) | Deep neural networks achieve strong performance in big data scenarios, while requiring extensive iterative parameter optimization, maki... |
+| `cs.LG` | [Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention](http://arxiv.org/abs/2612.12939v1) | In linear attention, pruning channels from recurrent states reduces memory and decoding costs, but uniform pruning can severely degrade... |
+| `cs.LG` | [Sharp Minimax Regret for General Classes with Unbounded Weights](http://arxiv.org/abs/2612.12938v1) | In online learning, a learner sequentially predicts labels over $T$ rounds, incurring loss at each step. The \emph{regret} measures the... |
+| `cs.LG` | [Poisson-Kernel Attention Initialization for Sparse MoE Pretraining](http://arxiv.org/abs/2612.12933v1) | Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are ob... |
 
-*Last verified: `2026-12-07 00:43 UTC`*
+*Last verified: `2026-12-09 03:57 UTC`*
