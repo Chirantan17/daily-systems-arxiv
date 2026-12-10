@@ -1,12 +1,12 @@
 # ML Systems & Optimization
-> Automated ArXiv index | Synced: `2026-12-09 03:56 UTC`
+> Automated ArXiv index | Synced: `2026-12-10 04:02 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations](http://arxiv.org/abs/2612.12468v1) | Components of large language model (LLM) systems that should compute the same function do not: a training engine that rescores reinforc... |
-| `cs.LG` | [Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100](http://arxiv.org/abs/2612.12081v1) | Sparse weight matrices can reduce the cost of a transformer's MLP, which holds most of the model's weights. However, a dense kernel sti... |
-| `cs.LG` | [Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning](http://arxiv.org/abs/2612.11932v1) | Federated learning (FL) is mainly designed to train a single model architecture across many clients. An attacker who controls a few of ... |
-| `cs.AI` | [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](http://arxiv.org/abs/2612.11567v1) | Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastr... |
-| `cs.DC` | [SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload](http://arxiv.org/abs/2612.11196v1) | Supercomputing centers and GPU clusters now operate LLM inference services for thousands of users, and agentic applications send them l... |
+| `cs.DC` | [Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation](http://arxiv.org/abs/2612.15161v1) | The 188 GB 8-bit version of the Qwen3.8-Flash-Next mixture-of-experts model exceeds the 128 GB of unified memory on a DGX Spark. Each t... |
+| `cs.LG` | [Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework](http://arxiv.org/abs/2612.14697v1) | Federated learning (FL) has been growing rapidly in recent years, thanks to its advantages in enhancing privacy and security while main... |
+| `cs.LG` | [Enhancing Multimodal Emotion Recognition with Swin Transformers and Dynamic Weighted Gating for Federated Learning on Edge Devices](http://arxiv.org/abs/2612.14667v1) | In this paper, we present a deep learning pipeline for multimodal emotion recognition that utilizes Swin Transformers and Dynamic Weigh... |
+| `cs.DC` | [CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving](http://arxiv.org/abs/2612.14381v1) | Batch agent workloads run concurrent multi-step sessions on a shared serving engine, overlapping tool execution with model inference. T... |
+| `cs.NI` | [NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge](http://arxiv.org/abs/2612.14117v1) | Small reasoning models bring test-time scaling to the edge, where accuracy improves with longer reasoning while data remains on device.... |
 
-*Last verified: `2026-12-09 03:56 UTC`*
+*Last verified: `2026-12-10 04:02 UTC`*
