@@ -1,12 +1,12 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-08 19:45 UTC`
+> Automated ArXiv index | Synced: `2026-12-10 04:02 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DC` | [StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU and Read-Back Limits](http://arxiv.org/abs/2612.11707v1) | CPU-GPU superchips such as GH200 and GB200 connect the GPU to up to 480 GB of LPDDR5X through NVLink-C2C at 450 GB/s per direction, so ... |
-| `cs.DC` | [FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access](http://arxiv.org/abs/2612.11697v1) | Concurrent programming is central to modern language ecosystems, including Java, C++, Rust, and Go. Multi-producer multi-consumer (MPMC... |
-| `cs.DC` | [Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill](http://arxiv.org/abs/2612.11674v1) | In agentic LLM serving, most prefills append new tokens to a long, mostly cached context. Sparse attention bounds the work per query, a... |
-| `cs.DC` | [A Space and Time Optimal Population Protocol for $O(Δ)$-Colouring Graphs](http://arxiv.org/abs/2612.11611v1) | We consider graphical population protocols for properly colouring the nodes of a graph with $n$ nodes and $m$ edges. For any graph with... |
-| `cs.DC` | [TriBIT: Triangle Counting Using Binary Tensor Core Operations](http://arxiv.org/abs/2612.11591v1) | The graph Triangle Counting (TC) problem appears frequently in scientific computing domains such as large-scale graph processing, bioin... |
+| `cs.DC` | [Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training](http://arxiv.org/abs/2612.14743v1) | In colocated reinforcement learning (RL) post-training of large language models, rollout and training phases take turns using the same ... |
+| `cs.DC` | [NAFU: A Principled Difficulty-Calibrated Framework for Adaptive Federated Unlearning](http://arxiv.org/abs/2612.14720v1) | Federated unlearning (FU) enables the removal of designated data from a trained global model without retraining from scratch, a capabil... |
+| `cs.LG` | [Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework](http://arxiv.org/abs/2612.14697v1) | Federated learning (FL) has been growing rapidly in recent years, thanks to its advantages in enhancing privacy and security while main... |
+| `cs.LG` | [Enhancing Multimodal Emotion Recognition with Swin Transformers and Dynamic Weighted Gating for Federated Learning on Edge Devices](http://arxiv.org/abs/2612.14667v1) | In this paper, we present a deep learning pipeline for multimodal emotion recognition that utilizes Swin Transformers and Dynamic Weigh... |
+| `cs.DC` | [Dynamic Barriers with Idle Time: Coordinating Explicit Phase Transitions under Dynamic Membership](http://arxiv.org/abs/2612.14660v1) | Concurrent garbage collectors coordinate phase transitions with program threads through safepoint polling, yet their synchronization re... |
 
-*Last verified: `2026-12-08 19:45 UTC`*
+*Last verified: `2026-12-10 04:02 UTC`*
