@@ -1,5 +1,5 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-10 07:57 UTC`
+> Automated ArXiv index | Synced: `2026-12-10 16:56 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.CR` | [Authorizing Agent Tool Calls on Clean Model State](http://arxiv.org/abs/2612.15274v1) | Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending ... |
 | `cs.NE` | [SHARP: Sparse Hardware for Accurate Recurrent Processing](http://arxiv.org/abs/2612.15178v1) | Spiking neural networks (SNNs) promise energy-efficient inference, since silent neurons trigger no synaptic computation. On Graph- ics ... |
 
-*Last verified: `2026-12-10 07:57 UTC`*
+*Last verified: `2026-12-10 16:56 UTC`*
