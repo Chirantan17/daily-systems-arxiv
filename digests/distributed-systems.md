@@ -1,12 +1,12 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-10 04:02 UTC`
+> Automated ArXiv index | Synced: `2026-12-10 07:57 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DC` | [Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training](http://arxiv.org/abs/2612.14743v1) | In colocated reinforcement learning (RL) post-training of large language models, rollout and training phases take turns using the same ... |
-| `cs.DC` | [NAFU: A Principled Difficulty-Calibrated Framework for Adaptive Federated Unlearning](http://arxiv.org/abs/2612.14720v1) | Federated unlearning (FU) enables the removal of designated data from a trained global model without retraining from scratch, a capabil... |
-| `cs.LG` | [Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework](http://arxiv.org/abs/2612.14697v1) | Federated learning (FL) has been growing rapidly in recent years, thanks to its advantages in enhancing privacy and security while main... |
-| `cs.LG` | [Enhancing Multimodal Emotion Recognition with Swin Transformers and Dynamic Weighted Gating for Federated Learning on Edge Devices](http://arxiv.org/abs/2612.14667v1) | In this paper, we present a deep learning pipeline for multimodal emotion recognition that utilizes Swin Transformers and Dynamic Weigh... |
-| `cs.DC` | [Dynamic Barriers with Idle Time: Coordinating Explicit Phase Transitions under Dynamic Membership](http://arxiv.org/abs/2612.14660v1) | Concurrent garbage collectors coordinate phase transitions with program threads through safepoint polling, yet their synchronization re... |
+| `cs.LG` | [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](http://arxiv.org/abs/2612.15467v1) | Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks.... |
+| `cs.DC` | [Verifying Distributed Systems with Self-Checking Workloads](http://arxiv.org/abs/2612.15270v1) | Formal verification can establish the correctness of a distributed system across all executions, including concurrency, crashes, and ne... |
+| `cs.DC` | [DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training](http://arxiv.org/abs/2612.15224v1) | Modern foundation models combine mixture-of-experts (MoE) layers, diverse attention mechanisms, multimodal encoders, and million-token ... |
+| `cs.DC` | [Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training](http://arxiv.org/abs/2612.15211v1) | Variable-length multimodal Diffusion Transformer (DiT) training has no single notion of "sample size." Joint sequence lengths in one st... |
+| `cs.DC` | [UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](http://arxiv.org/abs/2612.15197v1) | Conventional prefill-decode disaggregation separates phase computation but confines all key-value (KV) caches to decode-side high-bandw... |
 
-*Last verified: `2026-12-10 04:02 UTC`*
+*Last verified: `2026-12-10 07:57 UTC`*
