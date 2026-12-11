@@ -1,12 +1,12 @@
 # Hardware Architecture & Accelerators
-> Automated ArXiv index | Synced: `2026-12-09 14:57 UTC`
+> Automated ArXiv index | Synced: `2026-12-11 09:28 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.PL` | [Blaze: Portable ML Compilation From Plain Loops for Humans and Agents](http://arxiv.org/abs/2612.13627v1) | Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix in... |
-| `cs.AR` | [HyperWeave: A Python-to-FPGA Framework for Composing Hyperdimensional Computing Applications](http://arxiv.org/abs/2612.13618v1) | Hyperdimensional computing (HDC) is a brain-inspired computing paradigm that performs element-wise operations over high-dimensional vec... |
-| `cs.AI` | [NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction](http://arxiv.org/abs/2612.13547v1) | The construction of Rectilinear Steiner Minimum Arborescence (RSMA) is critical in modern chip design flow. Exact RSMA methods suffer f... |
-| `cs.AR` | [From Unstructured Sparsity to Structured Execution for Sparse-Dense Matrix Multiplication on CPUs](http://arxiv.org/abs/2612.13422v1) | General-purpose Sparse-dense Matrix Multiplication, or SpMM, is a fundamental kernel in scientific computing and deep learning. We prop... |
-| `cs.AR` | [FPGAI: Executable Tensor Contracts for Architecture-Aware FPGA Compilation, Separating Source Conformance from Hardware Realization](http://arxiv.org/abs/2612.13340v1) | Mapping neural networks to field-programmable gate arrays (FPGAs) changes not only where computations execute, but also when intermedia... |
+| `cs.AR` | [From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking](http://arxiv.org/abs/2612.17179v1) | Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challeng... |
+| `cs.AR` | [Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning](http://arxiv.org/abs/2612.17157v1) | Large language models (LLMs) now produce impressive register-transfer level (RTL) designs, and they are being adopted as assistants for... |
+| `cs.AR` | [Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU](http://arxiv.org/abs/2612.17137v1) | Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requirin... |
+| `cs.AR` | [A Ray-Tracing GPU Simulator Calibrated Through LLM Agents](http://arxiv.org/abs/2612.17039v1) | Real-time ray tracing has turned the GPU's ray-tracing (RT) hardware into an active topic of architecture research. Vulkan-Sim, the pub... |
+| `quant-ph` | [EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles](http://arxiv.org/abs/2612.16842v1) | Near-term noisy intermediate-scale quantum (NISQ) processors are constrained by limited qubit capacity, connectivity, and coherence, pr... |
 
-*Last verified: `2026-12-09 14:57 UTC`*
+*Last verified: `2026-12-11 09:28 UTC`*
