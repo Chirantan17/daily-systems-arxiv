@@ -1,12 +1,12 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-11 00:39 UTC`
+> Automated ArXiv index | Synced: `2026-12-11 06:32 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `math.PR` | [Backpressure transport in dynamic networks: a stability criterion and exact Ising-phase thresholds](http://arxiv.org/abs/2612.15263v1) | We study backpressure transport on countable graphs with bounded routing corridors, where an autonomous random environment determines w... |
-| `cs.AI` | [CCVABench: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures](http://arxiv.org/abs/2612.15236v1) | Contact centers play a role in connecting organizations with their customers and the introduction of LLM-driven Virtual Agents offers s... |
-| `cs.NI` | [Practical Evaluation of Distributed Multi-Party Online Gaming with Multi-Access Edge Computing](http://arxiv.org/abs/2612.15146v1) | We investigate the feasibility of delivering distributed online multi-party gaming experiences over wireless networks using Multi-acces... |
-| `cs.NI` | [Detecting and localizing network anomalies from end-to-end active measurements](http://arxiv.org/abs/2612.15079v1) | End-to-end measurements can reveal network degradation but rarely identify where it originates, particularly across independently opera... |
-| `cs.NI` | [NetGenie: Revisit Rule-based Bandwidth Estimation for Real-time Communications via Large Language Models](http://arxiv.org/abs/2612.15033v1) | Production real-time communication (RTC) systems favor rule-based bandwidth estimation (BWE) for its interpretability, but adapting the... |
+| `cs.NI` | [Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems](http://arxiv.org/abs/2612.17184v1) | Multi-agent large language model (LLM) systems now help operate networks, clouds, and edge platforms, yet the channel over which their ... |
+| `cs.NI` | [Verifying Feedback Before Scheduling: Zero-Trust Link Adaptation under Adversarial CSI](http://arxiv.org/abs/2612.17018v1) | Modern cellular link adaptation uses channel state information (CSI) and retransmission feedback from user equipment to select transmis... |
+| `cs.NI` | [Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing](http://arxiv.org/abs/2612.17007v1) | Large language models (LLMs) are emerging as flexible decision modules for complex orchestration tasks and have recently been applied t... |
+| `cs.NI` | [Caerus: Data-Plane Localized Failure Recovery for LEO Satellite Traffic Engineering](http://arxiv.org/abs/2612.16766v1) | The rapid deployment of low Earth orbit (LEO) satellite constellations has established high-throughput space-based networking as a core... |
+| `cs.NI` | [Aqua: A Linear-Time Fast Reroute Framework for Satellite Networks](http://arxiv.org/abs/2612.16756v1) | Large-scale low Earth orbit (LEO) satellite networks require fast rerouting to maintain reliable communication under inter-satellite li... |
 
-*Last verified: `2026-12-11 00:39 UTC`*
+*Last verified: `2026-12-11 06:32 UTC`*
