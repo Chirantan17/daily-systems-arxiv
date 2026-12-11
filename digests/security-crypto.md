@@ -1,12 +1,12 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-08 19:45 UTC`
+> Automated ArXiv index | Synced: `2026-12-11 09:29 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack](http://arxiv.org/abs/2612.11681v1) | Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misc... |
-| `cs.CR` | [Exact Prefix Counts and Conditional Collision Costs for 39-Step SHA-256](http://arxiv.org/abs/2612.11613v1) | We study two-block collisions for SHA-256 reduced to 39 steps from the standard initial value. Extending the joint message-word pinning... |
-| `cs.CR` | [Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026](http://arxiv.org/abs/2612.11607v1) | The emergence of agentic offensive frameworks, i.e., open-source tools which hand the conduct of an intrusion to a large language model... |
-| `cs.CR` | [Obfuscation as the Next Stage of Prompt Injections](http://arxiv.org/abs/2612.11588v1) | Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does. Malware started out the sa... |
-| `cs.AR` | [End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference](http://arxiv.org/abs/2612.11503v1) | Zero-knowledge proofs (ZKPs) enable verifiable inference without revealing private model weights, but generating proofs remains orders ... |
+| `cs.NI` | [Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems](http://arxiv.org/abs/2612.17184v1) | Multi-agent large language model (LLM) systems now help operate networks, clouds, and edge platforms, yet the channel over which their ... |
+| `cs.CR` | [Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning](http://arxiv.org/abs/2612.17175v1) | Network domain specific Intrusion Detection Systems(IDS) have diversified to target specific domains or specific attacks per domain, cr... |
+| `cs.CR` | [Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection](http://arxiv.org/abs/2612.17143v1) | As cyber threats continue to evolve, attackers improve their techniques to optimize the effectiveness of their malicious activities. In... |
+| `cs.CR` | [An Autonomous AI Agent for Validating External Attack-Surface Exploitability](http://arxiv.org/abs/2612.17044v1) | Knowing which of an organisations exposed services an unauthenticated attacker could actually turn into a foothold is a defensive quest... |
+| `cs.CR` | [CAST: Composable Attack Scenarios with Traceable Labels](http://arxiv.org/abs/2612.17030v1) | Intrusion detection research depends on datasets whose environments, activities, telemetry, and labels are costly to revise once releas... |
 
-*Last verified: `2026-12-08 19:45 UTC`*
+*Last verified: `2026-12-11 09:29 UTC`*
