@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-09 14:57 UTC`
+> Automated ArXiv index | Synced: `2026-12-11 00:39 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.RO` | [Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics](http://arxiv.org/abs/2612.13548v1) | Robotics papers increasingly say that their source code is available, but how many actually point to it, what that code needs in order ... |
-| `cs.PL` | [Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component Boundaries](http://arxiv.org/abs/2612.13498v1) | The Wasm Interface Type (WIT) language lets separately compiled components agree on the shape of exchanged values. How can an interface... |
-| `cs.SE` | [Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation](http://arxiv.org/abs/2612.13330v1) | Natural language visualization (NL2Vis) systems increasingly answer a request by generating chart code, yet generated code does not alw... |
-| `cs.SE` | [SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation](http://arxiv.org/abs/2612.13254v1) | Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and ... |
-| `cs.SE` | [Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization](http://arxiv.org/abs/2612.13150v1) | Software issue localization is essential to bug repair, and coding agents are increasingly capable of performing it through iterative r... |
+| `cs.SE` | [Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode](http://arxiv.org/abs/2612.15434v1) | Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on ... |
+| `cs.SE` | [Diffo: Differential Auditing of Formalizations of Code](http://arxiv.org/abs/2612.15219v1) | Developers and coding agents increasingly label existing software "verified in Lean" after writing a formal verification model in a pro... |
+| `math.OC` | [A Human in the Loop LLM Expert Pipeline for Formulating Operations Research Problems](http://arxiv.org/abs/2612.14832v1) | Large Language Models (LLMs) can now automate part of the formulation of Operations Research problems, but a structural limitation rema... |
+| `cs.AI` | [The Shelf Life of LLM Findings](http://arxiv.org/abs/2612.14811v1) | Published findings about large language models (LLMs) shape research, deployment decisions, and public perception about LLM capabilitie... |
+| `cs.SE` | [Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap](http://arxiv.org/abs/2612.14807v1) | AI coding agents are changing what developers produce: instead of code, developers increasingly express intent, i.e., goals, requiremen... |
 
-*Last verified: `2026-12-09 14:57 UTC`*
+*Last verified: `2026-12-11 00:39 UTC`*
