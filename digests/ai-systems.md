@@ -1,12 +1,12 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-09 22:44 UTC`
+> Automated ArXiv index | Synced: `2026-12-11 06:32 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue](http://arxiv.org/abs/2612.13673v1) | AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Me... |
-| `cs.LG` | [Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](http://arxiv.org/abs/2612.13667v1) | Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studi... |
-| `cs.LG` | [Why Does Deep Learning Generalize? Coherent Fitting](http://arxiv.org/abs/2612.13660v1) | Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a rat... |
-| `hep-ph` | [Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders](http://arxiv.org/abs/2612.13657v1) | Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the k... |
-| `cs.LG` | [When Early Offline Evaluation Rejects Better Conversion Models](http://arxiv.org/abs/2612.13650v1) | Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the mod... |
+| `cs.CV` | [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1) | Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, ex... |
+| `cs.CV` | [SoPhy: Physically Plausible Video Generation via Self-Distillation](http://arxiv.org/abs/2612.17344v1) | Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interact... |
+| `physics.chem-ph` | [Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](http://arxiv.org/abs/2612.17340v1) | All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties ... |
+| `stat.ML` | [A reliable AI-powered Kaplan-Meier estimator](http://arxiv.org/abs/2612.17321v1) | A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of... |
+| `cs.LG` | [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](http://arxiv.org/abs/2612.17319v1) | On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is gran... |
 
-*Last verified: `2026-12-09 22:44 UTC`*
+*Last verified: `2026-12-11 06:32 UTC`*
