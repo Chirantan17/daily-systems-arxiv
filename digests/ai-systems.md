@@ -1,5 +1,5 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-11 06:32 UTC`
+> Automated ArXiv index | Synced: `2026-12-12 00:49 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `stat.ML` | [A reliable AI-powered Kaplan-Meier estimator](http://arxiv.org/abs/2612.17321v1) | A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of... |
 | `cs.LG` | [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](http://arxiv.org/abs/2612.17319v1) | On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is gran... |
 
-*Last verified: `2026-12-11 06:32 UTC`*
+*Last verified: `2026-12-12 00:49 UTC`*
