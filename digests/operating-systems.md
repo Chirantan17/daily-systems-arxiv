@@ -1,12 +1,12 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-10 16:56 UTC`
+> Automated ArXiv index | Synced: `2026-12-12 00:49 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection](http://arxiv.org/abs/2612.15449v1) | Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks s... |
-| `cs.OS` | [Gluttony: Safely Feeding the Hubris Embedded Kernel a Second Core](http://arxiv.org/abs/2612.15415v1) | Single-core embedded microkernels are a common design choice for critical embedded systems like roots-of-trust: their small footprint, ... |
-| `cs.LG` | [FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs](http://arxiv.org/abs/2612.15379v1) | The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, ene... |
-| `cs.CR` | [Authorizing Agent Tool Calls on Clean Model State](http://arxiv.org/abs/2612.15274v1) | Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending ... |
-| `cs.NE` | [SHARP: Sparse Hardware for Accurate Recurrent Processing](http://arxiv.org/abs/2612.15178v1) | Spiking neural networks (SNNs) promise energy-efficient inference, since silent neurons trigger no synaptic computation. On Graph- ics ... |
+| `cs.AR` | [From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking](http://arxiv.org/abs/2612.17179v1) | Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challeng... |
+| `cs.AR` | [Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning](http://arxiv.org/abs/2612.17157v1) | Large language models (LLMs) now produce impressive register-transfer level (RTL) designs, and they are being adopted as assistants for... |
+| `cs.AR` | [Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU](http://arxiv.org/abs/2612.17137v1) | Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requirin... |
+| `cs.AR` | [A Ray-Tracing GPU Simulator Calibrated Through LLM Agents](http://arxiv.org/abs/2612.17039v1) | Real-time ray tracing has turned the GPU's ray-tracing (RT) hardware into an active topic of architecture research. Vulkan-Sim, the pub... |
+| `cs.OS` | [NOAH: Rethinking Thrashing in CXL Tiered Memory](http://arxiv.org/abs/2612.16915v1) | CXL tiered memory keeps hot pages in local DRAM and cold pages in slower CXL memory. State-of-the-art tiering systems thrash, moving pa... |
 
-*Last verified: `2026-12-10 16:56 UTC`*
+*Last verified: `2026-12-12 00:49 UTC`*
