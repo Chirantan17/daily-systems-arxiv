@@ -1,12 +1,12 @@
 # ML Systems & Optimization
-> Automated ArXiv index | Synced: `2026-12-10 16:55 UTC`
+> Automated ArXiv index | Synced: `2026-12-12 00:49 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](http://arxiv.org/abs/2612.15467v1) | Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks.... |
-| `cs.DC` | [Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation](http://arxiv.org/abs/2612.15161v1) | The 188 GB 8-bit version of the Qwen3.8-Flash-Next mixture-of-experts model exceeds the 128 GB of unified memory on a DGX Spark. Each t... |
-| `cs.LG` | [Multi-LoRA Training: Synchronization Is All Devices Don't Need](http://arxiv.org/abs/2612.15016v1) | Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs st... |
-| `cs.DC` | [Ferry: Coordinated Expert Movement in Lossless Batched MoE Offloading](http://arxiv.org/abs/2612.14885v1) | Batching amortizes weight transfers when offloading dense LLMs, yet it can backfire for mixture-of-experts (MoE) models. Because reques... |
-| `cs.LG` | [Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework](http://arxiv.org/abs/2612.14697v1) | Federated learning (FL) has been growing rapidly in recent years, thanks to its advantages in enhancing privacy and security while main... |
+| `cs.LG` | [PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training](http://arxiv.org/abs/2612.17260v1) | In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines th... |
+| `cs.LG` | [VIGIL: Variance-Informed Latent Guidance for Private Time Series Generation](http://arxiv.org/abs/2612.16803v1) | Hosting time series diffusion models on third-party servers offers ubiquitous client access. But sharing raw time series with servers r... |
+| `cs.LG` | [CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training](http://arxiv.org/abs/2612.16393v1) | Reinforcement learning (RL) post-training alternates between generating response trajectories during rollout and updating policy weight... |
+| `cs.LG` | [KVCC: Compiling KV Cache Optimizations into Production Inference Engines](http://arxiv.org/abs/2612.16243v1) | KV cache optimizations, i.e., methods that modify the shape, data type, or content of the KV cache of LLMs, show large throughput gains... |
+| `cs.DC` | [BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving](http://arxiv.org/abs/2612.16196v1) | Agentic LLM workloads reuse long, growing contexts across many turns. Serving systems therefore cache KV tensors in a storage hierarchy... |
 
-*Last verified: `2026-12-10 16:55 UTC`*
+*Last verified: `2026-12-12 00:49 UTC`*
