@@ -1,5 +1,5 @@
 # Hardware Architecture & Accelerators
-> Automated ArXiv index | Synced: `2026-12-11 09:28 UTC`
+> Automated ArXiv index | Synced: `2026-12-12 16:57 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.AR` | [A Ray-Tracing GPU Simulator Calibrated Through LLM Agents](http://arxiv.org/abs/2612.17039v1) | Real-time ray tracing has turned the GPU's ray-tracing (RT) hardware into an active topic of architecture research. Vulkan-Sim, the pub... |
 | `quant-ph` | [EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles](http://arxiv.org/abs/2612.16842v1) | Near-term noisy intermediate-scale quantum (NISQ) processors are constrained by limited qubit capacity, connectivity, and coherence, pr... |
 
-*Last verified: `2026-12-11 09:28 UTC`*
+*Last verified: `2026-12-12 16:57 UTC`*
