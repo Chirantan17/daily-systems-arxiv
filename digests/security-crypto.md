@@ -1,5 +1,5 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-11 09:29 UTC`
+> Automated ArXiv index | Synced: `2026-12-12 09:57 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.CR` | [An Autonomous AI Agent for Validating External Attack-Surface Exploitability](http://arxiv.org/abs/2612.17044v1) | Knowing which of an organisations exposed services an unauthenticated attacker could actually turn into a foothold is a defensive quest... |
 | `cs.CR` | [CAST: Composable Attack Scenarios with Traceable Labels](http://arxiv.org/abs/2612.17030v1) | Intrusion detection research depends on datasets whose environments, activities, telemetry, and labels are costly to revise once releas... |
 
-*Last verified: `2026-12-11 09:29 UTC`*
+*Last verified: `2026-12-12 09:57 UTC`*
