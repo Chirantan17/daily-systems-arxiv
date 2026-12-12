@@ -1,5 +1,5 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-12 00:49 UTC`
+> Automated ArXiv index | Synced: `2026-12-12 09:57 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.AR` | [A Ray-Tracing GPU Simulator Calibrated Through LLM Agents](http://arxiv.org/abs/2612.17039v1) | Real-time ray tracing has turned the GPU's ray-tracing (RT) hardware into an active topic of architecture research. Vulkan-Sim, the pub... |
 | `cs.OS` | [NOAH: Rethinking Thrashing in CXL Tiered Memory](http://arxiv.org/abs/2612.16915v1) | CXL tiered memory keeps hot pages in local DRAM and cold pages in slower CXL memory. State-of-the-art tiering systems thrash, moving pa... |
 
-*Last verified: `2026-12-12 00:49 UTC`*
+*Last verified: `2026-12-12 09:57 UTC`*
