@@ -1,5 +1,5 @@
 # Compilers & Programming Languages
-> Automated ArXiv index | Synced: `2026-12-11 18:16 UTC`
+> Automated ArXiv index | Synced: `2026-12-12 06:29 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.PL` | [Normalization By Evaluation of Higher-Order Rows](http://arxiv.org/abs/2612.15867v1) | Row types map labels to types, and are used to structurally type records and variants. The presence of higher-order rows, in which labe... |
 | `cs.LO` | [Abstract Interpretation for Linear Temporal Logic Semantics: Syntax-Directed Congruences for Temporal Verification](http://arxiv.org/abs/2612.15770v1) | We construct finite-index monoid congruences directly from linear temporal logic (LTL) formulas over finite and infinite words. Our Unt... |
 
-*Last verified: `2026-12-11 18:16 UTC`*
+*Last verified: `2026-12-12 06:29 UTC`*
