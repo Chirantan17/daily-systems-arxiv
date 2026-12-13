@@ -1,5 +1,5 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-11 06:32 UTC`
+> Automated ArXiv index | Synced: `2026-12-13 23:07 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.NI` | [Caerus: Data-Plane Localized Failure Recovery for LEO Satellite Traffic Engineering](http://arxiv.org/abs/2612.16766v1) | The rapid deployment of low Earth orbit (LEO) satellite constellations has established high-throughput space-based networking as a core... |
 | `cs.NI` | [Aqua: A Linear-Time Fast Reroute Framework for Satellite Networks](http://arxiv.org/abs/2612.16756v1) | Large-scale low Earth orbit (LEO) satellite networks require fast rerouting to maintain reliable communication under inter-satellite li... |
 
-*Last verified: `2026-12-11 06:32 UTC`*
+*Last verified: `2026-12-13 23:07 UTC`*
