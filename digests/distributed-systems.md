@@ -1,5 +1,5 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-12 16:56 UTC`
+> Automated ArXiv index | Synced: `2026-12-13 05:10 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DC` | [DAM: Accelerating Out-of-Core GNN Training by Co-Optimizing Feature Access Shaping and NVMe Command Formation](http://arxiv.org/abs/2612.16987v1) | Offloading node feature tables to solid-state drives (SSDs) enables billion-scale out-of-core (OOC) graph neural network (GNN) training... |
 | `cs.DC` | [Dual-Column Tensor Parallelism for MoE Inference](http://arxiv.org/abs/2612.16928v1) | Mixture-of-experts (MoE) layers account for a substantial fraction of large language model (LLM) inference latency and are distributed ... |
 
-*Last verified: `2026-12-12 16:56 UTC`*
+*Last verified: `2026-12-13 05:10 UTC`*
