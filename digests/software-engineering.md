@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-11 00:39 UTC`
+> Automated ArXiv index | Synced: `2026-12-13 07:47 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.SE` | [Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode](http://arxiv.org/abs/2612.15434v1) | Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on ... |
-| `cs.SE` | [Diffo: Differential Auditing of Formalizations of Code](http://arxiv.org/abs/2612.15219v1) | Developers and coding agents increasingly label existing software "verified in Lean" after writing a formal verification model in a pro... |
-| `math.OC` | [A Human in the Loop LLM Expert Pipeline for Formulating Operations Research Problems](http://arxiv.org/abs/2612.14832v1) | Large Language Models (LLMs) can now automate part of the formulation of Operations Research problems, but a structural limitation rema... |
-| `cs.AI` | [The Shelf Life of LLM Findings](http://arxiv.org/abs/2612.14811v1) | Published findings about large language models (LLMs) shape research, deployment decisions, and public perception about LLM capabilitie... |
-| `cs.SE` | [Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap](http://arxiv.org/abs/2612.14807v1) | AI coding agents are changing what developers produce: instead of code, developers increasingly express intent, i.e., goals, requiremen... |
+| `cs.SE` | [How AI Agents Refactor, and How We Perceive It](http://arxiv.org/abs/2612.17282v1) | Artificial intelligence (AI) coding agents are rapidly gaining traction and are increasingly employed across a wide range of software e... |
+| `cs.LG` | [AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems](http://arxiv.org/abs/2612.17228v1) | Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluati... |
+| `cs.SE` | [Does One Question Suffice? Single-Turn Clarification for Underspecified Code Generation](http://arxiv.org/abs/2612.17115v1) | A natural-language prompt can leave the behavior of a program open to interpretation. If a code model can ask the user one question to ... |
+| `cs.AI` | [From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM](http://arxiv.org/abs/2612.16993v1) | AI4Code models have made "vibe-coding" routine, yet the correctness of AI-generated code still rests on testing, not verification. As a... |
+| `cs.AI` | [Reliability Must Be A Protocol-Level Requirement of the Agentic Web](http://arxiv.org/abs/2612.16953v1) | Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinati... |
 
-*Last verified: `2026-12-11 00:39 UTC`*
+*Last verified: `2026-12-13 07:47 UTC`*
