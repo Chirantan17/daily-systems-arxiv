@@ -1,5 +1,5 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-11 18:15 UTC`
+> Automated ArXiv index | Synced: `2026-12-13 16:02 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.CR` | [HESTIA: Storage-Centric Algorithm-Hardware Co-Design for Efficient Query Processing on Homomorphically Encrypted Databases](http://arxiv.org/abs/2612.16627v1) | Homomorphic encryption (HE) enables relational queries to run directly on an encrypted database without decryption, providing strong pr... |
 | `cs.AI` | [Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling](http://arxiv.org/abs/2612.16509v1) | As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must rea... |
 
-*Last verified: `2026-12-11 18:15 UTC`*
+*Last verified: `2026-12-13 16:02 UTC`*
