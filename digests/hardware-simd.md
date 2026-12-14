@@ -1,12 +1,12 @@
 # Hardware Architecture & Accelerators
-> Automated ArXiv index | Synced: `2026-12-13 16:03 UTC`
+> Automated ArXiv index | Synced: `2026-12-14 04:21 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.AR` | [From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking](http://arxiv.org/abs/2612.17179v1) | Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challeng... |
-| `cs.AR` | [Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning](http://arxiv.org/abs/2612.17157v1) | Large language models (LLMs) now produce impressive register-transfer level (RTL) designs, and they are being adopted as assistants for... |
-| `cs.AR` | [Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU](http://arxiv.org/abs/2612.17137v1) | Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requirin... |
-| `cs.AR` | [A Ray-Tracing GPU Simulator Calibrated Through LLM Agents](http://arxiv.org/abs/2612.17039v1) | Real-time ray tracing has turned the GPU's ray-tracing (RT) hardware into an active topic of architecture research. Vulkan-Sim, the pub... |
-| `quant-ph` | [EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles](http://arxiv.org/abs/2612.16842v1) | Near-term noisy intermediate-scale quantum (NISQ) processors are constrained by limited qubit capacity, connectivity, and coherence, pr... |
+| `cs.AR` | [TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators](http://arxiv.org/abs/2612.18973v1) | Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in ... |
+| `cs.AR` | [Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme](http://arxiv.org/abs/2612.18788v1) | Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU c... |
+| `cs.AR` | [Axilicon: Lean 4 Framework for Multi-Level Hardware Verification](http://arxiv.org/abs/2612.18767v1) | A chip reaches tape-out on a checklist: simulation coverage, property checks, an RTL-to-gate equivalence check, a CDC review, timing an... |
+| `cs.SD` | [Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers](http://arxiv.org/abs/2612.18764v1) | Continuous streaming keyword spotting (KWS) and full-duplex barge-in on IoT microcontrollers remain challenging despite strong offline ... |
+| `cs.AR` | [A 1.8-V Second-Order VCO Delta-Sigma ADC with Linear V-to-I and On-Chip Sinc^3 CIC in 130-nm CMOS](http://arxiv.org/abs/2612.18739v1) | We present a 1.8-V pseudo-differential second-order continuous-time VCO Delta-Sigma ADC in SkyWater 130-nm CMOS designed, laid out, and... |
 
-*Last verified: `2026-12-13 16:03 UTC`*
+*Last verified: `2026-12-14 04:21 UTC`*
