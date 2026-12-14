@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-13 07:47 UTC`
+> Automated ArXiv index | Synced: `2026-12-14 08:20 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.SE` | [How AI Agents Refactor, and How We Perceive It](http://arxiv.org/abs/2612.17282v1) | Artificial intelligence (AI) coding agents are rapidly gaining traction and are increasingly employed across a wide range of software e... |
-| `cs.LG` | [AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems](http://arxiv.org/abs/2612.17228v1) | Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluati... |
-| `cs.SE` | [Does One Question Suffice? Single-Turn Clarification for Underspecified Code Generation](http://arxiv.org/abs/2612.17115v1) | A natural-language prompt can leave the behavior of a program open to interpretation. If a code model can ask the user one question to ... |
-| `cs.AI` | [From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM](http://arxiv.org/abs/2612.16993v1) | AI4Code models have made "vibe-coding" routine, yet the correctness of AI-generated code still rests on testing, not verification. As a... |
-| `cs.AI` | [Reliability Must Be A Protocol-Level Requirement of the Agentic Web](http://arxiv.org/abs/2612.16953v1) | Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinati... |
+| `cs.SE` | [Control Flow Trace Recording for Debugging, Testing, and Partial Verification (extended version)](http://arxiv.org/abs/2612.18879v1) | Control flow trace recording is a technique for recording the control flow of a program run without storing memory states. It is more e... |
+| `quant-ph` | [PyQuantumKit: Portable quantum programming across heterogeneous software stacks and hardware architectures](http://arxiv.org/abs/2612.18730v1) | Cross-platform quantum computing requires both portable circuit construction and consistent interpretation of measurement outcomes. We ... |
+| `cs.AI` | [ReachabilityBench: Diagnosing LLMs on Controlled Method-Reachability Tasks](http://arxiv.org/abs/2612.18450v1) | Large language models have been used for a variety of software engineering tasks. Existing benchmarks assess these models mostly based ... |
+| `cs.SE` | [Prototype Development and Initial Evaluation of an AST-Based Tool for Detecting the Year 2038 Problem](http://arxiv.org/abs/2612.18319v1) | The Year 2038 problem is the overflow of the signed 32-bit time_t type on January 19, 2038. Even after time_t is widened to 64 bits, de... |
+| `cs.CR` | [Behind the Façade: Towards Automated Fingerprinting and Identification of TLS Server Libraries](http://arxiv.org/abs/2612.18289v1) | Transport Layer Security (TLS) is the predominant protocol for ensuring the security of Internet communications. While numerous vulnera... |
 
-*Last verified: `2026-12-13 07:47 UTC`*
+*Last verified: `2026-12-14 08:20 UTC`*
