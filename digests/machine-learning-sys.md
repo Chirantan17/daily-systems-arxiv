@@ -1,12 +1,12 @@
 # ML Systems & Optimization
-> Automated ArXiv index | Synced: `2026-12-13 23:06 UTC`
+> Automated ArXiv index | Synced: `2026-12-14 17:31 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training](http://arxiv.org/abs/2612.17260v1) | In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines th... |
-| `cs.LG` | [VIGIL: Variance-Informed Latent Guidance for Private Time Series Generation](http://arxiv.org/abs/2612.16803v1) | Hosting time series diffusion models on third-party servers offers ubiquitous client access. But sharing raw time series with servers r... |
-| `cs.LG` | [CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training](http://arxiv.org/abs/2612.16393v1) | Reinforcement learning (RL) post-training alternates between generating response trajectories during rollout and updating policy weight... |
-| `cs.LG` | [KVCC: Compiling KV Cache Optimizations into Production Inference Engines](http://arxiv.org/abs/2612.16243v1) | KV cache optimizations, i.e., methods that modify the shape, data type, or content of the KV cache of LLMs, show large throughput gains... |
-| `cs.DC` | [BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving](http://arxiv.org/abs/2612.16196v1) | Agentic LLM workloads reuse long, growing contexts across many turns. Serving systems therefore cache KV tensors in a storage hierarchy... |
+| `cs.PL` | [KCert: A Verified Optimizing Compiler for GPU Kernels](http://arxiv.org/abs/2612.18795v1) | AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels i... |
+| `cs.PF` | [OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution](http://arxiv.org/abs/2612.18701v1) | Modern GPU deep-learning compilers such as TorchInductor and Triton emit PTX intermediate code and delegate final register allocation, ... |
+| `cs.LG` | [Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs](http://arxiv.org/abs/2612.18616v1) | Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bound... |
+| `cs.PF` | [Auditing Acceptance-Curve Transfer for MTP Serving Under a Joint Latency Objective](http://arxiv.org/abs/2612.18125v1) | We compare the choice and predicted benefit of enabling multi-token prediction (MTP) on a Qwen3.8-27B chat replay using acceptance curv... |
+| `cs.DC` | [Unison: Unifying Weight Synchronization and Weight Offloading for LLM RL Post-Training via CXL Memory Pool](http://arxiv.org/abs/2612.18092v1) | Reinforcement learning (RL) post-training of large language models runs a trainer and rollout workers on dedicated GPUs, so the rollout... |
 
-*Last verified: `2026-12-13 23:06 UTC`*
+*Last verified: `2026-12-14 17:31 UTC`*
