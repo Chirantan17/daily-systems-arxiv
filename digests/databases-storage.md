@@ -1,12 +1,12 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-13 16:02 UTC`
+> Automated ArXiv index | Synced: `2026-12-14 04:21 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DB` | [TFA: Adapting Tabular Foundation Models for Query Execution Time Prediction](http://arxiv.org/abs/2612.17238v1) | Accurate query execution time prediction is important for effective database management. However, we identify three limitations in exis... |
-| `cs.DB` | [DataGEMS - Next Generation Intelligent Dataset Search](http://arxiv.org/abs/2612.16945v1) | Data is an asset that spurs innovation, drives decision making, improves operations and impacts science, environment, health, energy, e... |
-| `cs.AI` | [From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents](http://arxiv.org/abs/2612.16865v1) | Data agents are increasingly deployed in enterprise analytical platforms, where they serve sustained workloads of queries over the data... |
-| `cs.CR` | [HESTIA: Storage-Centric Algorithm-Hardware Co-Design for Efficient Query Processing on Homomorphically Encrypted Databases](http://arxiv.org/abs/2612.16627v1) | Homomorphic encryption (HE) enables relational queries to run directly on an encrypted database without decryption, providing strong pr... |
-| `cs.AI` | [Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling](http://arxiv.org/abs/2612.16509v1) | As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must rea... |
+| `cs.LG` | [GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion](http://arxiv.org/abs/2612.18850v1) | Relational databases (RDBs) have attracted increasing attention for representing structured tabular data through multiple tables connec... |
+| `cs.ET` | [An Improved RDF Representation of the Asset Administration Shell](http://arxiv.org/abs/2612.18698v1) | The Asset Administration Shell (AAS) is a framework for managing industrial Digital Twin (DT) information. Next to serializations in XM... |
+| `cs.DB` | [Machine-Checking Two Years of Database Theory Complexity Results, with Logic and with Machines](http://arxiv.org/abs/2612.18682v1) | Hardness and completeness results are among the most common contributions of database theory papers, and their proofs are almost never ... |
+| `cs.DB` | [New Compilation Lower Bounds for Lineages](http://arxiv.org/abs/2612.18629v1) | An important object in database theory is the lineage of a query over a database, which intuitively encodes information about why a que... |
+| `cs.DB` | [Cypher2Text: Schema-Guided Generation with Structural Encoding and Large Language Models](http://arxiv.org/abs/2612.18626v1) | Cypher, Neo4j's graph query language, represents directed paths, variable-length traversals, and topological constraints that differ fu... |
 
-*Last verified: `2026-12-13 16:02 UTC`*
+*Last verified: `2026-12-14 04:21 UTC`*
