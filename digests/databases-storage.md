@@ -1,5 +1,5 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-14 04:21 UTC`
+> Automated ArXiv index | Synced: `2026-12-14 08:20 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DB` | [New Compilation Lower Bounds for Lineages](http://arxiv.org/abs/2612.18629v1) | An important object in database theory is the lineage of a query over a database, which intuitively encodes information about why a que... |
 | `cs.DB` | [Cypher2Text: Schema-Guided Generation with Structural Encoding and Large Language Models](http://arxiv.org/abs/2612.18626v1) | Cypher, Neo4j's graph query language, represents directed paths, variable-length traversals, and topological constraints that differ fu... |
 
-*Last verified: `2026-12-14 04:21 UTC`*
+*Last verified: `2026-12-14 08:20 UTC`*
