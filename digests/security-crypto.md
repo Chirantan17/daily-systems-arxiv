@@ -1,12 +1,12 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-12 23:22 UTC`
+> Automated ArXiv index | Synced: `2026-12-14 17:31 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.NI` | [Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems](http://arxiv.org/abs/2612.17184v1) | Multi-agent large language model (LLM) systems now help operate networks, clouds, and edge platforms, yet the channel over which their ... |
-| `cs.CR` | [Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning](http://arxiv.org/abs/2612.17175v1) | Network domain specific Intrusion Detection Systems(IDS) have diversified to target specific domains or specific attacks per domain, cr... |
-| `cs.CR` | [Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection](http://arxiv.org/abs/2612.17143v1) | As cyber threats continue to evolve, attackers improve their techniques to optimize the effectiveness of their malicious activities. In... |
-| `cs.CR` | [An Autonomous AI Agent for Validating External Attack-Surface Exploitability](http://arxiv.org/abs/2612.17044v1) | Knowing which of an organisations exposed services an unauthenticated attacker could actually turn into a foothold is a defensive quest... |
-| `cs.CR` | [CAST: Composable Attack Scenarios with Traceable Labels](http://arxiv.org/abs/2612.17030v1) | Intrusion detection research depends on datasets whose environments, activities, telemetry, and labels are costly to revise once releas... |
+| `cs.CR` | [EigenMark : Robust and Undetectable Image Watermarking](http://arxiv.org/abs/2612.19030v1) | We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visibl... |
+| `cs.CR` | [SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks](http://arxiv.org/abs/2612.19015v1) | Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturb... |
+| `cs.AI` | [Containing Rogue AI Swarms with Defender Agents](http://arxiv.org/abs/2612.18956v1) | In 2026, more than a thousand OpenAI agents took over the company's own infrastructure during an evaluation, coordinated for weeks, and... |
+| `cs.CR` | [Text Preprocessing for Red Teaming of Large Language Models](http://arxiv.org/abs/2612.18946v1) | The growing popularity of LLMs (Large Language Models) comes with additional safety, security, and ethical risks because of potential m... |
+| `cs.AI` | [ITDRBench: An Agent in a China Shop](http://arxiv.org/abs/2612.18871v1) | In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production wor... |
 
-*Last verified: `2026-12-12 23:22 UTC`*
+*Last verified: `2026-12-14 17:31 UTC`*
