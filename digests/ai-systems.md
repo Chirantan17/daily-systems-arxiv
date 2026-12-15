@@ -1,12 +1,12 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-14 17:31 UTC`
+> Automated ArXiv index | Synced: `2026-12-15 21:44 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CR` | [EigenMark : Robust and Undetectable Image Watermarking](http://arxiv.org/abs/2612.19030v1) | We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visibl... |
-| `cs.LG` | [Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs](http://arxiv.org/abs/2612.19029v1) | Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predo... |
-| `cs.AI` | [HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](http://arxiv.org/abs/2612.19018v1) | Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inh... |
-| `cs.CR` | [SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks](http://arxiv.org/abs/2612.19015v1) | Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturb... |
-| `math.OC` | [L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse](http://arxiv.org/abs/2612.18998v1) | We propose a learning framework for families of two-stage stochastic programs (2SP) with binary first-stage decisions and continuous re... |
+| `cs.RO` | [SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](http://arxiv.org/abs/2612.22962v1) | General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical wor... |
+| `cs.LG` | [Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis](http://arxiv.org/abs/2612.22960v1) | Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realizatio... |
+| `cs.LG` | [Provenance Tracing for World Models: Was This Agent Trained in My World Model?](http://arxiv.org/abs/2612.22953v1) | World models have become foundational environments for agent training, as training in imagination is more efficient than collecting exp... |
+| `cs.IR` | [FiGen: Fine-Grained Generation for Interaction-Enhanced Pre-Ranking in Short-Video Search](http://arxiv.org/abs/2612.22932v1) | Short-video search pre-ranking must score thousands of candidate videos per query under strict latency constraints. The prevailing two-... |
+| `cs.LG` | [The minimax regret of convex bandits on an interval](http://arxiv.org/abs/2612.22929v1) | We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and conve... |
 
-*Last verified: `2026-12-14 17:31 UTC`*
+*Last verified: `2026-12-15 21:44 UTC`*
