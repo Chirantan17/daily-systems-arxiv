@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-14 08:20 UTC`
+> Automated ArXiv index | Synced: `2026-12-15 10:44 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.SE` | [Control Flow Trace Recording for Debugging, Testing, and Partial Verification (extended version)](http://arxiv.org/abs/2612.18879v1) | Control flow trace recording is a technique for recording the control flow of a program run without storing memory states. It is more e... |
-| `quant-ph` | [PyQuantumKit: Portable quantum programming across heterogeneous software stacks and hardware architectures](http://arxiv.org/abs/2612.18730v1) | Cross-platform quantum computing requires both portable circuit construction and consistent interpretation of measurement outcomes. We ... |
-| `cs.AI` | [ReachabilityBench: Diagnosing LLMs on Controlled Method-Reachability Tasks](http://arxiv.org/abs/2612.18450v1) | Large language models have been used for a variety of software engineering tasks. Existing benchmarks assess these models mostly based ... |
-| `cs.SE` | [Prototype Development and Initial Evaluation of an AST-Based Tool for Detecting the Year 2038 Problem](http://arxiv.org/abs/2612.18319v1) | The Year 2038 problem is the overflow of the signed 32-bit time_t type on January 19, 2038. Even after time_t is widened to 64 bits, de... |
-| `cs.CR` | [Behind the Façade: Towards Automated Fingerprinting and Identification of TLS Server Libraries](http://arxiv.org/abs/2612.18289v1) | Transport Layer Security (TLS) is the predominant protocol for ensuring the security of Internet communications. While numerous vulnera... |
+| `cs.AI` | [BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](http://arxiv.org/abs/2612.22935v1) | Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their wei... |
+| `cs.SE` | [SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry](http://arxiv.org/abs/2612.22869v1) | In software development, design, test design, verification and repair, and specification change are often treated in separate framework... |
+| `cs.SE` | [Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories](http://arxiv.org/abs/2612.22849v1) | Coding agents often try a task several times, and a scoring model picks the attempt to keep. We checked those picks against the project... |
+| `cs.CV` | [YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO](http://arxiv.org/abs/2612.22727v1) | YOLOEZ is an open-source, cross-platform desktop application that provides a complete, no-code pipeline for developing and deploying YO... |
+| `cs.SE` | [Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries](http://arxiv.org/abs/2612.22549v1) | Recent studies have shown that Large Language Models (LLMs) leave distinctive stylistic fingerprints in generated source code. However,... |
 
-*Last verified: `2026-12-14 08:20 UTC`*
+*Last verified: `2026-12-15 10:44 UTC`*
