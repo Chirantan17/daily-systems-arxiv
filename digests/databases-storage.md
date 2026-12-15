@@ -1,12 +1,12 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-14 08:20 UTC`
+> Automated ArXiv index | Synced: `2026-12-15 10:44 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion](http://arxiv.org/abs/2612.18850v1) | Relational databases (RDBs) have attracted increasing attention for representing structured tabular data through multiple tables connec... |
-| `cs.ET` | [An Improved RDF Representation of the Asset Administration Shell](http://arxiv.org/abs/2612.18698v1) | The Asset Administration Shell (AAS) is a framework for managing industrial Digital Twin (DT) information. Next to serializations in XM... |
-| `cs.DB` | [Machine-Checking Two Years of Database Theory Complexity Results, with Logic and with Machines](http://arxiv.org/abs/2612.18682v1) | Hardness and completeness results are among the most common contributions of database theory papers, and their proofs are almost never ... |
-| `cs.DB` | [New Compilation Lower Bounds for Lineages](http://arxiv.org/abs/2612.18629v1) | An important object in database theory is the lineage of a query over a database, which intuitively encodes information about why a que... |
-| `cs.DB` | [Cypher2Text: Schema-Guided Generation with Structural Encoding and Large Language Models](http://arxiv.org/abs/2612.18626v1) | Cypher, Neo4j's graph query language, represents directed paths, variable-length traversals, and topological constraints that differ fu... |
+| `cs.DB` | [Verifiable Data Readiness: A Zero-Knowledge Approach to Privacy-Preserving Dataset Auditing](http://arxiv.org/abs/2612.22355v1) | Auditing the quality of datasets used to train Artificial Intelligence (AI) systems is essential to ensure fairness, reliability, and r... |
+| `cs.DB` | [From OWL to Wikibase: Remodelling, Migration and Rule-Based Validation of a Knowledge Graph for Mathematical Models](http://arxiv.org/abs/2612.21995v1) | Migrating a formally modelled OWL ontology into Wikidata or another Wikibase instance is often treated as a structural mapping problem:... |
+| `cs.DB` | [Rethinking Vector Search in Databases with Local Indexes](http://arxiv.org/abs/2612.21906v1) | We propose to rethink vector indexing in databases by adapting vector storage and lookup to the facilities of a DBMS, rather than bolti... |
+| `cs.CV` | [What a Machine Learning Pipeline Does Not See: An Audit of the MESSENGER MDIS Image Archive and Its Specification](http://arxiv.org/abs/2612.21725v1) | Machine learning studies train on scientific image archives whose values take their meaning from context held elsewhere: labels, index ... |
+| `cs.DB` | [Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation](http://arxiv.org/abs/2612.21696v1) | Production search and recommendation return hundreds to thousands of results for downstream reranking. Existing disk-based ANNS systems... |
 
-*Last verified: `2026-12-14 08:20 UTC`*
+*Last verified: `2026-12-15 10:44 UTC`*
