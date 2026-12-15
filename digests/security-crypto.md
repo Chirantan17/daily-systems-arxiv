@@ -1,12 +1,12 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-14 17:31 UTC`
+> Automated ArXiv index | Synced: `2026-12-15 14:29 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CR` | [EigenMark : Robust and Undetectable Image Watermarking](http://arxiv.org/abs/2612.19030v1) | We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visibl... |
-| `cs.CR` | [SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks](http://arxiv.org/abs/2612.19015v1) | Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturb... |
-| `cs.AI` | [Containing Rogue AI Swarms with Defender Agents](http://arxiv.org/abs/2612.18956v1) | In 2026, more than a thousand OpenAI agents took over the company's own infrastructure during an evaluation, coordinated for weeks, and... |
-| `cs.CR` | [Text Preprocessing for Red Teaming of Large Language Models](http://arxiv.org/abs/2612.18946v1) | The growing popularity of LLMs (Large Language Models) comes with additional safety, security, and ethical risks because of potential m... |
-| `cs.AI` | [ITDRBench: An Agent in a China Shop](http://arxiv.org/abs/2612.18871v1) | In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production wor... |
+| `cs.CR` | [Under the Streetlight: Comparing Security Research Attention with Exploitation Records](http://arxiv.org/abs/2612.22662v1) | Switching exploitation records reverses the apparent gap between research attention and observed exploitation for network edge applianc... |
+| `cs.CR` | [SUSTAIN-ATT&CK: Multimodal Technique Attribution under Restricted Log Access](http://arxiv.org/abs/2612.22565v1) | Privacy policies can restrict access to logs needed to identify adversarial techniques in large-scale edge-cloud systems that enable fu... |
+| `cs.CR` | [Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark](http://arxiv.org/abs/2612.22551v1) | An AI agent that works on a task for hours reads far more than it was asked, and compressing that material decides what evidence it can... |
+| `cs.CR` | [VSGuard: Catching Malicious IDE Extensions via Causal Provenance and Virtual-Time Detonation](http://arxiv.org/abs/2612.22547v1) | Integrated Development Environment (IDE) extension marketplaces, such as the Visual Studio Code (VS Code) Marketplace, have become a cr... |
+| `cs.CR` | [On the Limitations of Client-Side Backdoor Defenses in Federated Learning](http://arxiv.org/abs/2612.22543v1) | Backdoor attacks in federated learning (FL) have attracted extensive research, yielding an ever-growing landscape of attacks and defens... |
 
-*Last verified: `2026-12-14 17:31 UTC`*
+*Last verified: `2026-12-15 14:29 UTC`*
