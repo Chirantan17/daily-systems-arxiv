@@ -1,5 +1,5 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-15 10:44 UTC`
+> Automated ArXiv index | Synced: `2026-12-15 14:29 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.CV` | [YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO](http://arxiv.org/abs/2612.22727v1) | YOLOEZ is an open-source, cross-platform desktop application that provides a complete, no-code pipeline for developing and deploying YO... |
 | `cs.SE` | [Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries](http://arxiv.org/abs/2612.22549v1) | Recent studies have shown that Large Language Models (LLMs) leave distinctive stylistic fingerprints in generated source code. However,... |
 
-*Last verified: `2026-12-15 10:44 UTC`*
+*Last verified: `2026-12-15 14:29 UTC`*
