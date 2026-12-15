@@ -1,12 +1,12 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-13 05:10 UTC`
+> Automated ArXiv index | Synced: `2026-12-15 04:03 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training](http://arxiv.org/abs/2612.17260v1) | In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines th... |
-| `cs.DC` | [Self-Stabilizing Ranking and Leader Election with Distributed Dual Bases](http://arxiv.org/abs/2612.17046v1) | In a population of $n$ anonymous agents, self-stabilizing ranking requires the agents to reach distinct ranks in $[n]$ from arbitrary s... |
-| `cs.DC` | [When Does Periodic Synchronization Improve Time to Accuracy? A Characterization of Data-Parallel Deep Learning over Physical and Emulated Wide-Area Networks](http://arxiv.org/abs/2612.17020v1) | Distributed Data Parallel (DDP) communicates at every optimization step, which can make communication the main training cost when worke... |
-| `cs.DC` | [DAM: Accelerating Out-of-Core GNN Training by Co-Optimizing Feature Access Shaping and NVMe Command Formation](http://arxiv.org/abs/2612.16987v1) | Offloading node feature tables to solid-state drives (SSDs) enables billion-scale out-of-core (OOC) graph neural network (GNN) training... |
-| `cs.DC` | [Dual-Column Tensor Parallelism for MoE Inference](http://arxiv.org/abs/2612.16928v1) | Mixture-of-experts (MoE) layers account for a substantial fraction of large language model (LLM) inference latency and are distributed ... |
+| `cs.CL` | [NexTron: Next-Generation Training Engine for Frontier Models](http://arxiv.org/abs/2612.20313v1) | The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic ... |
+| `cs.DC` | [ByzPy: A Scalable Multi-Backend Actor System for Byzantine-Robust Learning](http://arxiv.org/abs/2612.20311v1) | Byzantine machine learning studies how to train accurate models when some workers may behave arbitrarily due to corrupted data, faults,... |
+| `cs.LG` | [Learning Libraries of Scheduling Heuristics with Verifiable Rewards](http://arxiv.org/abs/2612.20271v1) | NP-hard problems are expensive to solve exactly at scale, so practitioners resort to heuristics, hand-written rules that execute quickl... |
+| `cs.DC` | [Generating Representative Microservice Benchmarks with Palette](http://arxiv.org/abs/2612.20183v1) | Researchers need production-scale microservice systems to evaluate new techniques. However, access to production deployments is limited... |
+| `cs.DC` | [Kustodian: Discovering Cloud Telemetry Semantics for Agentic Querying](http://arxiv.org/abs/2612.20169v1) | Production telemetry is easy to collect but hard to interpret. Tables expose column names and types, but not what the data means, creat... |
 
-*Last verified: `2026-12-13 05:10 UTC`*
+*Last verified: `2026-12-15 04:03 UTC`*
