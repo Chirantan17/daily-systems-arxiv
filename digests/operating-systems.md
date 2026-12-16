@@ -1,12 +1,12 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-12 09:57 UTC`
+> Automated ArXiv index | Synced: `2026-12-16 03:10 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.AR` | [From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking](http://arxiv.org/abs/2612.17179v1) | Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challeng... |
-| `cs.AR` | [Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning](http://arxiv.org/abs/2612.17157v1) | Large language models (LLMs) now produce impressive register-transfer level (RTL) designs, and they are being adopted as assistants for... |
-| `cs.AR` | [Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU](http://arxiv.org/abs/2612.17137v1) | Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requirin... |
-| `cs.AR` | [A Ray-Tracing GPU Simulator Calibrated Through LLM Agents](http://arxiv.org/abs/2612.17039v1) | Real-time ray tracing has turned the GPU's ray-tracing (RT) hardware into an active topic of architecture research. Vulkan-Sim, the pub... |
-| `cs.OS` | [NOAH: Rethinking Thrashing in CXL Tiered Memory](http://arxiv.org/abs/2612.16915v1) | CXL tiered memory keeps hot pages in local DRAM and cold pages in slower CXL memory. State-of-the-art tiering systems thrash, moving pa... |
+| `cs.ET` | [CNMSearch: Residency-Preserving Whole-Program Compilation for Compute-Near-Memory Systems](http://arxiv.org/abs/2612.24197v1) | Compute-near-memory (CNM) systems place compute units next to DRAM banks, and memory vendors now build them, from UPMEM's PIM-enabled D... |
+| `cs.AR` | [Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters](http://arxiv.org/abs/2612.24012v1) | Interconnect provisioning is a first-order design problem for prefill/decode-disaggregated Mixture-of-Experts (MoE) serving, yet aggreg... |
+| `cs.OS` | [PACE: PCIe Arbitration for Co-located GPU Execution](http://arxiv.org/abs/2612.23957v1) | High GPU demands and expenses cause operators to frequently co-locate applications to improve GPU utilization. There is currently no ef... |
+| `cs.AR` | [AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents](http://arxiv.org/abs/2612.23942v1) | Natural-language analog-circuit generation must choose both a valid topology and continuous device values, yet simulator-based function... |
+| `cs.AR` | [SRAM Bitcell-Peripheral Co-Optimization Under Array-Level Yield Constraints](http://arxiv.org/abs/2612.23925v1) | SRAM peripheral circuits are shared across many bitcells. They are traditionally sized through single-cell or worst-case corner analysi... |
 
-*Last verified: `2026-12-12 09:57 UTC`*
+*Last verified: `2026-12-16 03:10 UTC`*
