@@ -1,12 +1,12 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-16 03:10 UTC`
+> Automated ArXiv index | Synced: `2026-12-16 08:50 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.ET` | [CNMSearch: Residency-Preserving Whole-Program Compilation for Compute-Near-Memory Systems](http://arxiv.org/abs/2612.24197v1) | Compute-near-memory (CNM) systems place compute units next to DRAM banks, and memory vendors now build them, from UPMEM's PIM-enabled D... |
-| `cs.AR` | [Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters](http://arxiv.org/abs/2612.24012v1) | Interconnect provisioning is a first-order design problem for prefill/decode-disaggregated Mixture-of-Experts (MoE) serving, yet aggreg... |
-| `cs.OS` | [PACE: PCIe Arbitration for Co-located GPU Execution](http://arxiv.org/abs/2612.23957v1) | High GPU demands and expenses cause operators to frequently co-locate applications to improve GPU utilization. There is currently no ef... |
-| `cs.AR` | [AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents](http://arxiv.org/abs/2612.23942v1) | Natural-language analog-circuit generation must choose both a valid topology and continuous device values, yet simulator-based function... |
-| `cs.AR` | [SRAM Bitcell-Peripheral Co-Optimization Under Array-Level Yield Constraints](http://arxiv.org/abs/2612.23925v1) | SRAM peripheral circuits are shared across many bitcells. They are traditionally sized through single-cell or worst-case corner analysi... |
+| `cs.OS` | [Selectable In-Pointer ECC Hardening for FreeRTOS](http://arxiv.org/abs/2612.25002v1) | Real-Time Operating Systems (RTOSes) play a crucial role in safety-critical domains. The corruption of a kernel pointer can compromise ... |
+| `cs.AR` | [AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout](http://arxiv.org/abs/2612.24915v1) | Binary verification gives no credit for repairing a broken connection if another remains open. Nominal simulation can miss failures und... |
+| `cs.AR` | [Reducing Photonic Accelerator Reprogramming by Aligning Consecutive Matrix Decompositions](http://arxiv.org/abs/2612.24764v1) | Photonic accelerators can perform a matrix-vector multiplication (MVM) in nanoseconds using a mesh of Mach-Zehnder interferometers (MZI... |
+| `cs.AR` | [Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill](http://arxiv.org/abs/2612.24686v1) | An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary a... |
+| `cs.AR` | [ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation](http://arxiv.org/abs/2612.24685v1) | Spiking neural networks (SNNs) have attracted increasing attention in applications such as communication systems and robotics due to th... |
 
-*Last verified: `2026-12-16 03:10 UTC`*
+*Last verified: `2026-12-16 08:50 UTC`*
