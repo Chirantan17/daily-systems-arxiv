@@ -1,12 +1,12 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-15 14:29 UTC`
+> Automated ArXiv index | Synced: `2026-12-16 08:50 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CR` | [Under the Streetlight: Comparing Security Research Attention with Exploitation Records](http://arxiv.org/abs/2612.22662v1) | Switching exploitation records reverses the apparent gap between research attention and observed exploitation for network edge applianc... |
-| `cs.CR` | [SUSTAIN-ATT&CK: Multimodal Technique Attribution under Restricted Log Access](http://arxiv.org/abs/2612.22565v1) | Privacy policies can restrict access to logs needed to identify adversarial techniques in large-scale edge-cloud systems that enable fu... |
-| `cs.CR` | [Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark](http://arxiv.org/abs/2612.22551v1) | An AI agent that works on a task for hours reads far more than it was asked, and compressing that material decides what evidence it can... |
-| `cs.CR` | [VSGuard: Catching Malicious IDE Extensions via Causal Provenance and Virtual-Time Detonation](http://arxiv.org/abs/2612.22547v1) | Integrated Development Environment (IDE) extension marketplaces, such as the Visual Studio Code (VS Code) Marketplace, have become a cr... |
-| `cs.CR` | [On the Limitations of Client-Side Backdoor Defenses in Federated Learning](http://arxiv.org/abs/2612.22543v1) | Backdoor attacks in federated learning (FL) have attracted extensive research, yielding an ever-growing landscape of attacks and defens... |
+| `cs.CR` | [Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation](http://arxiv.org/abs/2612.25038v1) | Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access... |
+| `cs.CR` | [Adaptive Agents Under Layered Defenses: A Live Empirical Study of Cyber Attacks, Detection, and Investigation](http://arxiv.org/abs/2612.24947v1) | LLM agents can now scan, exploit, and move across networks at machine speed, yet offensive and defensive systems are still evaluated se... |
+| `cs.CR` | [Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies](http://arxiv.org/abs/2612.24760v1) | Selfish mining showed that Bitcoin's proof-of-work protocol is not incentive-compatible. Sapirshtein et al. then moved from one profita... |
+| `cs.CR` | [Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts](http://arxiv.org/abs/2612.24715v1) | Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add lit... |
+| `cs.CR` | [A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification](http://arxiv.org/abs/2612.24681v1) | Electronic voting systems face critical security challenges, including ballot privacy, coercion resistance, and trust centralisation. E... |
 
-*Last verified: `2026-12-15 14:29 UTC`*
+*Last verified: `2026-12-16 08:50 UTC`*
