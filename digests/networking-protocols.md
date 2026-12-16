@@ -1,5 +1,5 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-16 06:28 UTC`
+> Automated ArXiv index | Synced: `2026-12-16 18:22 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.NI` | [Dynamic Asynchronous Controller for Integrated Photonic Networks: Introducing CLAP](http://arxiv.org/abs/2612.24792v1) | With the increasing core counts in chip multiprocessors (CMPs), traditional electrical networks-on-chip (eNoCs) are facing limitations ... |
 | `cs.MA` | [How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents](http://arxiv.org/abs/2612.24761v1) | Multi-agent systems increasingly employ large language models (LLMs) as the decision-making mechanisms of autonomous agents that commun... |
 
-*Last verified: `2026-12-16 06:28 UTC`*
+*Last verified: `2026-12-16 18:22 UTC`*
