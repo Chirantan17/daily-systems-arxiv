@@ -1,5 +1,5 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-16 18:22 UTC`
+> Automated ArXiv index | Synced: `2026-12-16 21:40 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.AR` | [Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill](http://arxiv.org/abs/2612.24686v1) | An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary a... |
 | `cs.AR` | [ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation](http://arxiv.org/abs/2612.24685v1) | Spiking neural networks (SNNs) have attracted increasing attention in applications such as communication systems and robotics due to th... |
 
-*Last verified: `2026-12-16 18:22 UTC`*
+*Last verified: `2026-12-16 21:40 UTC`*
