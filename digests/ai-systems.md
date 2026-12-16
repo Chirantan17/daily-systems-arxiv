@@ -1,12 +1,12 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-16 03:10 UTC`
+> Automated ArXiv index | Synced: `2026-12-16 06:28 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CC` | [The Complexity of ReLU Network Surjectivity](http://arxiv.org/abs/2612.24241v1) | A ReLU network is surjective if it attains every real vector in its output space. We prove that deciding surjectivity for a ReLU networ... |
-| `cs.AI` | [AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation](http://arxiv.org/abs/2612.24231v1) | During aircraft turnaround, airport partners need to know which operations can proceed, which resources they require, and what evidence... |
-| `stat.ML` | [Optimal Rates for Distribution Learning with Flow Matching on Compact Domains](http://arxiv.org/abs/2612.24225v1) | We study flow matching with linear Gaussian interpolation for target densities on $[0,1]^d$, $d\ge3$, that are bounded away from zero a... |
-| `cs.DS` | [A Faster Algorithm and a Lower Bound for Multiplying a Real Matrix by Its Transpose](http://arxiv.org/abs/2612.24224v1) | We study the cost of computing $AA^T$ for a real matrix $A$ relative to the cost of a general matrix product when both are computed by ... |
-| `cs.LG` | [AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity](http://arxiv.org/abs/2612.24203v1) | Uncertainty in Language Model (LM) answers is commonly decomposed into aleatoric uncertainty, arising from ambiguity in the question, a... |
+| `cs.CV` | [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](http://arxiv.org/abs/2612.25139v1) | Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cos... |
+| `hep-ex` | [Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions](http://arxiv.org/abs/2612.25133v1) | Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signature... |
+| `cs.LG` | [NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](http://arxiv.org/abs/2612.25112v1) | Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Clas... |
+| `cs.LG` | [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](http://arxiv.org/abs/2612.25092v1) | Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes th... |
+| `cs.NE` | [Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales](http://arxiv.org/abs/2612.25084v1) | Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the de... |
 
-*Last verified: `2026-12-16 03:10 UTC`*
+*Last verified: `2026-12-16 06:28 UTC`*
