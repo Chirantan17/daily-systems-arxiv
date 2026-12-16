@@ -1,5 +1,5 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-16 06:28 UTC`
+> Automated ArXiv index | Synced: `2026-12-16 13:30 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.LG` | [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](http://arxiv.org/abs/2612.25092v1) | Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes th... |
 | `cs.NE` | [Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales](http://arxiv.org/abs/2612.25084v1) | Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the de... |
 
-*Last verified: `2026-12-16 06:28 UTC`*
+*Last verified: `2026-12-16 13:30 UTC`*
