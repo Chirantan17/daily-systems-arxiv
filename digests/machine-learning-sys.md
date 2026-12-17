@@ -1,5 +1,5 @@
 # ML Systems & Optimization
-> Automated ArXiv index | Synced: `2026-12-17 08:30 UTC`
+> Automated ArXiv index | Synced: `2026-12-17 14:36 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DC` | [Which vLLM? Baseline Identity and Version Sensitivity in Multi-LoRA Serving Evaluations](http://arxiv.org/abs/2612.25800v1) | Papers on serving many LoRA adapters over one base model usually report gains against "vLLM". A companion study of 62 such papers (arXi... |
 | `cs.CR` | [SafeServe: Securing LLM Agents via Introspective Serving](http://arxiv.org/abs/2612.25579v1) | LLM agents execute privileged actions over untrusted external inputs, where text-only guardrails struggle to stop attacks such as indir... |
 
-*Last verified: `2026-12-17 08:30 UTC`*
+*Last verified: `2026-12-17 14:36 UTC`*
