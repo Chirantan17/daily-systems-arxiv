@@ -1,5 +1,5 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-17 14:36 UTC`
+> Automated ArXiv index | Synced: `2026-12-17 18:20 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.AR` | [Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps](http://arxiv.org/abs/2612.26952v1) | The same large language model (LLM), quantized to the same Microscaling (MX) floating-point format, produces different inference result... |
 | `cs.OS` | [zapOS: A Framework for OS Evolution](http://arxiv.org/abs/2612.26896v1) | Prior work has shown that OS resource-management policies specialized to an application, hardware, and environment can substantially ou... |
 
-*Last verified: `2026-12-17 14:36 UTC`*
+*Last verified: `2026-12-17 18:20 UTC`*
