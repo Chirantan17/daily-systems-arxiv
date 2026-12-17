@@ -1,12 +1,12 @@
 # ML Systems & Optimization
-> Automated ArXiv index | Synced: `2026-12-15 21:44 UTC`
+> Automated ArXiv index | Synced: `2026-12-17 08:30 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading](http://arxiv.org/abs/2612.22688v1) | Long-context LLM inference rapidly exhausts GPU memory capacity as the KV cache grows with sequence length. While KV cache offloading c... |
-| `cs.LG` | [Scaling Electronic Structure Prediction via Chemistry-Aware Graph Parallelism](http://arxiv.org/abs/2612.22080v1) | Extending electronic-structure models to broad chemical space and large molecules requires efficient computation and graph parallelism.... |
-| `cs.DC` | [IterSim: Rethinking Training Simulation in the Agent Era](http://arxiv.org/abs/2612.21875v1) | In large-scale LLM training, every bit of GPU performance matters. Achieving high training performance increasingly requires labor-inte... |
-| `cs.DC` | [ADE: A Validation-Free Method for Evaluating Generalizability in Vertical Federated Learning](http://arxiv.org/abs/2612.21835v1) | Vertical Federated Learning (VFL) has gained significant attention for enabling multiple parties to collaboratively train models using ... |
-| `cs.DC` | [Virtualizing Long-Context KV Caches with Multipole Far-Field Approximations: Zero-Sync GPU-LRU Offloading Beyond VRAM Limits](http://arxiv.org/abs/2612.21735v1) | Long-context LLM serving hits a VRAM wall: with GQA, 128k Llama-3.1-8B uses 16-25 GB KV state per sequence, exceeding 32 GB GPUs and sa... |
+| `cs.LG` | [Federated Learning Beyond Training: From Keeping Data Local to Keeping Decisions Private](http://arxiv.org/abs/2612.26614v1) | Federated learning began with a practical question. How much can participants learn together when they cannot pool their examples? We r... |
+| `cs.DC` | [EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving](http://arxiv.org/abs/2612.26085v1) | In prefill/decode (P/D) disaggregated LLM serving, data-parallel attention (DPA) partitions a decode instance into multiple ranks, each... |
+| `cs.DC` | [WOS+: Wait-for-Optimal-Set for Wireless Federated Learning](http://arxiv.org/abs/2612.25876v1) | The growing need for privacy-preserving machine learning has catalyzed research into federated learning (FL). Established FL client-sel... |
+| `cs.DC` | [Which vLLM? Baseline Identity and Version Sensitivity in Multi-LoRA Serving Evaluations](http://arxiv.org/abs/2612.25800v1) | Papers on serving many LoRA adapters over one base model usually report gains against "vLLM". A companion study of 62 such papers (arXi... |
+| `cs.CR` | [SafeServe: Securing LLM Agents via Introspective Serving](http://arxiv.org/abs/2612.25579v1) | LLM agents execute privileged actions over untrusted external inputs, where text-only guardrails struggle to stop attacks such as indir... |
 
-*Last verified: `2026-12-15 21:44 UTC`*
+*Last verified: `2026-12-17 08:30 UTC`*
