@@ -1,12 +1,12 @@
 # Hardware Architecture & Accelerators
-> Automated ArXiv index | Synced: `2026-12-15 14:29 UTC`
+> Automated ArXiv index | Synced: `2026-12-17 00:39 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.AR` | [Selective Partial Sum Reuse for Bit-Sliced Matrix Multiplication](http://arxiv.org/abs/2612.22645v1) | Bit-slicing for GEMM computation has become a widely adopted technique for accelerating quantized DNNs, replacing costly integer multip... |
-| `cs.AR` | [AMISim: A Circuit-to-System Modeling Framework for Precise and Scalable Analog Matrix Inversion Architectures](http://arxiv.org/abs/2612.22502v1) | Matrix inversion (INV) is a key primitive in scientific computing, machine learning, and signal processing. Although recent progress ha... |
-| `cs.AR` | [MOCHA: Modeling and Optimization of Carbon for Hybrid-Bonded LLM Accelerators](http://arxiv.org/abs/2612.22383v1) | The rapid proliferation of Large Language Models (LLMs) imposes unprecedented demands on LLM accelerators, contributing to a growing sh... |
-| `cs.AR` | [Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones](http://arxiv.org/abs/2612.21977v1) | Smartphones are ubiquitous interfaces for everyday human-computer interaction, motivating natural and responsive conversational AI. Ful... |
-| `cs.AR` | [Quantization-Aware Non-Linear Primitives: A Self-Contained RVV ISA Extension for AI Inference](http://arxiv.org/abs/2612.21969v1) | Aggressive quantization and massively parallel tensor engines accelerate linear operations ((general matrix multiplication (GEMM)) in A... |
+| `cs.AR` | [AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout](http://arxiv.org/abs/2612.24915v1) | Binary verification gives no credit for repairing a broken connection if another remains open. Nominal simulation can miss failures und... |
+| `cs.AR` | [Reducing Photonic Accelerator Reprogramming by Aligning Consecutive Matrix Decompositions](http://arxiv.org/abs/2612.24764v1) | Photonic accelerators can perform a matrix-vector multiplication (MVM) in nanoseconds using a mesh of Mach-Zehnder interferometers (MZI... |
+| `cs.AR` | [Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill](http://arxiv.org/abs/2612.24686v1) | An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary a... |
+| `cs.AR` | [ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation](http://arxiv.org/abs/2612.24685v1) | Spiking neural networks (SNNs) have attracted increasing attention in applications such as communication systems and robotics due to th... |
+| `cs.DB` | [CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search](http://arxiv.org/abs/2612.24657v1) | SSD-based graph search uses compact in-memory codes to select vector records for retrieval, but longer codes improve routing at the cos... |
 
-*Last verified: `2026-12-15 14:29 UTC`*
+*Last verified: `2026-12-17 00:39 UTC`*
