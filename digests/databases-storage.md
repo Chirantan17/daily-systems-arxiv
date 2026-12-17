@@ -1,5 +1,5 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-16 08:51 UTC`
+> Automated ArXiv index | Synced: `2026-12-17 00:39 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DB` | [CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search](http://arxiv.org/abs/2612.24657v1) | SSD-based graph search uses compact in-memory codes to select vector records for retrieval, but longer codes improve routing at the cos... |
 | `cs.AI` | [SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies](http://arxiv.org/abs/2612.24627v1) | Research in artificial intelligence now moves faster than static surveys can capture. As tens of thousands of preprints appear each yea... |
 
-*Last verified: `2026-12-16 08:51 UTC`*
+*Last verified: `2026-12-17 00:39 UTC`*
