@@ -1,12 +1,12 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-16 08:50 UTC`
+> Automated ArXiv index | Synced: `2026-12-17 18:20 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CR` | [Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation](http://arxiv.org/abs/2612.25038v1) | Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access... |
-| `cs.CR` | [Adaptive Agents Under Layered Defenses: A Live Empirical Study of Cyber Attacks, Detection, and Investigation](http://arxiv.org/abs/2612.24947v1) | LLM agents can now scan, exploit, and move across networks at machine speed, yet offensive and defensive systems are still evaluated se... |
-| `cs.CR` | [Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies](http://arxiv.org/abs/2612.24760v1) | Selfish mining showed that Bitcoin's proof-of-work protocol is not incentive-compatible. Sapirshtein et al. then moved from one profita... |
-| `cs.CR` | [Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts](http://arxiv.org/abs/2612.24715v1) | Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add lit... |
-| `cs.CR` | [A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification](http://arxiv.org/abs/2612.24681v1) | Electronic voting systems face critical security challenges, including ballot privacy, coercion resistance, and trust centralisation. E... |
+| `cs.CR` | [The Synchronic Web: Version 2](http://arxiv.org/abs/2612.27152v1) | Networked information is easy to publish and difficult to keep intelligible over time. Content changes, software evolves, institutions ... |
+| `cs.CR` | [PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking](http://arxiv.org/abs/2612.27116v1) | Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incor... |
+| `cs.AI` | [CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents](http://arxiv.org/abs/2612.27096v1) | Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation acros... |
+| `cs.CR` | [When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI](http://arxiv.org/abs/2612.27093v1) | Every descendant of self-replicating artificial intelligence can inherit a successful method of defeating a defense. Reports of an AI-d... |
+| `cs.CR` | [Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026](http://arxiv.org/abs/2612.26891v1) | A large quantum computer could derive a Bitcoin private key from its public key, and coins whose key is already on the ledger would be ... |
 
-*Last verified: `2026-12-16 08:50 UTC`*
+*Last verified: `2026-12-17 18:20 UTC`*
