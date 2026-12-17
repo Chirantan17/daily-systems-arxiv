@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-15 14:29 UTC`
+> Automated ArXiv index | Synced: `2026-12-17 22:36 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.AI` | [BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](http://arxiv.org/abs/2612.22935v1) | Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their wei... |
-| `cs.SE` | [SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry](http://arxiv.org/abs/2612.22869v1) | In software development, design, test design, verification and repair, and specification change are often treated in separate framework... |
-| `cs.SE` | [Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories](http://arxiv.org/abs/2612.22849v1) | Coding agents often try a task several times, and a scoring model picks the attempt to keep. We checked those picks against the project... |
-| `cs.CV` | [YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO](http://arxiv.org/abs/2612.22727v1) | YOLOEZ is an open-source, cross-platform desktop application that provides a complete, no-code pipeline for developing and deploying YO... |
-| `cs.SE` | [Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries](http://arxiv.org/abs/2612.22549v1) | Recent studies have shown that Large Language Models (LLMs) leave distinctive stylistic fingerprints in generated source code. However,... |
+| `cs.AI` | [Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](http://arxiv.org/abs/2612.27211v1) | AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator... |
+| `cs.AI` | [StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents](http://arxiv.org/abs/2612.26972v1) | Data-analysis agents are often evaluated by whether they execute code or complete a requested workflow. Operational success, however, d... |
+| `cs.SE` | [Nobody Reads the Code Anymore. Time for Software Engineering!](http://arxiv.org/abs/2612.26924v1) | Nobody reads the code anymore, or soon nobody will. AI agents write it, other agents review it, and in a growing number of teams it shi... |
+| `cs.DB` | [ACES: Specializing Query Engines with AI Agents under Assumption Contracts](http://arxiv.org/abs/2612.26905v1) | LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering. Yet ... |
+| `cs.SE` | [When Skill Libraries Help Coding Agents: Lessons for Practice](http://arxiv.org/abs/2612.26833v1) | Coding agents increasingly use skill libraries for debugging, testing, and verification, but choosing or developing an effective librar... |
 
-*Last verified: `2026-12-15 14:29 UTC`*
+*Last verified: `2026-12-17 22:36 UTC`*
