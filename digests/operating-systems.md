@@ -1,12 +1,12 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-16 21:40 UTC`
+> Automated ArXiv index | Synced: `2026-12-17 14:36 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.OS` | [Selectable In-Pointer ECC Hardening for FreeRTOS](http://arxiv.org/abs/2612.25002v1) | Real-Time Operating Systems (RTOSes) play a crucial role in safety-critical domains. The corruption of a kernel pointer can compromise ... |
-| `cs.AR` | [AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout](http://arxiv.org/abs/2612.24915v1) | Binary verification gives no credit for repairing a broken connection if another remains open. Nominal simulation can miss failures und... |
-| `cs.AR` | [Reducing Photonic Accelerator Reprogramming by Aligning Consecutive Matrix Decompositions](http://arxiv.org/abs/2612.24764v1) | Photonic accelerators can perform a matrix-vector multiplication (MVM) in nanoseconds using a mesh of Mach-Zehnder interferometers (MZI... |
-| `cs.AR` | [Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill](http://arxiv.org/abs/2612.24686v1) | An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary a... |
-| `cs.AR` | [ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation](http://arxiv.org/abs/2612.24685v1) | Spiking neural networks (SNNs) have attracted increasing attention in applications such as communication systems and robotics due to th... |
+| `cs.AI` | [Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](http://arxiv.org/abs/2612.27211v1) | AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator... |
+| `cs.OS` | [Exploring Natural Language Interfaces for Storage Systems](http://arxiv.org/abs/2612.27088v1) | Storage systems traditionally expose structured APIs with explicitly defined operation semantics. As generative AI (GenAI) increasingly... |
+| `cs.AR` | [ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs](http://arxiv.org/abs/2612.27039v1) | Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a per... |
+| `cs.AR` | [Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps](http://arxiv.org/abs/2612.26952v1) | The same large language model (LLM), quantized to the same Microscaling (MX) floating-point format, produces different inference result... |
+| `cs.OS` | [zapOS: A Framework for OS Evolution](http://arxiv.org/abs/2612.26896v1) | Prior work has shown that OS resource-management policies specialized to an application, hardware, and environment can substantially ou... |
 
-*Last verified: `2026-12-16 21:40 UTC`*
+*Last verified: `2026-12-17 14:36 UTC`*
