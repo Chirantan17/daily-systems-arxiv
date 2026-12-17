@@ -1,5 +1,5 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-17 14:36 UTC`
+> Automated ArXiv index | Synced: `2026-12-17 22:36 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `physics.flu-dyn` | [Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity](http://arxiv.org/abs/2612.27198v1) | This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machin... |
 | `cs.CL` | [Conformal Prediction Under Calibration Data Leakage in Language Models](http://arxiv.org/abs/2612.27189v1) | Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when... |
 
-*Last verified: `2026-12-17 14:36 UTC`*
+*Last verified: `2026-12-17 22:36 UTC`*
