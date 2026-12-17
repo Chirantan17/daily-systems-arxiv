@@ -1,12 +1,12 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-17 00:39 UTC`
+> Automated ArXiv index | Synced: `2026-12-17 08:30 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DB` | [QNDB: A Prototype Open-Source Quantum-Native Database Engine for Fault-Tolerant Data Management and Grover-Accelerated Query Processing](http://arxiv.org/abs/2612.25012v1) | Quantum algorithms such as Grover search and HHL offer provable asymptotic speedups over classical counterparts, yet few systems attemp... |
-| `cs.DB` | [A Calculus of $(k-1)$-ary Relations for $k$-Variable First-Order Queries over Relations of Unbounded Arity: Query Evaluation via $(k-1)$-wise Matrix Products with Conditions](http://arxiv.org/abs/2612.24969v1) | Over binary relations, three-variable first-order ($\mathsf{FO}^{3}$) queries with at most two free variables can be translated into eq... |
-| `cs.DB` | [Undecidability of bag query containment and unconditional linear information inequalities](http://arxiv.org/abs/2612.24918v1) | We prove that containment of Boolean conjunctive queries is co-r.e.-complete under both bag and bag-set semantics, answering a question... |
-| `cs.DB` | [CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search](http://arxiv.org/abs/2612.24657v1) | SSD-based graph search uses compact in-memory codes to select vector records for retrieval, but longer codes improve routing at the cos... |
-| `cs.AI` | [SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies](http://arxiv.org/abs/2612.24627v1) | Research in artificial intelligence now moves faster than static surveys can capture. As tens of thousands of preprints appear each yea... |
+| `cs.DB` | [Agent-Driven Optimization for Semantic Query Plans](http://arxiv.org/abs/2612.26961v1) | Semantic query processing engines use LLM-powered maps, filters, joins, and aggregates to query large unstructured datasets. These engi... |
+| `cs.DB` | [ACES: Specializing Query Engines with AI Agents under Assumption Contracts](http://arxiv.org/abs/2612.26905v1) | LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering. Yet ... |
+| `cs.DB` | [OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks](http://arxiv.org/abs/2612.26405v1) | Prescriptive analytics turns data into decisions by solving large and complex constrained optimization problems. Systems for in-databas... |
+| `cs.DB` | [A Composable Graph Index for Hybrid Vector Search](http://arxiv.org/abs/2612.25910v1) | Hybrid search combines approximate nearest neighbor search with predicates over structured attributes, such as category or price condit... |
+| `cs.DB` | [Foundations of State Replication Without a Change Log](http://arxiv.org/abs/2612.25885v1) | Applications routinely keep search indexes, caches and analytical replicas synchronized with a live primary data source. Even when a da... |
 
-*Last verified: `2026-12-17 00:39 UTC`*
+*Last verified: `2026-12-17 08:30 UTC`*
