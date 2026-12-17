@@ -1,12 +1,12 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-16 13:30 UTC`
+> Automated ArXiv index | Synced: `2026-12-17 14:36 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CV` | [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](http://arxiv.org/abs/2612.25139v1) | Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cos... |
-| `hep-ex` | [Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions](http://arxiv.org/abs/2612.25133v1) | Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signature... |
-| `cs.LG` | [NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](http://arxiv.org/abs/2612.25112v1) | Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Clas... |
-| `cs.LG` | [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](http://arxiv.org/abs/2612.25092v1) | Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes th... |
-| `cs.NE` | [Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales](http://arxiv.org/abs/2612.25084v1) | Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the de... |
+| `cs.SD` | [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](http://arxiv.org/abs/2612.27220v1) | In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specif... |
+| `cs.CV` | [Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](http://arxiv.org/abs/2612.27215v1) | Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-... |
+| `cs.LG` | [Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](http://arxiv.org/abs/2612.27214v1) | Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewe... |
+| `physics.flu-dyn` | [Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity](http://arxiv.org/abs/2612.27198v1) | This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machin... |
+| `cs.CL` | [Conformal Prediction Under Calibration Data Leakage in Language Models](http://arxiv.org/abs/2612.27189v1) | Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when... |
 
-*Last verified: `2026-12-16 13:30 UTC`*
+*Last verified: `2026-12-17 14:36 UTC`*
