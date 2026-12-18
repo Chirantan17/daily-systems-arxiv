@@ -1,12 +1,12 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-16 18:22 UTC`
+> Automated ArXiv index | Synced: `2026-12-18 14:22 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.PF` | [Estimating LLM Serving Latency Near and Beyond the Training Data](http://arxiv.org/abs/2612.25078v1) | Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. ... |
-| `cs.DC` | [FlashFix: Live Failure Recovery for Distributed Training via Node Hot-Swapping](http://arxiv.org/abs/2612.24905v1) | This paper presents FlashFix, a failure recovery system for large-scale training that fails over to hot standbys instead of restarting ... |
-| `cs.PL` | [TOPSPIN: A Domain-Specific Choreographic Language for Performance Analysis of Distributed Systems](http://arxiv.org/abs/2612.24808v1) | Analyzing performance properties in distributed systems is challenging, because probabilistic behavior and asynchronous concurrency is ... |
-| `cs.NI` | [A Novel Framework for Decentralized Hybrid Federated and Split Learning](http://arxiv.org/abs/2612.24797v1) | Split Learning (SL) is a distributed learning framework where a deep learning model is split into parts, and devices (clients) may offl... |
-| `cs.DC` | [Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework](http://arxiv.org/abs/2612.24719v1) | Distributed systems are notoriously difficult to design and implement correctly because they require careful reasoning about concurrenc... |
+| `cs.LG` | [Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving](http://arxiv.org/abs/2612.29390v1) | Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's ca... |
+| `cs.DC` | [Building Agentic Inference Platforms: The Case for Storage](http://arxiv.org/abs/2612.29155v1) | Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clo... |
+| `cs.DC` | [Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing](http://arxiv.org/abs/2612.28972v1) | Although expert parallelism (EP) scales sparse Mixture-of-Experts (MoE) LLMs across GPUs, it remains bottlenecked by instantaneous stra... |
+| `cs.DC` | [SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads](http://arxiv.org/abs/2612.28884v1) | Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV ... |
+| `cs.AI` | [DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces](http://arxiv.org/abs/2612.28874v1) | In Mixture-of-Experts (MoE) inference, GPU kernels determine the destination and size of each transfer at run time. Two common software... |
 
-*Last verified: `2026-12-16 18:22 UTC`*
+*Last verified: `2026-12-18 14:22 UTC`*
