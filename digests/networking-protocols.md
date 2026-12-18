@@ -1,12 +1,12 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-16 21:40 UTC`
+> Automated ArXiv index | Synced: `2026-12-18 14:22 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.NI` | [Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks](http://arxiv.org/abs/2612.25149v1) | Entanglement distribution over wireless free-space optical (FSO) links is limited by photon-delivery losses, finite entanglement-genera... |
-| `cs.CR` | [Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation](http://arxiv.org/abs/2612.25038v1) | Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access... |
-| `cs.NI` | [A Novel Framework for Decentralized Hybrid Federated and Split Learning](http://arxiv.org/abs/2612.24797v1) | Split Learning (SL) is a distributed learning framework where a deep learning model is split into parts, and devices (clients) may offl... |
-| `cs.NI` | [Dynamic Asynchronous Controller for Integrated Photonic Networks: Introducing CLAP](http://arxiv.org/abs/2612.24792v1) | With the increasing core counts in chip multiprocessors (CMPs), traditional electrical networks-on-chip (eNoCs) are facing limitations ... |
-| `cs.MA` | [How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents](http://arxiv.org/abs/2612.24761v1) | Multi-agent systems increasingly employ large language models (LLMs) as the decision-making mechanisms of autonomous agents that commun... |
+| `cs.NI` | [Radio-Haptic Bimodal Protocol for Integrated Robotic Communication Networks](http://arxiv.org/abs/2612.28625v1) | Communication in human-robot communities needs to support both close physical cooperation and coordination across a wireless network. T... |
+| `cs.NI` | [One-Shot Transfer of a Physics-Structured SOA Gain Model Across Bias Current and Temperature](http://arxiv.org/abs/2612.28480v1) | We experimentally validate a physics-structured SOA gain model that generalizes from a single measured spectrum across 20-65 $^\circ$C ... |
+| `cs.NI` | [Vessel Speed and Course from Single Subsea Telecom Fiber Using a Dual-Component Velocity Network](http://arxiv.org/abs/2612.28476v1) | We present a DAS-based ML framework that estimates vessel speed and course from a subsea telecom fiber without AIS. Over 23 test days, ... |
+| `cs.NI` | [Concise by Design: Right-Sizing Agent Communication Networks](http://arxiv.org/abs/2612.28309v1) | Agents based on large language models (LLMs) are increasingly employed in network operations to translate operator intents into actions... |
+| `cs.NI` | [Reduce-Forward: A Semantic Switching Architecture for the Internet of Agents](http://arxiv.org/abs/2612.28148v1) | The rapid adoption of intelligent agents is making the Internet of Agents (IoA) a natural next stage in the evolution of the Internet. ... |
 
-*Last verified: `2026-12-16 21:40 UTC`*
+*Last verified: `2026-12-18 14:22 UTC`*
