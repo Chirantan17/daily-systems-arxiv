@@ -1,12 +1,12 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-17 08:30 UTC`
+> Automated ArXiv index | Synced: `2026-12-18 08:21 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DB` | [Agent-Driven Optimization for Semantic Query Plans](http://arxiv.org/abs/2612.26961v1) | Semantic query processing engines use LLM-powered maps, filters, joins, and aggregates to query large unstructured datasets. These engi... |
-| `cs.DB` | [ACES: Specializing Query Engines with AI Agents under Assumption Contracts](http://arxiv.org/abs/2612.26905v1) | LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering. Yet ... |
-| `cs.DB` | [OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks](http://arxiv.org/abs/2612.26405v1) | Prescriptive analytics turns data into decisions by solving large and complex constrained optimization problems. Systems for in-databas... |
-| `cs.DB` | [A Composable Graph Index for Hybrid Vector Search](http://arxiv.org/abs/2612.25910v1) | Hybrid search combines approximate nearest neighbor search with predicates over structured attributes, such as category or price condit... |
-| `cs.DB` | [Foundations of State Replication Without a Change Log](http://arxiv.org/abs/2612.25885v1) | Applications routinely keep search indexes, caches and analytical replicas synchronized with a live primary data source. Even when a da... |
+| `cs.DB` | [Privacy-Preserving Stream Joins](http://arxiv.org/abs/2612.29270v1) | A growing number of cloud applications process sensitive streaming data. Yet, the existing stream processing systems lack privacy-prese... |
+| `cs.DB` | [Statistical constraints, probabilistic repairs and non worst-case approximations](http://arxiv.org/abs/2612.28825v1) | We study data warehouses as relational structures with functional dependencies and introduce statistical constraints that require the d... |
+| `cs.DC` | [FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search](http://arxiv.org/abs/2612.28755v1) | GPU graph-based ANNS exposes abundant parallelism in neighbor expansion and distance computation, but its per-query search loop is ofte... |
+| `cs.DB` | [Expressiveness Limits of GQL Path Patterns](http://arxiv.org/abs/2612.28399v1) | Path patterns are the basic building blocks of GQL, the new ISO standard for querying property graphs. As the standard evolves, it is i... |
+| `cs.DB` | [AI-Powered Text-to-SQL System for Large Databases](http://arxiv.org/abs/2612.28376v1) | Enterprise Resource Planning (ERP) databases are large, highly interconnected, and encoded with domain-specific terminology, making the... |
 
-*Last verified: `2026-12-17 08:30 UTC`*
+*Last verified: `2026-12-18 08:21 UTC`*
