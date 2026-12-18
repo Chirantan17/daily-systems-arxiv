@@ -1,12 +1,12 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-17 22:36 UTC`
+> Automated ArXiv index | Synced: `2026-12-18 18:03 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.SD` | [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](http://arxiv.org/abs/2612.27220v1) | In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specif... |
-| `cs.CV` | [Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](http://arxiv.org/abs/2612.27215v1) | Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-... |
-| `cs.LG` | [Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](http://arxiv.org/abs/2612.27214v1) | Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewe... |
-| `physics.flu-dyn` | [Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity](http://arxiv.org/abs/2612.27198v1) | This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machin... |
-| `cs.CL` | [Conformal Prediction Under Calibration Data Leakage in Language Models](http://arxiv.org/abs/2612.27189v1) | Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when... |
+| `cs.CL` | [On Post-Hoc Dimensionality Reduction of Text Embeddings](http://arxiv.org/abs/2612.29450v1) | Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic s... |
+| `cs.CV` | [Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](http://arxiv.org/abs/2612.29447v1) | Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its perfor... |
+| `cs.LG` | [Joint Discrete Diffusion](http://arxiv.org/abs/2612.29437v1) | Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Q... |
+| `cs.CV` | [Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes](http://arxiv.org/abs/2612.29435v1) | Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by r... |
+| `cs.RO` | [Hybrid Analytic Differentiability for Physics Simulation](http://arxiv.org/abs/2612.29429v1) | GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, i... |
 
-*Last verified: `2026-12-17 22:36 UTC`*
+*Last verified: `2026-12-18 18:03 UTC`*
