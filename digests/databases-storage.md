@@ -1,5 +1,5 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-18 08:21 UTC`
+> Automated ArXiv index | Synced: `2026-12-19 17:33 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DB` | [Expressiveness Limits of GQL Path Patterns](http://arxiv.org/abs/2612.28399v1) | Path patterns are the basic building blocks of GQL, the new ISO standard for querying property graphs. As the standard evolves, it is i... |
 | `cs.DB` | [AI-Powered Text-to-SQL System for Large Databases](http://arxiv.org/abs/2612.28376v1) | Enterprise Resource Planning (ERP) databases are large, highly interconnected, and encoded with domain-specific terminology, making the... |
 
-*Last verified: `2026-12-18 08:21 UTC`*
+*Last verified: `2026-12-19 17:33 UTC`*
