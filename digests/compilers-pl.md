@@ -1,5 +1,5 @@
 # Compilers & Programming Languages
-> Automated ArXiv index | Synced: `2026-12-19 07:58 UTC`
+> Automated ArXiv index | Synced: `2026-12-19 13:34 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.PL` | [A Compiler for Position-independent KV Cache Reuse](http://arxiv.org/abs/2612.28635v1) | We provide a programming languages foundation for writing and mechanically optimizing programs that call Language Models (LMs) capable ... |
 | `math.OC` | [A survey of AMLs in stochastic programming](http://arxiv.org/abs/2612.28591v1) | Algebraic modelling languages (AMLs) let analysts state mathematical programs innotation close to the mathematics and pass them to many... |
 
-*Last verified: `2026-12-19 07:58 UTC`*
+*Last verified: `2026-12-19 13:34 UTC`*
