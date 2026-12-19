@@ -1,5 +1,5 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-19 07:58 UTC`
+> Automated ArXiv index | Synced: `2026-12-19 21:45 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.CV` | [Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes](http://arxiv.org/abs/2612.29435v1) | Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by r... |
 | `cs.RO` | [Hybrid Analytic Differentiability for Physics Simulation](http://arxiv.org/abs/2612.29429v1) | GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, i... |
 
-*Last verified: `2026-12-19 07:58 UTC`*
+*Last verified: `2026-12-19 21:45 UTC`*
