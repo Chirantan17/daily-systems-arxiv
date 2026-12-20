@@ -1,5 +1,5 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-19 21:45 UTC`
+> Automated ArXiv index | Synced: `2026-12-20 17:42 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DC` | [SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads](http://arxiv.org/abs/2612.28884v1) | Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV ... |
 | `cs.AI` | [DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces](http://arxiv.org/abs/2612.28874v1) | In Mixture-of-Experts (MoE) inference, GPU kernels determine the destination and size of each transfer at run time. Two common software... |
 
-*Last verified: `2026-12-19 21:45 UTC`*
+*Last verified: `2026-12-20 17:42 UTC`*
