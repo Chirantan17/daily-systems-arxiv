@@ -1,5 +1,5 @@
 # ML Systems & Optimization
-> Automated ArXiv index | Synced: `2026-12-20 08:15 UTC`
+> Automated ArXiv index | Synced: `2026-12-20 13:45 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DC` | [Hiding the MoE All-Reduce Behind the CPU Experts: Early Reduction for Multi-GPU Tensor-Parallel Hybrid Inference](http://arxiv.org/abs/2612.28329v1) | Hybrid CPU--GPU inference serves a Mixture-of-Experts (MoE) model too large for GPU memory by computing some experts on the host CPU. W... |
 | `cs.AI` | [Composable and Exact Context Parallelism for Million-Token LLM Training](http://arxiv.org/abs/2612.28227v1) | Training large language models on sequences of one million tokens is now routine, but the blocks that process them are not: a single mo... |
 
-*Last verified: `2026-12-20 08:15 UTC`*
+*Last verified: `2026-12-20 13:45 UTC`*
