@@ -1,5 +1,5 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-18 14:22 UTC`
+> Automated ArXiv index | Synced: `2026-12-20 17:42 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.NI` | [Concise by Design: Right-Sizing Agent Communication Networks](http://arxiv.org/abs/2612.28309v1) | Agents based on large language models (LLMs) are increasingly employed in network operations to translate operator intents into actions... |
 | `cs.NI` | [Reduce-Forward: A Semantic Switching Architecture for the Internet of Agents](http://arxiv.org/abs/2612.28148v1) | The rapid adoption of intelligent agents is making the Internet of Agents (IoA) a natural next stage in the evolution of the Internet. ... |
 
-*Last verified: `2026-12-18 14:22 UTC`*
+*Last verified: `2026-12-20 17:42 UTC`*
