@@ -1,5 +1,5 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-20 08:15 UTC`
+> Automated ArXiv index | Synced: `2026-12-20 13:45 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.SE` | [Human-in-the-Loop Is Dead A Vision for the Human Role in Software Development](http://arxiv.org/abs/2612.29262v1) | Generative AI (GenAI) supports many software development tasks, such as refining user stories, estimating effort, and generating code a... |
 | `cs.AI` | [Generative Verification of Evolving Code States for Early Feedback and RL Rewards](http://arxiv.org/abs/2612.29253v1) | Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete progr... |
 
-*Last verified: `2026-12-20 08:15 UTC`*
+*Last verified: `2026-12-20 13:45 UTC`*
