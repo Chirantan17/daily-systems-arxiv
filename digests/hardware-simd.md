@@ -1,5 +1,5 @@
 # Hardware Architecture & Accelerators
-> Automated ArXiv index | Synced: `2026-12-21 17:11 UTC`
+> Automated ArXiv index | Synced: `2026-12-21 21:38 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.AR` | [DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads](http://arxiv.org/abs/2612.30573v1) | Emerging AI workloads exhibit highly dynamic operational intensities, with alternating compute- and memory-bound phases. Prior heteroge... |
 | `cs.ET` | [Enrichment of the HEPscore Benchmark by Energy Consumption Assessment](http://arxiv.org/abs/2612.30449v1) | The HEPscore benchmark, widely used for evaluating computational performance in high-energy physics, has been identified as requiring e... |
 
-*Last verified: `2026-12-21 17:11 UTC`*
+*Last verified: `2026-12-21 21:38 UTC`*
