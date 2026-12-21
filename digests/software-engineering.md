@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-20 13:45 UTC`
+> Automated ArXiv index | Synced: `2026-12-21 17:11 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.SE` | [Self-Induced Livelock in LLM Agent Harnesses](http://arxiv.org/abs/2612.29384v1) | A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorte... |
-| `cs.SE` | [The BESSER method: a Low-Code Workflow for Reliable Agentic Development](http://arxiv.org/abs/2612.29338v1) | Low-code platforms generate reliable code from models, but their modeling languages cannot express every requirement and require some t... |
-| `cs.AI` | [Executable contracts and version selection govern capability retention in artificial intelligence agents](http://arxiv.org/abs/2612.29296v1) | Artificial intelligence agents handing over scientific control software across isolated sessions can archive every revision yet still l... |
-| `cs.SE` | [Human-in-the-Loop Is Dead A Vision for the Human Role in Software Development](http://arxiv.org/abs/2612.29262v1) | Generative AI (GenAI) supports many software development tasks, such as refining user stories, estimating effort, and generating code a... |
-| `cs.AI` | [Generative Verification of Evolving Code States for Early Feedback and RL Rewards](http://arxiv.org/abs/2612.29253v1) | Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete progr... |
+| `cs.CV` | [WebSfM: photogrammetry in a browser tab](http://arxiv.org/abs/2612.31255v1) | Structure-from-Motion and multi-view stereo software asks its users to install a desktop application or to upload their images to a ser... |
+| `cs.AI` | [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](http://arxiv.org/abs/2612.31030v1) | Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same... |
+| `cs.SE` | [Which Function First? Evaluating Code LLMs for Pre-Confirmation Security Review Prioritisation](http://arxiv.org/abs/2612.30962v1) | Code LLMs can identify potential source-code vulnerabilities, but this does not answer a practical security-review question: which unco... |
+| `cs.SE` | [Inspectable Control for Structure-Preserving Software Regeneration](http://arxiv.org/abs/2612.30947v1) | Software-engineering workflows such as constrained repair, staged refinement, and structure-preserving modification require control ove... |
+| `cs.SE` | [Beyond AI for Software Engineering: When Agent Skills Leave the Codebase](http://arxiv.org/abs/2612.30917v1) | Generative AI reaches people as patients, clients, and citizens, and software agents extend what it does for them through skills: natur... |
 
-*Last verified: `2026-12-20 13:45 UTC`*
+*Last verified: `2026-12-21 17:11 UTC`*
