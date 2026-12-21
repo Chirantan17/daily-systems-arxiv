@@ -1,12 +1,12 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-20 17:42 UTC`
+> Automated ArXiv index | Synced: `2026-12-21 08:59 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.NI` | [Radio-Haptic Bimodal Protocol for Integrated Robotic Communication Networks](http://arxiv.org/abs/2612.28625v1) | Communication in human-robot communities needs to support both close physical cooperation and coordination across a wireless network. T... |
-| `cs.NI` | [One-Shot Transfer of a Physics-Structured SOA Gain Model Across Bias Current and Temperature](http://arxiv.org/abs/2612.28480v1) | We experimentally validate a physics-structured SOA gain model that generalizes from a single measured spectrum across 20-65 $^\circ$C ... |
-| `cs.NI` | [Vessel Speed and Course from Single Subsea Telecom Fiber Using a Dual-Component Velocity Network](http://arxiv.org/abs/2612.28476v1) | We present a DAS-based ML framework that estimates vessel speed and course from a subsea telecom fiber without AIS. Over 23 test days, ... |
-| `cs.NI` | [Concise by Design: Right-Sizing Agent Communication Networks](http://arxiv.org/abs/2612.28309v1) | Agents based on large language models (LLMs) are increasingly employed in network operations to translate operator intents into actions... |
-| `cs.NI` | [Reduce-Forward: A Semantic Switching Architecture for the Internet of Agents](http://arxiv.org/abs/2612.28148v1) | The rapid adoption of intelligent agents is making the Internet of Agents (IoA) a natural next stage in the evolution of the Internet. ... |
+| `cs.NI` | [Précis: Data-Plane Monitoring of Prefix-Level Performance Problems](http://arxiv.org/abs/2612.31159v1) | Network paths often suffer from intra-flow performance problems such as path changes, packet reordering, jitter, transient loss, and de... |
+| `cs.AI` | [AION: Agentic Intent-Driven Orchestration for AI-Native 6G](http://arxiv.org/abs/2612.30927v1) | Zero-touch management of 6G services requires reconciling the intents of service customers, service providers, and network operators ac... |
+| `cs.NI` | [NOMA-Assisted Adaptive Semantic Communication for Multimodal UAV Edge Computing in Low-Altitude 3D Urban Networks](http://arxiv.org/abs/2612.30881v1) | UAV-enabled semantic communication~(SemCom) systems allow one device to offload per time slot and keep the semantic symbol count fixed,... |
+| `cs.NI` | [HOLA-DISAC: A Hybrid Optimization and Learning Approach for Distributed Integrated Sensing and Communication](http://arxiv.org/abs/2612.30706v1) | In this paper, we investigate a distributed integrated sensing and communication (DISAC) system in which multiple ISAC base stations (I... |
+| `cs.NI` | [RPL: Training-Free Packet-Loss Resilience for Stateful Neural Video Codecs via Reference-State Isolation and Causal Control](http://arxiv.org/abs/2612.30639v1) | UDP packet loss breaks stateful neural video codecs because display playout is coupled to recurrent entropy state. We present RPL, a tr... |
 
-*Last verified: `2026-12-20 17:42 UTC`*
+*Last verified: `2026-12-21 08:59 UTC`*
