@@ -1,5 +1,5 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-21 08:59 UTC`
+> Automated ArXiv index | Synced: `2026-12-21 17:11 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.LG` | [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](http://arxiv.org/abs/2612.31348v1) | Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For ex... |
 | `cs.IR` | [Design Debt in Neural Retrieval: Encoders Should Read Like BM25](http://arxiv.org/abs/2612.31336v1) | Neural retrievers are typically fine-tuned from general-purpose encoders, thereby inheriting design choices that were not made with ret... |
 
-*Last verified: `2026-12-21 08:59 UTC`*
+*Last verified: `2026-12-21 17:11 UTC`*
