@@ -1,12 +1,12 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-19 13:34 UTC`
+> Automated ArXiv index | Synced: `2026-12-21 08:59 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.AR` | [Minimizing Thermal Variation Across System Components](http://arxiv.org/abs/2612.29235v1) | Thermal overheating is a serious concern in modern supercomputing systems. Elevated temperature levels reduce the reliability and the l... |
-| `cs.LG` | [HyperBeam: Codebook-based beamforming for NextG networks](http://arxiv.org/abs/2612.29033v1) | Beamforming is a key control function in NextG terrestrial and non-terrestrial networks, but existing neural beam management methods ca... |
-| `cs.OS` | [autonuma_ext: Memory Protection Keys as an Immediate Signal for Extensible NUMA Balancing](http://arxiv.org/abs/2612.28865v1) | On NUMA machines, a thread runs faster when its memory is on its own node. The Linux NUMA balancer thus periodically searches for mispl... |
-| `cs.DC` | [FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search](http://arxiv.org/abs/2612.28755v1) | GPU graph-based ANNS exposes abundant parallelism in neighbor expansion and distance computation, but its per-query search loop is ofte... |
-| `cs.DC` | [TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models](http://arxiv.org/abs/2612.28716v1) | Offloading cold experts of Mixture-of-Experts (MoE) models to the CPU avoids PCIe transfers under tight VRAM budgets, yet standard CPU ... |
+| `cs.AR` | [SURE-AI: Single-pass Uncertainty Estimation for Reliable Edge AI Accelerators](http://arxiv.org/abs/2612.31236v1) | Edge artificial intelligence systems require both efficient inference and reliable prediction. Existing Bayesian uncertainty methods pr... |
+| `cs.LO` | [Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs](http://arxiv.org/abs/2612.30879v1) | Formal verification is a standard part of circuit design, but its runtime is unpredictable in the general case. Polynomial Formal Verif... |
+| `cs.AR` | [Compile-Time Loading Calibration for Tall ReRAM Crossbars with 2-Bit Block-Scaled Weights](http://arxiv.org/abs/2612.30649v1) | Analog compute-in-memory (CIM) accelerators require aggressive weight quantization to fit neural networks on chip. The five signed leve... |
+| `cs.AR` | [DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads](http://arxiv.org/abs/2612.30573v1) | Emerging AI workloads exhibit highly dynamic operational intensities, with alternating compute- and memory-bound phases. Prior heteroge... |
+| `cs.ET` | [Enrichment of the HEPscore Benchmark by Energy Consumption Assessment](http://arxiv.org/abs/2612.30449v1) | The HEPscore benchmark, widely used for evaluating computational performance in high-energy physics, has been identified as requiring e... |
 
-*Last verified: `2026-12-19 13:34 UTC`*
+*Last verified: `2026-12-21 08:59 UTC`*
