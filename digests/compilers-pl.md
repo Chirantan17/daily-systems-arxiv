@@ -1,5 +1,5 @@
 # Compilers & Programming Languages
-> Automated ArXiv index | Synced: `2026-12-22 15:17 UTC`
+> Automated ArXiv index | Synced: `2026-12-22 19:52 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.MS` | [SAPS: The Sparse Array Programming Suite](http://arxiv.org/abs/2612.32920v1) | Benchmarking sparse frameworks presents a unique challenge. Sparse applications are highly diverse, from graph algorithms to scientific... |
 | `cs.AR` | [Composable Performance Modeling for Coupled Program Transformation and Kernel Scheduling on Multi-Engine NPUs](http://arxiv.org/abs/2612.32631v1) | Multi-engine NPUs expose explicit DMA, software-managed scratchpad, and tensor, vector, and scalar engines. Scheduling directly control... |
 
-*Last verified: `2026-12-22 15:17 UTC`*
+*Last verified: `2026-12-22 19:52 UTC`*
