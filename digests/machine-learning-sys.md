@@ -1,12 +1,12 @@
 # ML Systems & Optimization
-> Automated ArXiv index | Synced: `2026-12-20 13:45 UTC`
+> Automated ArXiv index | Synced: `2026-12-22 08:59 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving](http://arxiv.org/abs/2612.29390v1) | Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's ca... |
-| `cs.DC` | [SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads](http://arxiv.org/abs/2612.28884v1) | Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV ... |
-| `cs.DC` | [TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models](http://arxiv.org/abs/2612.28716v1) | Offloading cold experts of Mixture-of-Experts (MoE) models to the CPU avoids PCIe transfers under tight VRAM budgets, yet standard CPU ... |
-| `cs.DC` | [Hiding the MoE All-Reduce Behind the CPU Experts: Early Reduction for Multi-GPU Tensor-Parallel Hybrid Inference](http://arxiv.org/abs/2612.28329v1) | Hybrid CPU--GPU inference serves a Mixture-of-Experts (MoE) model too large for GPU memory by computing some experts on the host CPU. W... |
-| `cs.AI` | [Composable and Exact Context Parallelism for Million-Token LLM Training](http://arxiv.org/abs/2612.28227v1) | Training large language models on sequences of one million tokens is now routine, but the blocks that process them are not: a single mo... |
+| `cs.LG` | [Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference](http://arxiv.org/abs/2612.35034v1) | Physical AI applications increasingly rely on fleets of robots executing long-horizon tasks, which contain individual milestones with d... |
+| `cs.LG` | [FolioKV: State-Complete Prefix Reuse for Disaggregated Sparse-Attention Serving](http://arxiv.org/abs/2612.34721v1) | A sparse-attention server can hold a session's main KV history yet fail to reuse it, because the model's index (the per-position keys t... |
+| `cs.DC` | [ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back](http://arxiv.org/abs/2612.34404v1) | LLMs increasingly work as agents that call the model many times per task, and every call resends a growing history. Serving engines reu... |
+| `cs.AI` | [BEACON: A Scalable System for Investigating Generative AI Abuse](http://arxiv.org/abs/2612.34309v1) | Threat actors evade the safeguards of generative AI services by rephrasing, translating, obscuring, or splitting refused requests until... |
+| `cs.DC` | [DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks](http://arxiv.org/abs/2612.34149v1) | The growing demand for autonomous vehicles (AVs) has led to a surge in real-time sensor data. This demands high computational power for... |
 
-*Last verified: `2026-12-20 13:45 UTC`*
+*Last verified: `2026-12-22 08:59 UTC`*
