@@ -1,12 +1,12 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-22 01:02 UTC`
+> Automated ArXiv index | Synced: `2026-12-22 23:35 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.NI` | [Précis: Data-Plane Monitoring of Prefix-Level Performance Problems](http://arxiv.org/abs/2612.31159v1) | Network paths often suffer from intra-flow performance problems such as path changes, packet reordering, jitter, transient loss, and de... |
-| `cs.AI` | [AION: Agentic Intent-Driven Orchestration for AI-Native 6G](http://arxiv.org/abs/2612.30927v1) | Zero-touch management of 6G services requires reconciling the intents of service customers, service providers, and network operators ac... |
-| `cs.NI` | [NOMA-Assisted Adaptive Semantic Communication for Multimodal UAV Edge Computing in Low-Altitude 3D Urban Networks](http://arxiv.org/abs/2612.30881v1) | UAV-enabled semantic communication~(SemCom) systems allow one device to offload per time slot and keep the semantic symbol count fixed,... |
-| `cs.NI` | [HOLA-DISAC: A Hybrid Optimization and Learning Approach for Distributed Integrated Sensing and Communication](http://arxiv.org/abs/2612.30706v1) | In this paper, we investigate a distributed integrated sensing and communication (DISAC) system in which multiple ISAC base stations (I... |
-| `cs.NI` | [RPL: Training-Free Packet-Loss Resilience for Stateful Neural Video Codecs via Reference-State Isolation and Causal Control](http://arxiv.org/abs/2612.30639v1) | UDP packet loss breaks stateful neural video codecs because display playout is coupled to recurrent entropy state. We present RPL, a tr... |
+| `quant-ph` | [Scaling the Resource-Centric, Task-based (ReCeTa) Framework for Quantum Network Control](http://arxiv.org/abs/2612.35384v1) | Layered network architectures are a powerful abstraction to organize the functionalities of classical networks. With the advent of quan... |
+| `cs.CR` | [Runtime Monitoring of Automated Cyber Response under Action-Dependent Evidence Loss](http://arxiv.org/abs/2612.34521v1) | In this paper, we study the admission of automated response actions in security operations centres when the actions themselves remove t... |
+| `cs.NI` | [DRL-Powered OpenCAPWAP for Self-Healing SDWN Coverage](http://arxiv.org/abs/2612.34461v1) | High-density Wireless Local Area Networks (WLANs) frequently suffer from localized ``blind spots'' or coverage holes caused by dynamic ... |
+| `cs.NI` | [Scaling SDN Control Planes with Multi-Agent Reinforcement Learning](http://arxiv.org/abs/2612.34458v1) | Modern Wide-Area Software-Defined Networks (WAN-SDNs) face critical challenges regarding scalability, control-plane propagation latency... |
+| `cs.NI` | [A Mobility-Centered Survey of Federated Learning in Mobile Networks: Challenges, Taxonomy, Applications, and Open Issues](http://arxiv.org/abs/2612.34170v1) | Federated learning (FL) enables mobile clients to train a shared model while keeping raw data local. Static clients with stable connect... |
 
-*Last verified: `2026-12-22 01:02 UTC`*
+*Last verified: `2026-12-22 23:35 UTC`*
