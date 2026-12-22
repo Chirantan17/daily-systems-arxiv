@@ -1,12 +1,12 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-20 17:42 UTC`
+> Automated ArXiv index | Synced: `2026-12-22 01:02 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving](http://arxiv.org/abs/2612.29390v1) | Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's ca... |
-| `cs.DC` | [Building Agentic Inference Platforms: The Case for Storage](http://arxiv.org/abs/2612.29155v1) | Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clo... |
-| `cs.DC` | [Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing](http://arxiv.org/abs/2612.28972v1) | Although expert parallelism (EP) scales sparse Mixture-of-Experts (MoE) LLMs across GPUs, it remains bottlenecked by instantaneous stra... |
-| `cs.DC` | [SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads](http://arxiv.org/abs/2612.28884v1) | Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV ... |
-| `cs.AI` | [DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces](http://arxiv.org/abs/2612.28874v1) | In Mixture-of-Experts (MoE) inference, GPU kernels determine the destination and size of each transfer at run time. Two common software... |
+| `cs.DS` | [A near-linear $(1+ε)$-approximation for MVC in Congest](http://arxiv.org/abs/2612.31242v1) | Finding a minimum vertex cover in the distributed Congest model requires $\tildeΩ(n^2)$ rounds [Abboud, Censor-Hillel, Khoury and Paz, ... |
+| `cs.DC` | [State Lower Bounds for Population Protocols](http://arxiv.org/abs/2612.31162v1) | Population protocols is a computational model in distributed computing where $n$ identical state machines, called agents, sequencially ... |
+| `cs.DC` | [Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving](http://arxiv.org/abs/2612.31105v1) | Fixed-shape execution enables reproducible large language model (LLM) serving by maintaining consistent target-model execution conditio... |
+| `cs.DC` | [Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](http://arxiv.org/abs/2612.31103v1) | Mixture-of-Experts (MoE) models offer high model capacity with relatively low computation per token, making them attractive for on-devi... |
+| `cs.DC` | [Silent Self-Stabilizing Low Treedepth Coloring](http://arxiv.org/abs/2612.31074v1) | As demonstrated recently by Blin et al. (STOC 2026), low treedepth coloring is a central and essential tool, not only in sequential but... |
 
-*Last verified: `2026-12-20 17:42 UTC`*
+*Last verified: `2026-12-22 01:02 UTC`*
