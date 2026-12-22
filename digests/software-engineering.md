@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-22 01:02 UTC`
+> Automated ArXiv index | Synced: `2026-12-22 08:59 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CV` | [WebSfM: photogrammetry in a browser tab](http://arxiv.org/abs/2612.31255v1) | Structure-from-Motion and multi-view stereo software asks its users to install a desktop application or to upload their images to a ser... |
-| `cs.AI` | [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](http://arxiv.org/abs/2612.31030v1) | Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same... |
-| `cs.SE` | [Which Function First? Evaluating Code LLMs for Pre-Confirmation Security Review Prioritisation](http://arxiv.org/abs/2612.30962v1) | Code LLMs can identify potential source-code vulnerabilities, but this does not answer a practical security-review question: which unco... |
-| `cs.SE` | [Inspectable Control for Structure-Preserving Software Regeneration](http://arxiv.org/abs/2612.30947v1) | Software-engineering workflows such as constrained repair, staged refinement, and structure-preserving modification require control ove... |
-| `cs.SE` | [Beyond AI for Software Engineering: When Agent Skills Leave the Codebase](http://arxiv.org/abs/2612.30917v1) | Generative AI reaches people as patients, clients, and citizens, and software agents extend what it does for them through skills: natur... |
+| `cs.SE` | [RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge](http://arxiv.org/abs/2612.34761v1) | Code review is a crucial practice for ensuring software quality, motivating extensive research on automated code review. Recent advance... |
+| `cs.SE` | [Toward Reproducible Prompt Transfer in Collaborative LLM-Assisted Software Engineering](http://arxiv.org/abs/2612.34681v1) | Modern software development is being reshaped by LLM-assisted workflows in which developers describe what must be done in natural langu... |
+| `cs.SE` | [Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection](http://arxiv.org/abs/2612.34677v1) | Software vulnerabilities pose a significant security risk, and large language models (LLMs) have shown promise for detecting them. In-c... |
+| `cs.SE` | [Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization](http://arxiv.org/abs/2612.34655v1) | Evaluating whether LLM coding agents can build complete, stateful software systems from dense written specifications remains a critical... |
+| `cs.SE` | [A Generative and CI-Oriented Approach to Code Impact Analysis for Database Schema Evolution](http://arxiv.org/abs/2612.34638v1) | Database schema evolution may require corresponding changes to application code. Identifying the affected code constructs remains chall... |
 
-*Last verified: `2026-12-22 01:02 UTC`*
+*Last verified: `2026-12-22 08:59 UTC`*
