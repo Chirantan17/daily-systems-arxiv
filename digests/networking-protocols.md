@@ -1,5 +1,5 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-21 08:59 UTC`
+> Automated ArXiv index | Synced: `2026-12-22 01:02 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.NI` | [HOLA-DISAC: A Hybrid Optimization and Learning Approach for Distributed Integrated Sensing and Communication](http://arxiv.org/abs/2612.30706v1) | In this paper, we investigate a distributed integrated sensing and communication (DISAC) system in which multiple ISAC base stations (I... |
 | `cs.NI` | [RPL: Training-Free Packet-Loss Resilience for Stateful Neural Video Codecs via Reference-State Isolation and Causal Control](http://arxiv.org/abs/2612.30639v1) | UDP packet loss breaks stateful neural video codecs because display playout is coupled to recurrent entropy state. We present RPL, a tr... |
 
-*Last verified: `2026-12-21 08:59 UTC`*
+*Last verified: `2026-12-22 01:02 UTC`*
