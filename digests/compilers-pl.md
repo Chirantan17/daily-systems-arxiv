@@ -1,12 +1,12 @@
 # Compilers & Programming Languages
-> Automated ArXiv index | Synced: `2026-12-19 13:34 UTC`
+> Automated ArXiv index | Synced: `2026-12-22 15:17 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.SE` | [CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels](http://arxiv.org/abs/2612.29125v1) | Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort, motivating the u... |
-| `cs.PL` | [UCFX: Effects and Handlers for Universal Composability](http://arxiv.org/abs/2612.28785v1) | The Universal Composability (UC) framework supports modular security reasoning about cryptographic protocols. Its formal foundation is ... |
-| `cs.PL` | [Proof-producing Derivation of a Modern Regular Expression Matcher in Rocq](http://arxiv.org/abs/2612.28652v1) | We present a formally verified, low-level regular expression matcher implementing the linear PikeVM algorithm. Instead of writing and v... |
-| `cs.PL` | [A Compiler for Position-independent KV Cache Reuse](http://arxiv.org/abs/2612.28635v1) | We provide a programming languages foundation for writing and mechanically optimizing programs that call Language Models (LMs) capable ... |
-| `math.OC` | [A survey of AMLs in stochastic programming](http://arxiv.org/abs/2612.28591v1) | Algebraic modelling languages (AMLs) let analysts state mathematical programs innotation close to the mathematics and pass them to many... |
+| `cs.SE` | [The Code-Freeze Rush in Kubernetes](http://arxiv.org/abs/2612.34971v1) | Kubernetes, which has become critical cloud infrastructure, ships three releases a year on a fixed calendar. Before each release, a cod... |
+| `cs.PL` | [Crow's Nest: A Cost-Aware Runtime Autoscheduling Framework for Sparse Tensor Programming](http://arxiv.org/abs/2612.34958v1) | Sparse array programs are difficult to optimize. Different optimizations can have order-of-magnitude effects, which vary at runtime dep... |
+| `cs.DS` | [Fewest Edge Counters for Exact Block Profiles: Settling the 1994 Conjecture of Ball and Larus](http://arxiv.org/abs/2612.33260v1) | A profiler often needs only one number per basic block: how many times it ran. It can get these numbers by counting control transfers o... |
+| `cs.MS` | [SAPS: The Sparse Array Programming Suite](http://arxiv.org/abs/2612.32920v1) | Benchmarking sparse frameworks presents a unique challenge. Sparse applications are highly diverse, from graph algorithms to scientific... |
+| `cs.AR` | [Composable Performance Modeling for Coupled Program Transformation and Kernel Scheduling on Multi-Engine NPUs](http://arxiv.org/abs/2612.32631v1) | Multi-engine NPUs expose explicit DMA, software-managed scratchpad, and tensor, vector, and scalar engines. Scheduling directly control... |
 
-*Last verified: `2026-12-19 13:34 UTC`*
+*Last verified: `2026-12-22 15:17 UTC`*
