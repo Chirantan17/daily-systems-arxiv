@@ -1,12 +1,12 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-22 15:17 UTC`
+> Automated ArXiv index | Synced: `2026-12-23 23:33 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CV` | [Atlas: Persistent Spatial Memory for Map-Grounded World Generation](http://arxiv.org/abs/2612.35528v1) | Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle... |
-| `cs.CL` | [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](http://arxiv.org/abs/2612.35527v1) | Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-re... |
-| `cs.LG` | [OmegaLoop: Towards Scalable Deep Looping in Language Models](http://arxiv.org/abs/2612.35519v1) | Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has sho... |
-| `cs.LG` | [Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs](http://arxiv.org/abs/2612.35501v1) | Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain dif... |
-| `cs.LG` | [LLM Agents Can Beat Commercial EDA Tool from Scratch](http://arxiv.org/abs/2612.35488v1) | In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-fo... |
+| `cs.LG` | [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](http://arxiv.org/abs/2612.37744v1) | Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot se... |
+| `cs.IR` | [Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation](http://arxiv.org/abs/2612.37739v1) | Generative models have shown strong promise in sequential recommendation by casting next-item prediction as transporting a probability ... |
+| `stat.ML` | [DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin](http://arxiv.org/abs/2612.37718v1) | Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed ... |
+| `cs.LG` | [FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](http://arxiv.org/abs/2612.37709v1) | Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal qu... |
+| `cs.CV` | [VoxWM: A Self-Evolving Voxel World Model](http://arxiv.org/abs/2612.37697v1) | Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free obser... |
 
-*Last verified: `2026-12-22 15:17 UTC`*
+*Last verified: `2026-12-23 23:33 UTC`*
