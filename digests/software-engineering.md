@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-22 19:52 UTC`
+> Automated ArXiv index | Synced: `2026-12-23 15:11 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [LLM Agents Can Beat Commercial EDA Tool from Scratch](http://arxiv.org/abs/2612.35488v1) | In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-fo... |
-| `cs.SE` | [Prompt, Guide, Verify: Preventing Security Defects Through Security-Aware Developer-AI Interaction](http://arxiv.org/abs/2612.35367v1) | AI coding assistants have become ubiquitous in software development, yet concerns remain that they may compromise code security and dev... |
-| `cs.AI` | [Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them](http://arxiv.org/abs/2612.35337v1) | Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-har... |
-| `cs.AI` | [From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering](http://arxiv.org/abs/2612.35255v1) | Simulation question answering (QA) tests which properties of a simulated outcome an agent can predict from partial observations. Which ... |
-| `cs.AI` | [Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym](http://arxiv.org/abs/2612.35219v1) | Do the SQL checks in EnterpriseOps-Gym capture what enterprise users ask agents to do, and how do errors in those checks affect reporte... |
+| `cs.PL` | [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](http://arxiv.org/abs/2612.37731v1) | LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different out... |
+| `cs.CR` | [PurpAgent: Integrating Security Reasoning into Coding Agents](http://arxiv.org/abs/2612.37651v1) | Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introd... |
+| `cs.SE` | [DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?](http://arxiv.org/abs/2612.37611v1) | We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks... |
+| `cs.SE` | [Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding](http://arxiv.org/abs/2612.37424v1) | CONTEXT: Large Language Models (LLMs) are rapidly changing the way software systems are developed thanks to their code generation and s... |
+| `cs.IR` | [Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism](http://arxiv.org/abs/2612.37218v1) | Retrieval-Augmented Generation (RAG) systems are increasingly deployed in production environments; however, systematic methods for test... |
 
-*Last verified: `2026-12-22 19:52 UTC`*
+*Last verified: `2026-12-23 15:11 UTC`*
