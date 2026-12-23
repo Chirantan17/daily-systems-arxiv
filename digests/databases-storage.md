@@ -1,12 +1,12 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-19 17:33 UTC`
+> Automated ArXiv index | Synced: `2026-12-23 08:50 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DB` | [Privacy-Preserving Stream Joins](http://arxiv.org/abs/2612.29270v1) | A growing number of cloud applications process sensitive streaming data. Yet, the existing stream processing systems lack privacy-prese... |
-| `cs.DB` | [Statistical constraints, probabilistic repairs and non worst-case approximations](http://arxiv.org/abs/2612.28825v1) | We study data warehouses as relational structures with functional dependencies and introduce statistical constraints that require the d... |
-| `cs.DC` | [FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search](http://arxiv.org/abs/2612.28755v1) | GPU graph-based ANNS exposes abundant parallelism in neighbor expansion and distance computation, but its per-query search loop is ofte... |
-| `cs.DB` | [Expressiveness Limits of GQL Path Patterns](http://arxiv.org/abs/2612.28399v1) | Path patterns are the basic building blocks of GQL, the new ISO standard for querying property graphs. As the standard evolves, it is i... |
-| `cs.DB` | [AI-Powered Text-to-SQL System for Large Databases](http://arxiv.org/abs/2612.28376v1) | Enterprise Resource Planning (ERP) databases are large, highly interconnected, and encoded with domain-specific terminology, making the... |
+| `cs.DB` | [Set-Circuits: A Unifying Perspective on Factorised Representations](http://arxiv.org/abs/2612.37541v1) | Factorised representations for different data models have been intensively studied over the last decades and have underpinned several r... |
+| `cs.RO` | [Multimodal Unstructured Drive (MUDrive)](http://arxiv.org/abs/2612.37446v1) | Research in autonomous driving has largely focused on structured, on-road environments in densely populated urban areas, leaving off-ro... |
+| `cs.DB` | [Efficient Datalog Processing in Recursive SQL](http://arxiv.org/abs/2612.37274v1) | Datalog's concise, rule-based syntax makes it a natural fit for fixed-point problems such as graph analytics and static program analysi... |
+| `cs.DB` | [HIG: A Balanced Hierarchical IVF Index for Efficient Range-Filtered Vector Search](http://arxiv.org/abs/2612.37231v1) | Filtered vector search has become a fundamental capability in modern retrieval systems, as many applications need to combine semantic n... |
+| `cs.DB` | [Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers](http://arxiv.org/abs/2612.36815v1) | Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interac... |
 
-*Last verified: `2026-12-19 17:33 UTC`*
+*Last verified: `2026-12-23 08:50 UTC`*
