@@ -1,12 +1,12 @@
 # Compilers & Programming Languages
-> Automated ArXiv index | Synced: `2026-12-22 19:52 UTC`
+> Automated ArXiv index | Synced: `2026-12-23 19:33 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.SE` | [The Code-Freeze Rush in Kubernetes](http://arxiv.org/abs/2612.34971v1) | Kubernetes, which has become critical cloud infrastructure, ships three releases a year on a fixed calendar. Before each release, a cod... |
-| `cs.PL` | [Crow's Nest: A Cost-Aware Runtime Autoscheduling Framework for Sparse Tensor Programming](http://arxiv.org/abs/2612.34958v1) | Sparse array programs are difficult to optimize. Different optimizations can have order-of-magnitude effects, which vary at runtime dep... |
-| `cs.DS` | [Fewest Edge Counters for Exact Block Profiles: Settling the 1994 Conjecture of Ball and Larus](http://arxiv.org/abs/2612.33260v1) | A profiler often needs only one number per basic block: how many times it ran. It can get these numbers by counting control transfers o... |
-| `cs.MS` | [SAPS: The Sparse Array Programming Suite](http://arxiv.org/abs/2612.32920v1) | Benchmarking sparse frameworks presents a unique challenge. Sparse applications are highly diverse, from graph algorithms to scientific... |
-| `cs.AR` | [Composable Performance Modeling for Coupled Program Transformation and Kernel Scheduling on Multi-Engine NPUs](http://arxiv.org/abs/2612.32631v1) | Multi-engine NPUs expose explicit DMA, software-managed scratchpad, and tensor, vector, and scalar engines. Scheduling directly control... |
+| `cs.PL` | [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](http://arxiv.org/abs/2612.37731v1) | LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different out... |
+| `cs.PL` | [MarkFuse: Language-Agnostic Synthesis of Fused Kernels from Declarative Markdown Expressions](http://arxiv.org/abs/2612.37354v1) | We present MarkFuse, a compiler infrastructure that enables developers to author arbitrary fused kernels simply as mathematical express... |
+| `cs.DB` | [Efficient Datalog Processing in Recursive SQL](http://arxiv.org/abs/2612.37274v1) | Datalog's concise, rule-based syntax makes it a natural fit for fixed-point problems such as graph analytics and static program analysi... |
+| `cs.PL` | [Lifecycle Cost Modeling for Shared Enumeration and Redundant Computation Elimination](http://arxiv.org/abs/2612.36869v1) | Sharing an enumeration mapping reduces duplicate mappings and identifier conversions, but can inflate the storage of small collections ... |
+| `cs.LG` | [einsum++: An Optimizing Generalized Einsum Compiler](http://arxiv.org/abs/2612.36277v1) | The "einsum" operator, inspired by the Einstein summation convention for tensor contractions, is widely used in machine learning softwa... |
 
-*Last verified: `2026-12-22 19:52 UTC`*
+*Last verified: `2026-12-23 19:33 UTC`*
