@@ -1,12 +1,12 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-22 23:36 UTC`
+> Automated ArXiv index | Synced: `2026-12-23 15:11 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.AI` | [CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks](http://arxiv.org/abs/2612.35297v1) | AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We pres... |
-| `cs.DC` | [AgentENV: Scaling Execution Environments for AI Agents](http://arxiv.org/abs/2612.35218v1) | AI agents introduce a new class of cloud workloads that construct workflows at runtime, progressively modifying files, processes, and o... |
-| `cs.CV` | [PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model](http://arxiv.org/abs/2612.35145v1) | Despite its remarkable 3D object reconstruction capabilities, SAM3D incurs substantial computational costs that hinder practical deploy... |
-| `cs.AI` | [MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?](http://arxiv.org/abs/2612.35130v1) | Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools f... |
-| `cs.AR` | [CoPaCT: Recursive BVH Prefetching for Hardware Ray Tracing](http://arxiv.org/abs/2612.34975v1) | GPU ray-tracing units can hide memory latency by advancing one ray while another waits for data. With a demand-first stack prefetcher o... |
+| `cs.AR` | [Characterizing GPU Inter-SM Synchronization in Fused LLM Inference](http://arxiv.org/abs/2612.37482v1) | Thread block clusters and distributed shared memory let the streaming multiprocessors (SMs) of NVIDIA Hopper and Blackwell GPUs exchang... |
+| `cs.AI` | [Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization](http://arxiv.org/abs/2612.37458v1) | Agentic systems increasingly improve their own outputs, and in some cases their own code, by repeatedly proposing a change, evaluating ... |
+| `cs.AR` | [Design Space Exploration of SNOW-V Authenticated Encryption Hardware in 65nm for 5G Applications](http://arxiv.org/abs/2612.37207v1) | Cellular networks have evolved from voice-centric systems to high-throughput data networks, increasing the relevance of stream ciphers ... |
+| `cs.DC` | [Dedicated Results Without Dedicated GPUs: Whole-GPU Sharing with Dresha](http://arxiv.org/abs/2612.37091v1) | The rise of large language models (LLMs) has made GPUs scarce. Two classes of workloads compete for them. Resident workloads include LL... |
+| `cs.DC` | [Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving](http://arxiv.org/abs/2612.37069v1) | Serving Mixture-of-Experts (MoE) models relies on expert parallelism, which partitions experts across ranks and executes each MoE layer... |
 
-*Last verified: `2026-12-22 23:36 UTC`*
+*Last verified: `2026-12-23 15:11 UTC`*
