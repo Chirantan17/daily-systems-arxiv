@@ -1,5 +1,5 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-23 15:11 UTC`
+> Automated ArXiv index | Synced: `2026-12-23 19:32 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.NI` | [Conformal Packet Delay Budget Estimation for TSN-5G Networks](http://arxiv.org/abs/2612.37468v1) | Integrating 5G into Time-Sensitive Networking (TSN) requires the wireless network to expose a packet delay budget (PDB) for TSN schedul... |
 | `cs.NI` | [MERCUR: GNSS-denied UAV Network Simulator with Decentralized Time Synchronization & Doppler Effect](http://arxiv.org/abs/2612.37316v1) | Unmaned Aerial Vehicle (UAV) networks have numerous civil and military applications, but their wireless communication stacks pose chall... |
 
-*Last verified: `2026-12-23 15:11 UTC`*
+*Last verified: `2026-12-23 19:32 UTC`*
