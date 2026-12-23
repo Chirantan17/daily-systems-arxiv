@@ -1,12 +1,12 @@
 # Hardware Architecture & Accelerators
-> Automated ArXiv index | Synced: `2026-12-21 21:38 UTC`
+> Automated ArXiv index | Synced: `2026-12-23 19:32 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.AR` | [SURE-AI: Single-pass Uncertainty Estimation for Reliable Edge AI Accelerators](http://arxiv.org/abs/2612.31236v1) | Edge artificial intelligence systems require both efficient inference and reliable prediction. Existing Bayesian uncertainty methods pr... |
-| `cs.LO` | [Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs](http://arxiv.org/abs/2612.30879v1) | Formal verification is a standard part of circuit design, but its runtime is unpredictable in the general case. Polynomial Formal Verif... |
-| `cs.AR` | [Compile-Time Loading Calibration for Tall ReRAM Crossbars with 2-Bit Block-Scaled Weights](http://arxiv.org/abs/2612.30649v1) | Analog compute-in-memory (CIM) accelerators require aggressive weight quantization to fit neural networks on chip. The five signed leve... |
-| `cs.AR` | [DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads](http://arxiv.org/abs/2612.30573v1) | Emerging AI workloads exhibit highly dynamic operational intensities, with alternating compute- and memory-bound phases. Prior heteroge... |
-| `cs.ET` | [Enrichment of the HEPscore Benchmark by Energy Consumption Assessment](http://arxiv.org/abs/2612.30449v1) | The HEPscore benchmark, widely used for evaluating computational performance in high-energy physics, has been identified as requiring e... |
+| `cs.AR` | [Characterizing GPU Inter-SM Synchronization in Fused LLM Inference](http://arxiv.org/abs/2612.37482v1) | Thread block clusters and distributed shared memory let the streaming multiprocessors (SMs) of NVIDIA Hopper and Blackwell GPUs exchang... |
+| `cs.AI` | [Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization](http://arxiv.org/abs/2612.37458v1) | Agentic systems increasingly improve their own outputs, and in some cases their own code, by repeatedly proposing a change, evaluating ... |
+| `cs.AR` | [Design Space Exploration of SNOW-V Authenticated Encryption Hardware in 65nm for 5G Applications](http://arxiv.org/abs/2612.37207v1) | Cellular networks have evolved from voice-centric systems to high-throughput data networks, increasing the relevance of stream ciphers ... |
+| `cs.DC` | [Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving](http://arxiv.org/abs/2612.37069v1) | Serving Mixture-of-Experts (MoE) models relies on expert parallelism, which partitions experts across ranks and executes each MoE layer... |
+| `cs.AR` | [VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality](http://arxiv.org/abs/2612.36913v1) | Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential transfers for model weights and... |
 
-*Last verified: `2026-12-21 21:38 UTC`*
+*Last verified: `2026-12-23 19:32 UTC`*
