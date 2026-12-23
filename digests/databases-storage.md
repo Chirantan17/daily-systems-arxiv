@@ -1,5 +1,5 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-23 08:50 UTC`
+> Automated ArXiv index | Synced: `2026-12-23 23:34 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DB` | [HIG: A Balanced Hierarchical IVF Index for Efficient Range-Filtered Vector Search](http://arxiv.org/abs/2612.37231v1) | Filtered vector search has become a fundamental capability in modern retrieval systems, as many applications need to combine semantic n... |
 | `cs.DB` | [Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers](http://arxiv.org/abs/2612.36815v1) | Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interac... |
 
-*Last verified: `2026-12-23 08:50 UTC`*
+*Last verified: `2026-12-23 23:34 UTC`*
