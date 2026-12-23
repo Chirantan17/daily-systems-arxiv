@@ -1,5 +1,5 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-23 15:11 UTC`
+> Automated ArXiv index | Synced: `2026-12-23 23:34 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DC` | [Dedicated Results Without Dedicated GPUs: Whole-GPU Sharing with Dresha](http://arxiv.org/abs/2612.37091v1) | The rise of large language models (LLMs) has made GPUs scarce. Two classes of workloads compete for them. Resident workloads include LL... |
 | `cs.DC` | [Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving](http://arxiv.org/abs/2612.37069v1) | Serving Mixture-of-Experts (MoE) models relies on expert parallelism, which partitions experts across ranks and executes each MoE layer... |
 
-*Last verified: `2026-12-23 15:11 UTC`*
+*Last verified: `2026-12-23 23:34 UTC`*
