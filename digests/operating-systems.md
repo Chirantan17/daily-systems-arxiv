@@ -1,12 +1,12 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-23 23:34 UTC`
+> Automated ArXiv index | Synced: `2026-12-24 08:54 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.AR` | [Characterizing GPU Inter-SM Synchronization in Fused LLM Inference](http://arxiv.org/abs/2612.37482v1) | Thread block clusters and distributed shared memory let the streaming multiprocessors (SMs) of NVIDIA Hopper and Blackwell GPUs exchang... |
-| `cs.AI` | [Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization](http://arxiv.org/abs/2612.37458v1) | Agentic systems increasingly improve their own outputs, and in some cases their own code, by repeatedly proposing a change, evaluating ... |
-| `cs.AR` | [Design Space Exploration of SNOW-V Authenticated Encryption Hardware in 65nm for 5G Applications](http://arxiv.org/abs/2612.37207v1) | Cellular networks have evolved from voice-centric systems to high-throughput data networks, increasing the relevance of stream ciphers ... |
-| `cs.DC` | [Dedicated Results Without Dedicated GPUs: Whole-GPU Sharing with Dresha](http://arxiv.org/abs/2612.37091v1) | The rise of large language models (LLMs) has made GPUs scarce. Two classes of workloads compete for them. Resident workloads include LL... |
-| `cs.DC` | [Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving](http://arxiv.org/abs/2612.37069v1) | Serving Mixture-of-Experts (MoE) models relies on expert parallelism, which partitions experts across ranks and executes each MoE layer... |
+| `cs.DC` | [Characterizing and Optimizing LLM Serving on Chiplet GPUs](http://arxiv.org/abs/2612.39729v1) | The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook... |
+| `cs.OS` | [Dusa: A Residency-Driven File System for CXL-SSDs](http://arxiv.org/abs/2612.39618v1) | CXL-based solid-state drives (CXL-SSDs) promise memory-speed persistence at SSD capacity by exposing NAND flash through a persistent DR... |
+| `cs.DC` | [Evaluating Energy and Performance on a MareNostrum Partition Based on NVIDIA Grace](http://arxiv.org/abs/2612.39342v1) | The NVIDIA Grace CPU Superchip brings a high memory bandwidth and a low power draw to Arm-based supercomputers. Whether they lower the ... |
+| `cs.AR` | [Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems](http://arxiv.org/abs/2612.39325v1) | AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RI... |
+| `cs.AR` | [CRAMER: Low-power CNN-based Hardware Design for Real-time EMG-based Hand Gesture Recognition](http://arxiv.org/abs/2612.39210v1) | This work presents CRAMER, an energy-efficient Convolutional Neural Network (CNN)-based hardware accelerator for real-time hand gesture... |
 
-*Last verified: `2026-12-23 23:34 UTC`*
+*Last verified: `2026-12-24 08:54 UTC`*
