@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-23 15:11 UTC`
+> Automated ArXiv index | Synced: `2026-12-24 23:17 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.PL` | [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](http://arxiv.org/abs/2612.37731v1) | LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different out... |
-| `cs.CR` | [PurpAgent: Integrating Security Reasoning into Coding Agents](http://arxiv.org/abs/2612.37651v1) | Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introd... |
-| `cs.SE` | [DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?](http://arxiv.org/abs/2612.37611v1) | We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks... |
-| `cs.SE` | [Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding](http://arxiv.org/abs/2612.37424v1) | CONTEXT: Large Language Models (LLMs) are rapidly changing the way software systems are developed thanks to their code generation and s... |
-| `cs.IR` | [Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism](http://arxiv.org/abs/2612.37218v1) | Retrieval-Augmented Generation (RAG) systems are increasingly deployed in production environments; however, systematic methods for test... |
+| `cs.CL` | [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](http://arxiv.org/abs/2612.39766v1) | Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built a... |
+| `cs.SE` | [EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback](http://arxiv.org/abs/2612.39703v1) | Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test.... |
+| `cs.SE` | [Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival](http://arxiv.org/abs/2612.39680v1) | A survival curve that ends a component's life at its first removal treats deleted as gone. I tested that reading on the git histories o... |
+| `cs.SE` | [Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions](http://arxiv.org/abs/2612.39567v1) | Developers and artificial intelligence (AI) coding agents can edit the same code several times before a commit. Edits made between comm... |
+| `cs.SE` | [How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows](http://arxiv.org/abs/2612.39463v1) | Terraform and OpenTofu pipelines in GitHub Actions decide whether infrastructure changes reach production reviewed or unreviewed, gated... |
 
-*Last verified: `2026-12-23 15:11 UTC`*
+*Last verified: `2026-12-24 23:17 UTC`*
