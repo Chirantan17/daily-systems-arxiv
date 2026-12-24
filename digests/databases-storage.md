@@ -1,12 +1,12 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-23 23:34 UTC`
+> Automated ArXiv index | Synced: `2026-12-24 08:55 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DB` | [Set-Circuits: A Unifying Perspective on Factorised Representations](http://arxiv.org/abs/2612.37541v1) | Factorised representations for different data models have been intensively studied over the last decades and have underpinned several r... |
-| `cs.RO` | [Multimodal Unstructured Drive (MUDrive)](http://arxiv.org/abs/2612.37446v1) | Research in autonomous driving has largely focused on structured, on-road environments in densely populated urban areas, leaving off-ro... |
-| `cs.DB` | [Efficient Datalog Processing in Recursive SQL](http://arxiv.org/abs/2612.37274v1) | Datalog's concise, rule-based syntax makes it a natural fit for fixed-point problems such as graph analytics and static program analysi... |
-| `cs.DB` | [HIG: A Balanced Hierarchical IVF Index for Efficient Range-Filtered Vector Search](http://arxiv.org/abs/2612.37231v1) | Filtered vector search has become a fundamental capability in modern retrieval systems, as many applications need to combine semantic n... |
-| `cs.DB` | [Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers](http://arxiv.org/abs/2612.36815v1) | Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interac... |
+| `cs.DB` | [PBench - Benchmarking Relational Provenance Systems (Extended Version)](http://arxiv.org/abs/2612.39600v1) | Data provenance is fundamental to establishing trust in data, debugging complex computations, explaining query outcomes, and supporting... |
+| `cs.DS` | [Missing Value Replacement in Strings and Applications](http://arxiv.org/abs/2612.39154v1) | Missing values arise routinely in real-world sequential (string) datasets due to: (1) imprecise data measurements; (2) flexible sequenc... |
+| `cs.DB` | [The INTENT Ontology: An Ontology for Intent-based Data Operation in the Computing Continuum](http://arxiv.org/abs/2612.38793v1) | The computing continuum, including cloud, edge, and Internet of Things (IoT) domains, offers opportunities for scalable, energy efficie... |
+| `cs.DB` | [PRISM: Dynamic Pricing System for Vector Retrieval Services](http://arxiv.org/abs/2612.38609v1) | Dynamic pricing can improve the reward of vector retrieval services by balancing retrieval quality, computational cost, and buyer deman... |
+| `cs.DB` | [Farsight: A Database-Native Framework for LLM-Backed Query Processing](http://arxiv.org/abs/2612.38503v1) | Large language and vision models now let analysts pose cross-media queries over relational data such as "list the distinct outcomes acr... |
 
-*Last verified: `2026-12-23 23:34 UTC`*
+*Last verified: `2026-12-24 08:55 UTC`*
