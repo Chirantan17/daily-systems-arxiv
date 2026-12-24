@@ -1,5 +1,5 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-24 08:55 UTC`
+> Automated ArXiv index | Synced: `2026-12-24 15:06 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DB` | [PRISM: Dynamic Pricing System for Vector Retrieval Services](http://arxiv.org/abs/2612.38609v1) | Dynamic pricing can improve the reward of vector retrieval services by balancing retrieval quality, computational cost, and buyer deman... |
 | `cs.DB` | [Farsight: A Database-Native Framework for LLM-Backed Query Processing](http://arxiv.org/abs/2612.38503v1) | Large language and vision models now let analysts pose cross-media queries over relational data such as "list the distinct outcomes acr... |
 
-*Last verified: `2026-12-24 08:55 UTC`*
+*Last verified: `2026-12-24 15:06 UTC`*
