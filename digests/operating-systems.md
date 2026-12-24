@@ -1,5 +1,5 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-24 08:54 UTC`
+> Automated ArXiv index | Synced: `2026-12-24 19:28 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.AR` | [Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems](http://arxiv.org/abs/2612.39325v1) | AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RI... |
 | `cs.AR` | [CRAMER: Low-power CNN-based Hardware Design for Real-time EMG-based Hand Gesture Recognition](http://arxiv.org/abs/2612.39210v1) | This work presents CRAMER, an energy-efficient Convolutional Neural Network (CNN)-based hardware accelerator for real-time hand gesture... |
 
-*Last verified: `2026-12-24 08:54 UTC`*
+*Last verified: `2026-12-24 19:28 UTC`*
