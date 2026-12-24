@@ -1,12 +1,12 @@
 # ML Systems & Optimization
-> Automated ArXiv index | Synced: `2026-12-23 08:50 UTC`
+> Automated ArXiv index | Synced: `2026-12-24 15:06 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection](http://arxiv.org/abs/2612.37660v1) | Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy da... |
-| `cs.LG` | [CoverPipe: A New Communication Protocol for Low-Bandwidth Pipeline Parallelism](http://arxiv.org/abs/2612.36109v1) | Pipeline parallelism partitions large models across multiple accelerators to overcome single-device memory limits, but inter-stage comm... |
-| `cs.AR` | [Duet: Harmonizing Compute and Memory Demands for LLM Decoding](http://arxiv.org/abs/2612.35933v1) | The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under continuo... |
-| `cs.LG` | [Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers](http://arxiv.org/abs/2612.35924v1) | Graph transformers (GTs) have emerged as a promising graph neural network approach to learn from graph data. GTs allow nodes to attend ... |
-| `cs.LG` | [Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference](http://arxiv.org/abs/2612.35034v1) | Physical AI applications increasingly rely on fleets of robots executing long-horizon tasks, which contain individual milestones with d... |
+| `cs.DC` | [Characterizing and Optimizing LLM Serving on Chiplet GPUs](http://arxiv.org/abs/2612.39729v1) | The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook... |
+| `cs.LG` | [Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness](http://arxiv.org/abs/2612.39594v1) | Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-traini... |
+| `cs.DC` | [Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving](http://arxiv.org/abs/2612.38927v1) | Efficiently provisioning GPUs for LLM serving requires understanding how much additional load a server can sustain while meeting servic... |
+| `cs.LG` | [Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations](http://arxiv.org/abs/2612.38926v1) | Serving a frozen 552B sparse Mixture-of-Experts (MoE) model at batch size 1 with cold prompts and strict tail guarantees (slowest 5% of... |
+| `cs.LG` | [FedSALTO: Two-Sided Filtering for Label-Skewed Federated Learning Under Byzantine Attacks](http://arxiv.org/abs/2612.38512v1) | Under severe label skew in federated learning, honest minority-class updates naturally diverge from the population consensus, whereas c... |
 
-*Last verified: `2026-12-23 08:50 UTC`*
+*Last verified: `2026-12-24 15:06 UTC`*
