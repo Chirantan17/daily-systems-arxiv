@@ -1,5 +1,5 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-24 15:06 UTC`
+> Automated ArXiv index | Synced: `2026-12-24 23:17 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.NI` | [Computing the Demand-Aware Network Throughput is NP-hard](http://arxiv.org/abs/2612.39041v1) | The throughput of a network for a given demand matrix is the largest factor by which all demands can be scaled while still allowing the... |
 | `cs.NI` | [What Speed Tests Miss: Measuring RTC Performance Across Global Access Networks](http://arxiv.org/abs/2612.38957v1) | Internet speed tests are built around bulk transfers and report peak throughput and latency, but applications such as real-time communi... |
 
-*Last verified: `2026-12-24 15:06 UTC`*
+*Last verified: `2026-12-24 23:17 UTC`*
