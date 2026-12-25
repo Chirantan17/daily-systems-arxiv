@@ -1,12 +1,12 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-22 01:02 UTC`
+> Automated ArXiv index | Synced: `2026-12-25 09:04 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DS` | [A near-linear $(1+ε)$-approximation for MVC in Congest](http://arxiv.org/abs/2612.31242v1) | Finding a minimum vertex cover in the distributed Congest model requires $\tildeΩ(n^2)$ rounds [Abboud, Censor-Hillel, Khoury and Paz, ... |
-| `cs.DC` | [State Lower Bounds for Population Protocols](http://arxiv.org/abs/2612.31162v1) | Population protocols is a computational model in distributed computing where $n$ identical state machines, called agents, sequencially ... |
-| `cs.DC` | [Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving](http://arxiv.org/abs/2612.31105v1) | Fixed-shape execution enables reproducible large language model (LLM) serving by maintaining consistent target-model execution conditio... |
-| `cs.DC` | [Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](http://arxiv.org/abs/2612.31103v1) | Mixture-of-Experts (MoE) models offer high model capacity with relatively low computation per token, making them attractive for on-devi... |
-| `cs.DC` | [Silent Self-Stabilizing Low Treedepth Coloring](http://arxiv.org/abs/2612.31074v1) | As demonstrated recently by Blin et al. (STOC 2026), low treedepth coloring is a central and essential tool, not only in sequential but... |
+| `cs.DS` | [Compressed Planning for In-Place Interval Relocation: Unit Write Amplification and Bounded-Scratch Parallelism](http://arxiv.org/abs/2612.41375v1) | Relocating overlapping intervals in place requires linear payload movement, but planning a parallel relocation need not incur a corresp... |
+| `cs.DC` | [FlowStencil: Accelerating Stencil Computation on Arm SME](http://arxiv.org/abs/2612.41088v1) | Stencil computation is a common iterative regular-grid pattern in scientific simulation and general-purpose parallel computing, with ap... |
+| `cs.DS` | [Optimal Distributed Exact Sampling of Colorings of Trees](http://arxiv.org/abs/2612.40918v1) | In this paper, we consider the problem of sampling a uniformly random proper coloring of a tree. Our main contribution is a distributed... |
+| `cs.DC` | [A Queue-Theoretic Framework for High-Throughput Computed Tomography](http://arxiv.org/abs/2612.40873v1) | Filtered Back-Projection (FBP) is a computationally intensive algorithm widely used for 3D Computed Tomography (CT) reconstruction. We ... |
+| `cs.DC` | [TEMPO: Bridging Signal Temporal Logic and Stream Processing for Scalable Monitoring](http://arxiv.org/abs/2612.40870v1) | Signal temporal logic (STL) provides formal specifications for monitoring simulations and real-time systems. Applying many specificatio... |
 
-*Last verified: `2026-12-22 01:02 UTC`*
+*Last verified: `2026-12-25 09:04 UTC`*
