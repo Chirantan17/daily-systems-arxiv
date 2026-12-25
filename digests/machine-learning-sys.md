@@ -1,12 +1,12 @@
 # ML Systems & Optimization
-> Automated ArXiv index | Synced: `2026-12-24 15:06 UTC`
+> Automated ArXiv index | Synced: `2026-12-25 15:10 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DC` | [Characterizing and Optimizing LLM Serving on Chiplet GPUs](http://arxiv.org/abs/2612.39729v1) | The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook... |
-| `cs.LG` | [Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness](http://arxiv.org/abs/2612.39594v1) | Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-traini... |
-| `cs.DC` | [Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving](http://arxiv.org/abs/2612.38927v1) | Efficiently provisioning GPUs for LLM serving requires understanding how much additional load a server can sustain while meeting servic... |
-| `cs.LG` | [Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations](http://arxiv.org/abs/2612.38926v1) | Serving a frozen 552B sparse Mixture-of-Experts (MoE) model at batch size 1 with cold prompts and strict tail guarantees (slowest 5% of... |
-| `cs.LG` | [FedSALTO: Two-Sided Filtering for Label-Skewed Federated Learning Under Byzantine Attacks](http://arxiv.org/abs/2612.38512v1) | Under severe label skew in federated learning, honest minority-class updates naturally diverge from the population consensus, whereas c... |
+| `cs.DC` | [TorchSpec: A Framework for Disaggregated Speculative Decode Training](http://arxiv.org/abs/2612.40677v1) | Speculative decoding is a standard technique for accelerating inference of frontier large language models. Popular draft training algor... |
+| `cs.LG` | [The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache](http://arxiv.org/abs/2612.40502v1) | Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a... |
+| `cs.DC` | [Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed](http://arxiv.org/abs/2612.40458v1) | We present Rivus, a distributed KV caching framework that serves remote CPU KV cache at near-GPU speed. Rivus achieves this through a s... |
+| `cs.DC` | [Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations](http://arxiv.org/abs/2612.40066v1) | Serving cost is a major factor in deploying large language models, and serving one cheaply requires choosing a cloud instance, a servin... |
+| `cs.NE` | [Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding](http://arxiv.org/abs/2612.40014v1) | Scientific sensing tasks such as seismic inversion stream raw waveforms from distributed sensor arrays at rates that saturate the wirel... |
 
-*Last verified: `2026-12-24 15:06 UTC`*
+*Last verified: `2026-12-25 15:10 UTC`*
