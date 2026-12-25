@@ -1,5 +1,5 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-25 09:04 UTC`
+> Automated ArXiv index | Synced: `2026-12-25 19:16 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.CR` | [What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents](http://arxiv.org/abs/2612.41217v1) | Running uncommitted code is not new. AI coding agents now do it themselves, on developers' machines and in continuous integration (CI),... |
 | `cs.SE` | [The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding](http://arxiv.org/abs/2612.41096v1) | As more and more coding work is delegated to generative artificial intelligence (AI), the last line of code written by a human engineer... |
 
-*Last verified: `2026-12-25 09:04 UTC`*
+*Last verified: `2026-12-25 19:16 UTC`*
