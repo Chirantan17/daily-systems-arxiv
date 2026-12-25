@@ -1,12 +1,12 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-24 23:17 UTC`
+> Automated ArXiv index | Synced: `2026-12-25 19:15 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CR` | [Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact](http://arxiv.org/abs/2612.39747v1) | Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does no... |
-| `cs.CL` | [The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer](http://arxiv.org/abs/2612.39682v1) | Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the mo... |
-| `cs.CR` | [Efficient One-Way Private Set Union Secure Against Malicious Senders from Symmetric-Key Techniques](http://arxiv.org/abs/2612.39540v1) | Private set union (PSU) enables two parties to compute the union of their private sets without revealing the intersection. Securing PSU... |
-| `cs.SE` | [How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows](http://arxiv.org/abs/2612.39463v1) | Terraform and OpenTofu pipelines in GitHub Actions decide whether infrastructure changes reach production reviewed or unreviewed, gated... |
-| `cs.CR` | [With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay](http://arxiv.org/abs/2612.39364v1) | Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning c... |
+| `quant-ph` | [Classical Obfuscation of Quantum Channels](http://arxiv.org/abs/2612.41419v1) | We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, a... |
+| `cs.CR` | [A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking](http://arxiv.org/abs/2612.41413v1) | Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet cu... |
+| `cs.CR` | [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](http://arxiv.org/abs/2612.41397v1) | A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and ... |
+| `cs.CR` | [Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era](http://arxiv.org/abs/2612.41280v1) | AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, a... |
+| `cs.CR` | [Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration](http://arxiv.org/abs/2612.41260v1) | In edge-cloud systems, sharing private edge knowledge with cloud large language models (LLMs) requires balancing utility, privacy, and ... |
 
-*Last verified: `2026-12-24 23:17 UTC`*
+*Last verified: `2026-12-25 19:15 UTC`*
