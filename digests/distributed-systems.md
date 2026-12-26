@@ -1,5 +1,5 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-25 09:04 UTC`
+> Automated ArXiv index | Synced: `2026-12-26 08:42 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DC` | [A Queue-Theoretic Framework for High-Throughput Computed Tomography](http://arxiv.org/abs/2612.40873v1) | Filtered Back-Projection (FBP) is a computationally intensive algorithm widely used for 3D Computed Tomography (CT) reconstruction. We ... |
 | `cs.DC` | [TEMPO: Bridging Signal Temporal Logic and Stream Processing for Scalable Monitoring](http://arxiv.org/abs/2612.40870v1) | Signal temporal logic (STL) provides formal specifications for monitoring simulations and real-time systems. Applying many specificatio... |
 
-*Last verified: `2026-12-25 09:04 UTC`*
+*Last verified: `2026-12-26 08:42 UTC`*
