@@ -1,12 +1,12 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-24 23:17 UTC`
+> Automated ArXiv index | Synced: `2026-12-26 22:30 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `eess.SP` | [Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignment](http://arxiv.org/abs/2612.39240v1) | Spatial alignment (SA) establishes robots' relative positions and orientations across independently maintained local coordinate frames,... |
-| `cs.NI` | [SatToken: Reliability-Aware Token Communication for LEO Satellite-Ground Collaborative Inference](http://arxiv.org/abs/2612.39223v1) | Low Earth Orbit (LEO) satellite-ground collaborative inference is constrained by limited downlink capacity during satellite contacts. T... |
-| `cs.NI` | [Environment Division Multiple Access (EDMA)-Enabled SWIPT Using Pinching Antennas](http://arxiv.org/abs/2612.39130v1) | Environment division multiple access (EDMA) mitigates inter-user interference by adjusting pinching antenna (PA) positions to exploit e... |
-| `cs.NI` | [Computing the Demand-Aware Network Throughput is NP-hard](http://arxiv.org/abs/2612.39041v1) | The throughput of a network for a given demand matrix is the largest factor by which all demands can be scaled while still allowing the... |
-| `cs.NI` | [What Speed Tests Miss: Measuring RTC Performance Across Global Access Networks](http://arxiv.org/abs/2612.38957v1) | Internet speed tests are built around bulk transfers and report peak throughput and latency, but applications such as real-time communi... |
+| `cs.CR` | [A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking](http://arxiv.org/abs/2612.41413v1) | Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet cu... |
+| `cs.NI` | [FPGA-Accelerated Channel Emulation for End-to-End Wireless Digital Twins: From Ray-Traced CIRs to Live 5G KPIs](http://arxiv.org/abs/2612.41162v1) | We built a hardware-in-the-loop wireless digital twin that replays ray-traced channels on a live 5G link without modifying the base sta... |
+| `cs.NI` | [REFINE: RAG-based LLM Framework for Network Configuration](http://arxiv.org/abs/2612.41101v1) | Large Language Models (LLMs) trained primarily on general-purpose knowledge have demonstrated limited effectiveness in generating error... |
+| `cs.NI` | [Handover-Enabled Multi-Timescale Service Offloading in Vehicular Edge Computing](http://arxiv.org/abs/2612.40678v1) | Vehicular edge computing (VEC) is a critical enabler of low-latency and computation-intensive vehicular applications by offloading task... |
+| `cs.NI` | [Joint MEC Offloading and Traffic Signal Control via LLM-enhanced Hierarchical DRL](http://arxiv.org/abs/2612.40627v1) | The rapid growth of computation-intensive vehicular applications poses increasing challenges to Mobile Edge Computing (MEC), while high... |
 
-*Last verified: `2026-12-24 23:17 UTC`*
+*Last verified: `2026-12-26 22:30 UTC`*
