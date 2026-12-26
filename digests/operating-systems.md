@@ -1,5 +1,5 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-25 09:04 UTC`
+> Automated ArXiv index | Synced: `2026-12-26 08:42 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.AR` | [A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing](http://arxiv.org/abs/2612.40755v1) | This work presents a 28nm tactile-to-control processor for low-latency reaction with scalable dexterous-hand sensing, supporting vision... |
 | `cs.AR` | [SpectraSim: Characterizing and Modeling Modern GPU Ray-Tracing Architectures](http://arxiv.org/abs/2612.40742v1) | Modern GPUs split ray tracing between programmable shaders and fixed-function traversal hardware, where APIs leave hit-feedback timing ... |
 
-*Last verified: `2026-12-25 09:04 UTC`*
+*Last verified: `2026-12-26 08:42 UTC`*
