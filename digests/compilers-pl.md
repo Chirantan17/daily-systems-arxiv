@@ -1,5 +1,5 @@
 # Compilers & Programming Languages
-> Automated ArXiv index | Synced: `2026-12-25 23:13 UTC`
+> Automated ArXiv index | Synced: `2026-12-26 08:42 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.PL` | [Failure Semantics for Disaggregated Shared Memory: Modeling Partial Failures on TSO Architectures](http://arxiv.org/abs/2612.40331v1) | The emerging disaggregated shared memory (DSM) systems guarantee high-speed, cache-coherent concurrent accesses for shared data, which ... |
 | `cs.LG` | [Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies](http://arxiv.org/abs/2612.39241v1) | Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tas... |
 
-*Last verified: `2026-12-25 23:13 UTC`*
+*Last verified: `2026-12-26 08:42 UTC`*
