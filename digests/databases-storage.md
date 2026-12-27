@@ -1,5 +1,5 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-27 14:47 UTC`
+> Automated ArXiv index | Synced: `2026-12-27 18:26 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.LG` | [CISE: Time Series Anomaly Detection as Constrained Initial State Estimation](http://arxiv.org/abs/2612.40863v1) | A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomalies as deviatio... |
 | `cs.DB` | [Exact sound edge filtering of directly-follows graphs for process mining: heuristic gaps and the budget-frequency frontier](http://arxiv.org/abs/2612.40797v1) | Directly-follows graphs (DFGs) are a common first view of an event log in process-mining tools, but on real-life logs they are too dens... |
 
-*Last verified: `2026-12-27 14:47 UTC`*
+*Last verified: `2026-12-27 18:26 UTC`*
