@@ -1,5 +1,5 @@
 # ML Systems & Optimization
-> Automated ArXiv index | Synced: `2026-12-26 17:59 UTC`
+> Automated ArXiv index | Synced: `2026-12-27 08:53 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DC` | [Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations](http://arxiv.org/abs/2612.40066v1) | Serving cost is a major factor in deploying large language models, and serving one cheaply requires choosing a cloud instance, a servin... |
 | `cs.NE` | [Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding](http://arxiv.org/abs/2612.40014v1) | Scientific sensing tasks such as seismic inversion stream raw waveforms from distributed sensor arrays at rates that saturate the wirel... |
 
-*Last verified: `2026-12-26 17:59 UTC`*
+*Last verified: `2026-12-27 08:53 UTC`*
