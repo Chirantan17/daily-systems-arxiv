@@ -1,5 +1,5 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-27 22:41 UTC`
+> Automated ArXiv index | Synced: `2026-12-28 18:09 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `math.OC` | [Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent](http://arxiv.org/abs/2612.41420v1) | We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex function... |
 | `stat.ML` | [Distance based feature selection for microRNA-cancer classification](http://arxiv.org/abs/2612.41404v1) | MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the ne... |
 
-*Last verified: `2026-12-27 22:41 UTC`*
+*Last verified: `2026-12-28 18:09 UTC`*
