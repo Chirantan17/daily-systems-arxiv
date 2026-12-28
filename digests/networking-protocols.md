@@ -1,5 +1,5 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-27 14:47 UTC`
+> Automated ArXiv index | Synced: `2026-12-28 23:19 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.NI` | [Handover-Enabled Multi-Timescale Service Offloading in Vehicular Edge Computing](http://arxiv.org/abs/2612.40678v1) | Vehicular edge computing (VEC) is a critical enabler of low-latency and computation-intensive vehicular applications by offloading task... |
 | `cs.NI` | [Joint MEC Offloading and Traffic Signal Control via LLM-enhanced Hierarchical DRL](http://arxiv.org/abs/2612.40627v1) | The rapid growth of computation-intensive vehicular applications poses increasing challenges to Mobile Edge Computing (MEC), while high... |
 
-*Last verified: `2026-12-27 14:47 UTC`*
+*Last verified: `2026-12-28 23:19 UTC`*
