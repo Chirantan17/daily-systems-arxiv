@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-27 22:41 UTC`
+> Automated ArXiv index | Synced: `2026-12-29 02:06 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.SE` | [Patch-Conditioned Regression Recovery from Partial Success in Coding Agents](http://arxiv.org/abs/2612.41320v1) | Autonomous coding agents are typically evaluated by whether they ultimately produce a patch that resolves a software issue. Yet an agen... |
-| `cs.SE` | [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](http://arxiv.org/abs/2612.41291v1) | Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirement... |
-| `cs.SE` | [MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms](http://arxiv.org/abs/2612.41219v1) | Fault diagnosis is important for timely recovery in big-data platforms. Existing multimodal methods combine metrics and logs for fault ... |
-| `cs.CR` | [What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents](http://arxiv.org/abs/2612.41217v1) | Running uncommitted code is not new. AI coding agents now do it themselves, on developers' machines and in continuous integration (CI),... |
-| `cs.SE` | [The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding](http://arxiv.org/abs/2612.41096v1) | As more and more coding work is delegated to generative artificial intelligence (AI), the last line of code written by a human engineer... |
+| `cs.SE` | [AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models](http://arxiv.org/abs/2612.41927v1) | LLM-based coding agents can now resolve real repository issues, but they are designed around large hosted models. Developers who cannot... |
+| `cs.SE` | [Who Verifies the Agent? Agent Work Recorded as Human Inflates the Measured Effects of Coding-Agent Adoption](http://arxiv.org/abs/2612.41889v1) | Studies of what coding agents change on GitHub depend on knowing which work is human. Excluding bot accounts is not enough: Claude Code... |
+| `cs.SE` | [Agreeing to Disagree: A Case Study of Bug Resolution Misalignments in Minecraft](http://arxiv.org/abs/2612.41781v1) | Not all bugs can or should be fixed, and not all bug fixes are welcomed by users. This is particularly evident in video games, where so... |
+| `cs.CL` | [Solo or Spawn: Do Coding Agents Delegate When It Pays Off?](http://arxiv.org/abs/2612.41716v1) | Coding systems equipped with modern coding harnesses can delegate work to subagents. However, during task execution, developers have li... |
+| `cs.SE` | [Intent Debt Paid, Cognitive Debt Remains: An Empirical Study of Developer Understanding and Intent Traceability in Pre-Coding Review for LLM Coding Agents](http://arxiv.org/abs/2612.41683v1) | Context. Before coding begins, developers can review an agent's account of the task and make implicit requirements explicit. Objective.... |
 
-*Last verified: `2026-12-27 22:41 UTC`*
+*Last verified: `2026-12-29 02:06 UTC`*
