@@ -1,12 +1,12 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-28 18:09 UTC`
+> Automated ArXiv index | Synced: `2026-12-29 09:40 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks](http://arxiv.org/abs/2612.41026v1) | Graph Neural Networks (GNNs) leverage the topology of graphs to learn informative representations. It is known that the same informatio... |
-| `cs.DB` | [Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse](http://arxiv.org/abs/2612.40938v1) | DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. W... |
-| `cs.DB` | [Approximate Subgraph Counting Based on Workload-Dependent Summary](http://arxiv.org/abs/2612.40876v1) | Approximate subgraph counting (ASC) is important for the management and mining of graph data. In this paper, a new ASC algorithm called... |
-| `cs.LG` | [CISE: Time Series Anomaly Detection as Constrained Initial State Estimation](http://arxiv.org/abs/2612.40863v1) | A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomalies as deviatio... |
-| `cs.DB` | [Exact sound edge filtering of directly-follows graphs for process mining: heuristic gaps and the budget-frequency frontier](http://arxiv.org/abs/2612.40797v1) | Directly-follows graphs (DFGs) are a common first view of an event log in process-mining tools, but on real-life logs they are too dens... |
+| `cs.DB` | [PartBound: Optimizing Shared Partitions for Cardinality Bounds](http://arxiv.org/abs/2612.45119v1) | Degree sequences are widely used in pessimistic cardinality estimation. Sorted degree sequences capture skew but discard key identities... |
+| `cs.DB` | [Missing Value Imputation for Sensor Data Streams on Resource-constrained Devices [Extended Version]](http://arxiv.org/abs/2612.45051v1) | Sensor data streams in the Internet of Things (IoT) often encounter missing values due to factors such as sensor instability and transm... |
+| `cs.DB` | [LeanDB: Verifying Synthesized Query Engines With Lean](http://arxiv.org/abs/2612.44661v1) | Recent work uses LLMs to synthesize query engines for SQL workloads, with substantial speedups over general-purpose query engines like ... |
+| `cs.DB` | [Miqro: Mid-Query Re-Optimization of LLM Semantic Filters over Shared Oracle Labels](http://arxiv.org/abs/2612.43986v1) | A semantic filter returns the documents of a corpus that satisfy a natural-language predicate. Calling a large language model (LLM) on ... |
+| `cs.LG` | [Venice: Universal Spectral Rate-Distortion Quantization Framework for Vector Search](http://arxiv.org/abs/2612.43859v1) | High-dimensional vector embeddings impose severe memory and latency constraints in large-scale maximum inner product search. Vector qua... |
 
-*Last verified: `2026-12-28 18:09 UTC`*
+*Last verified: `2026-12-29 09:40 UTC`*
