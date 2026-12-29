@@ -1,5 +1,5 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-29 09:40 UTC`
+> Automated ArXiv index | Synced: `2026-12-29 23:57 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.CR` | [Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM](http://arxiv.org/abs/2612.45199v1) | Security teams protecting Digital Public Infrastructure in resource-constrained regions, such as much of sub-Saharan Africa, face far m... |
 | `cs.CR` | [What a Compressed Model Reveals About Its Owner's Private Data](http://arxiv.org/abs/2612.45198v1) | Companies that adapt a public model to their business often release a smaller version of it. One way to shrink it, neuron absorption, r... |
 
-*Last verified: `2026-12-29 09:40 UTC`*
+*Last verified: `2026-12-29 23:57 UTC`*
