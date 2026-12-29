@@ -1,5 +1,5 @@
 # Compilers & Programming Languages
-> Automated ArXiv index | Synced: `2026-12-29 20:44 UTC`
+> Automated ArXiv index | Synced: `2026-12-29 23:57 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.AI` | [Design of a Sound Static Analyzer with an AI Agent](http://arxiv.org/abs/2612.44039v1) | AI agents can find bugs in programs, but finding none does not prove their absence. We explore another use of an AI agent, Claude, whic... |
 | `cs.PL` | [Points-to Analysis of Kotlin Coroutines for Taint Analysis of R8-Optimized Android Apps](http://arxiv.org/abs/2612.43130v1) | Static taint analysis of Android apps must now analyze release Android application packages (APKs) that are written with Kotlin corouti... |
 
-*Last verified: `2026-12-29 20:44 UTC`*
+*Last verified: `2026-12-29 23:57 UTC`*
