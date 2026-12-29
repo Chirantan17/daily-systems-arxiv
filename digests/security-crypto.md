@@ -1,12 +1,12 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-25 19:15 UTC`
+> Automated ArXiv index | Synced: `2026-12-29 09:40 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `quant-ph` | [Classical Obfuscation of Quantum Channels](http://arxiv.org/abs/2612.41419v1) | We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, a... |
-| `cs.CR` | [A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking](http://arxiv.org/abs/2612.41413v1) | Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet cu... |
-| `cs.CR` | [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](http://arxiv.org/abs/2612.41397v1) | A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and ... |
-| `cs.CR` | [Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era](http://arxiv.org/abs/2612.41280v1) | AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, a... |
-| `cs.CR` | [Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration](http://arxiv.org/abs/2612.41260v1) | In edge-cloud systems, sharing private edge knowledge with cloud large language models (LLMs) requires balancing utility, privacy, and ... |
+| `cs.CR` | [Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking](http://arxiv.org/abs/2612.45368v1) | TEE-I/O admits PCIe devices, such as GPUs, into the trust boundary of a confidential virtual machine, and admission rests on device fir... |
+| `cs.CR` | [Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions](http://arxiv.org/abs/2612.45306v1) | LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization con... |
+| `cs.AI` | [EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences](http://arxiv.org/abs/2612.45258v1) | Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's ban... |
+| `cs.CR` | [Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM](http://arxiv.org/abs/2612.45199v1) | Security teams protecting Digital Public Infrastructure in resource-constrained regions, such as much of sub-Saharan Africa, face far m... |
+| `cs.CR` | [What a Compressed Model Reveals About Its Owner's Private Data](http://arxiv.org/abs/2612.45198v1) | Companies that adapt a public model to their business often release a smaller version of it. One way to shrink it, neuron absorption, r... |
 
-*Last verified: `2026-12-25 19:15 UTC`*
+*Last verified: `2026-12-29 09:40 UTC`*
