@@ -1,12 +1,12 @@
 # Hardware Architecture & Accelerators
-> Automated ArXiv index | Synced: `2026-12-28 09:52 UTC`
+> Automated ArXiv index | Synced: `2026-12-29 15:56 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.OS` | [REFORGE: \underline{Re}thinking KV Management \underline{for} Efficient \underline{Ge}nerative Recommendation Serving](http://arxiv.org/abs/2612.40988v1) | Generative recommendation (GR) has emerged as a promising paradigm for ranking over long user interaction histories, but efficient serv... |
-| `cs.LG` | [How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips](http://arxiv.org/abs/2612.40897v1) | Low-bit LLM quantization faces two confounded obstacles: non-associative floating-point accumulation drifts across batch sizes, paralle... |
-| `cs.AR` | [NDGuard: Detecting and Fixing LLM Inference Nondeterminism on Edge NPUs](http://arxiv.org/abs/2612.40881v1) | On-device language-model agents assume that greedy decoding is deterministic, so the same prompt on the same device should always retur... |
-| `cs.AR` | [A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing](http://arxiv.org/abs/2612.40755v1) | This work presents a 28nm tactile-to-control processor for low-latency reaction with scalable dexterous-hand sensing, supporting vision... |
-| `cs.AR` | [SpectraSim: Characterizing and Modeling Modern GPU Ray-Tracing Architectures](http://arxiv.org/abs/2612.40742v1) | Modern GPUs split ray tracing between programmable shaders and fixed-function traversal hardware, where APIs leave hit-feedback timing ... |
+| `cs.CR` | [Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking](http://arxiv.org/abs/2612.45368v1) | TEE-I/O admits PCIe devices, such as GPUs, into the trust boundary of a confidential virtual machine, and admission rests on device fir... |
+| `cs.AR` | [Minimum-FIFO Scheduling and Shared Twiddle Generation in MDC NTTs](http://arxiv.org/abs/2612.45286v1) | A pipelined number theoretic transform (NTT) can meet the same input and output specifications with several schedules that use the mini... |
+| `cs.ET` | [A Reconfigurable Adaptive-Threshold Analog Winner-Take-All Architecture for Generalized Potts Optimization](http://arxiv.org/abs/2612.45233v1) | Physical optimizers specialize hardware around an energy model, yet the dominant Ising substrates expose only binary spins. In a one-ho... |
+| `cs.AR` | [Vernier: Microbenchmark-Driven Calibration for Coupled GPU Timing-Power Simulators](http://arxiv.org/abs/2612.44891v1) | GPU simulators calibrated against aggregate application totals can hide opposing timing errors, misorder memory-access energies, and se... |
+| `cs.AR` | [Orrery: Structure-Aware Sparse Emulation with a Zero-FP64 Tensor Core Datapath](http://arxiv.org/abs/2612.44817v1) | Scientific sparse matrix multiplication requires IEEE-754 double precision (FP64) accuracy, whereas consumer and inference graphics pro... |
 
-*Last verified: `2026-12-28 09:52 UTC`*
+*Last verified: `2026-12-29 15:56 UTC`*
