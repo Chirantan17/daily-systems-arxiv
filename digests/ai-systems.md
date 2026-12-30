@@ -1,12 +1,12 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-29 02:05 UTC`
+> Automated ArXiv index | Synced: `2026-12-30 20:11 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [How Programmable Is a Neural Network? A Theory of Sparse Weight Editing](http://arxiv.org/abs/2612.41978v1) | Two networks can make exactly the same predictions and still differ in what a single weight change can achieve. We compare the best $k$... |
-| `stat.ML` | [Inverse Propensity Weighting for In-Context Treatment Effect Estimation](http://arxiv.org/abs/2612.41970v1) | A tabular foundation model can estimate a treatment effect by predicting each outcome with and without treatment. In observational data... |
-| `cs.RO` | [Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents](http://arxiv.org/abs/2612.41960v1) | Hierarchical robot agents pair a slow vision-language planner with a fast vision-language-action (VLA) policy. If the robot waits for e... |
-| `cs.CL` | [Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models](http://arxiv.org/abs/2612.41959v1) | Diffusion language models (DLMs) are a promising alternative to autoregressive models because they can generate multiple tokens in para... |
-| `cs.LG` | [Mild Joint Perturbations of Attention Keys for Sequence Regression](http://arxiv.org/abs/2612.41949v1) | When several observations in a sequence convey much the same information, the response alone gives little guidance on how to weight the... |
+| `cs.LG` | [Bridging Perceptual and Analytic Dynamics via Function Alignment](http://arxiv.org/abs/2612.47187v1) | Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reali... |
+| `cs.LG` | [Toner: Improving Muon and AdamW with Input Geometry](http://arxiv.org/abs/2612.47176v1) | In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Ye... |
+| `cs.LG` | [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](http://arxiv.org/abs/2612.47173v1) | For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow ... |
+| `cs.RO` | [Selection Regret: Validating Automatic Evaluators for Robot Policies](http://arxiv.org/abs/2612.47170v1) | Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three... |
+| `cs.LG` | [Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods](http://arxiv.org/abs/2612.47169v1) | Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence da... |
 
-*Last verified: `2026-12-29 02:05 UTC`*
+*Last verified: `2026-12-30 20:11 UTC`*
