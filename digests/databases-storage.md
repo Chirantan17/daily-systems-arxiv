@@ -1,5 +1,5 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-30 09:23 UTC`
+> Automated ArXiv index | Synced: `2026-12-30 20:11 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DB` | [TS-HotIndex: Time-Series-Aware Predictive Query Indexing for Blockchain Data Retrieval](http://arxiv.org/abs/2612.46232v1) | Blockchain systems provide tamper-evident data management, and their historical data are queried repeatedly for verification, analytics... |
 | `cs.CL` | [How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents](http://arxiv.org/abs/2612.46034v1) | AI agents answer biological questions by querying databases and knowledge graphs, yet how the storage format of that knowledge affects ... |
 
-*Last verified: `2026-12-30 09:23 UTC`*
+*Last verified: `2026-12-30 20:11 UTC`*
