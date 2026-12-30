@@ -1,12 +1,12 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-29 09:40 UTC`
+> Automated ArXiv index | Synced: `2026-12-30 15:33 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.NI` | [A Theory of Collective Communications](http://arxiv.org/abs/2612.45381v1) | Collectives are core primitives for constructing distributed systems such as distributed machine learning systems. The importance of co... |
-| `cs.DC` | [FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines](http://arxiv.org/abs/2612.45300v1) | Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload un... |
-| `cs.DC` | [The Bit Complexity of Leader Election on Oriented Rings](http://arxiv.org/abs/2612.45251v1) | How many bits are needed to elect a leader deterministically on an asynchronous oriented ring? For a ring of $n$ processes with distinc... |
-| `cs.DC` | [RACO-DAM: Hybrid Stochastic-Metaheuristic CO2 Well Placement and Injection Optimisation, Johansen Formation](http://arxiv.org/abs/2612.45243v1) | Achieving Norway's 20 Mt CO2/year offshore storage target by 2035 demands tools for navigating the high-dimensional, non-convex paramet... |
-| `cs.DC` | [GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing](http://arxiv.org/abs/2612.45225v1) | The Normalized Difference Vegetation Index (NDVI) is widely used to assess vegetation density and health, often in combination with env... |
+| `cs.DC` | [ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration](http://arxiv.org/abs/2612.47152v1) | The AI-RAN paradigm envisions shared \gpu infrastructure concurrently serving \gls{ran} and \gls{ai} workloads, unlocking new revenue s... |
+| `cs.DC` | [Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems](http://arxiv.org/abs/2612.47113v1) | This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloadin... |
+| `eess.SP` | [VoI-Guaranteed Task Computing for Massive IoT Under Demand and Resource Uncertainties](http://arxiv.org/abs/2612.47058v1) | In large-scale Internet of Things (IoT) deployments, efficiently allocating computing resources to IoT devices, while preserving the in... |
+| `cs.NE` | [ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090](http://arxiv.org/abs/2612.47041v1) | Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consu... |
+| `cs.DC` | [Task-Based double-precision linear algebra on Tenstorrent Blackhole](http://arxiv.org/abs/2612.47031v1) | Accelerators designed for machine learning often have no double-precision (fp64) units. In this paper, we study how to use four Tenstor... |
 
-*Last verified: `2026-12-29 09:40 UTC`*
+*Last verified: `2026-12-30 15:33 UTC`*
