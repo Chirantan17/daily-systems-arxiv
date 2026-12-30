@@ -1,12 +1,12 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-29 09:40 UTC`
+> Automated ArXiv index | Synced: `2026-12-30 09:23 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DB` | [PartBound: Optimizing Shared Partitions for Cardinality Bounds](http://arxiv.org/abs/2612.45119v1) | Degree sequences are widely used in pessimistic cardinality estimation. Sorted degree sequences capture skew but discard key identities... |
-| `cs.DB` | [Missing Value Imputation for Sensor Data Streams on Resource-constrained Devices [Extended Version]](http://arxiv.org/abs/2612.45051v1) | Sensor data streams in the Internet of Things (IoT) often encounter missing values due to factors such as sensor instability and transm... |
-| `cs.DB` | [LeanDB: Verifying Synthesized Query Engines With Lean](http://arxiv.org/abs/2612.44661v1) | Recent work uses LLMs to synthesize query engines for SQL workloads, with substantial speedups over general-purpose query engines like ... |
-| `cs.DB` | [Miqro: Mid-Query Re-Optimization of LLM Semantic Filters over Shared Oracle Labels](http://arxiv.org/abs/2612.43986v1) | A semantic filter returns the documents of a corpus that satisfy a natural-language predicate. Calling a large language model (LLM) on ... |
-| `cs.LG` | [Venice: Universal Spectral Rate-Distortion Quantization Framework for Vector Search](http://arxiv.org/abs/2612.43859v1) | High-dimensional vector embeddings impose severe memory and latency constraints in large-scale maximum inner product search. Vector qua... |
+| `cs.DC` | [Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment](http://arxiv.org/abs/2612.47003v1) | Work on blockchain throughput has mostly targeted execution and consensus, with parallel transaction execution, DAG-based ordering, and... |
+| `cs.DB` | [A Tractable Circuit Map For Join Queries](http://arxiv.org/abs/2612.46474v1) | One of the most fundamental tasks in database theory is evaluating join queries. Since the answer set may be exponentially large, it is... |
+| `cs.DB` | [HotBC: A Data Hotness-Aware Blockchain Storage Mechanism through Off-Chain Offloading](http://arxiv.org/abs/2612.46375v1) | Blockchain provides data security, transparency, and immutability through the synergy of decentralized ledgers, consensus protocols, an... |
+| `cs.DB` | [TS-HotIndex: Time-Series-Aware Predictive Query Indexing for Blockchain Data Retrieval](http://arxiv.org/abs/2612.46232v1) | Blockchain systems provide tamper-evident data management, and their historical data are queried repeatedly for verification, analytics... |
+| `cs.CL` | [How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents](http://arxiv.org/abs/2612.46034v1) | AI agents answer biological questions by querying databases and knowledge graphs, yet how the storage format of that knowledge affects ... |
 
-*Last verified: `2026-12-29 09:40 UTC`*
+*Last verified: `2026-12-30 09:23 UTC`*
