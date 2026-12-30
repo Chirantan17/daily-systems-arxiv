@@ -1,12 +1,12 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-28 23:18 UTC`
+> Automated ArXiv index | Synced: `2026-12-30 20:11 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.OS` | [REFORGE: \underline{Re}thinking KV Management \underline{for} Efficient \underline{Ge}nerative Recommendation Serving](http://arxiv.org/abs/2612.40988v1) | Generative recommendation (GR) has emerged as a promising paradigm for ranking over long user interaction histories, but efficient serv... |
-| `cs.LG` | [How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips](http://arxiv.org/abs/2612.40897v1) | Low-bit LLM quantization faces two confounded obstacles: non-associative floating-point accumulation drifts across batch sizes, paralle... |
-| `cs.AR` | [NDGuard: Detecting and Fixing LLM Inference Nondeterminism on Edge NPUs](http://arxiv.org/abs/2612.40881v1) | On-device language-model agents assume that greedy decoding is deterministic, so the same prompt on the same device should always retur... |
-| `cs.AR` | [A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing](http://arxiv.org/abs/2612.40755v1) | This work presents a 28nm tactile-to-control processor for low-latency reaction with scalable dexterous-hand sensing, supporting vision... |
-| `cs.AR` | [SpectraSim: Characterizing and Modeling Modern GPU Ray-Tracing Architectures](http://arxiv.org/abs/2612.40742v1) | Modern GPUs split ray tracing between programmable shaders and fixed-function traversal hardware, where APIs leave hit-feedback timing ... |
+| `cs.AI` | [PhotonBench: One LLM Call Is Worth a Thousand Simulations in Photonic Design](http://arxiv.org/abs/2612.46612v1) | Asking a language model once can help a design optimiser more than raising its budget from 100 to 1,000 simulations. We show this on Ph... |
+| `cs.AR` | [Shunt: Bit-Level Operand-Aware Power Modeling and Column-Shared Co-Design for GPU Tensor Cores](http://arxiv.org/abs/2612.46610v1) | Under a fixed power limit, operand values alter GPU throughput even at invariant instruction counts and L1 traffic. Counter-based power... |
+| `cs.LG` | [SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs](http://arxiv.org/abs/2612.46551v1) | Deploying small language models (0.8B-8B-A1B) on mobile devices is constrained by LPDDR5 bandwidth, RAM/storage budgets, and uneven CPU... |
+| `eess.SY` | [Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators](http://arxiv.org/abs/2612.46436v1) | The integration of superconducting electrodynamics with electrically tunable two-dimensional materials offers new opportunities for act... |
+| `cs.AR` | [Budgeted Decomposition Search for Care-Aware Multi-Output Window Resynthesis](http://arxiv.org/abs/2612.46300v1) | Conventional logic optimization relies on fast small-window transformations that saturate quickly, leaving broader multi-output sharing... |
 
-*Last verified: `2026-12-28 23:18 UTC`*
+*Last verified: `2026-12-30 20:11 UTC`*
