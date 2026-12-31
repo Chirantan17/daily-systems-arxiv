@@ -1,12 +1,12 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-31 00:11 UTC`
+> Automated ArXiv index | Synced: `2026-12-31 15:44 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.AI` | [PhotonBench: One LLM Call Is Worth a Thousand Simulations in Photonic Design](http://arxiv.org/abs/2612.46612v1) | Asking a language model once can help a design optimiser more than raising its budget from 100 to 1,000 simulations. We show this on Ph... |
-| `cs.AR` | [Shunt: Bit-Level Operand-Aware Power Modeling and Column-Shared Co-Design for GPU Tensor Cores](http://arxiv.org/abs/2612.46610v1) | Under a fixed power limit, operand values alter GPU throughput even at invariant instruction counts and L1 traffic. Counter-based power... |
-| `cs.LG` | [SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs](http://arxiv.org/abs/2612.46551v1) | Deploying small language models (0.8B-8B-A1B) on mobile devices is constrained by LPDDR5 bandwidth, RAM/storage budgets, and uneven CPU... |
-| `eess.SY` | [Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators](http://arxiv.org/abs/2612.46436v1) | The integration of superconducting electrodynamics with electrically tunable two-dimensional materials offers new opportunities for act... |
-| `cs.AR` | [Budgeted Decomposition Search for Care-Aware Multi-Output Window Resynthesis](http://arxiv.org/abs/2612.46300v1) | Conventional logic optimization relies on fast small-window transformations that saturate quickly, leaving broader multi-output sharing... |
+| `cs.LG` | [In-Place Updating of Neural Network Weights in NOR Flash Memory Without Erase Operations](http://arxiv.org/abs/2612.48998v1) | Neural networks deployed on microcontrollers often need to be updated to remain accurate for new users and new classes. However, a prog... |
+| `cs.AR` | [EvolveHLS: Evolving HLS Algorithms with LLMs Across Design Families](http://arxiv.org/abs/2612.48893v1) | A high-level synthesis (HLS) compiler performs allocation, scheduling, and binding with fixed, human-written heuristics. Hyperparameter... |
+| `cs.AR` | [SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference](http://arxiv.org/abs/2612.48608v1) | Dual-system vision-language-action (VLA) policies pair a slow vision-language model (VLM) as System 2 (S2) with a fast action generator... |
+| `cs.NI` | [$μ$Sense: Towards Near-Zero-Power Sensor Networks](http://arxiv.org/abs/2612.48570v1) | The core goal of near-zero-power IoT is to reduce device power consumption to the microwatt level, enabling sensor tags and other gadge... |
+| `cs.AR` | [Ariadne: An Efficient Deadlock-Free Temporal RDA with Local Tags and Interleaved Switching](http://arxiv.org/abs/2612.48541v1) | Reconfigurable dataflow architectures (RDAs) provide an attractive substrate for compute- and control-intensive tasks by tightly coupli... |
 
-*Last verified: `2026-12-31 00:11 UTC`*
+*Last verified: `2026-12-31 15:44 UTC`*
