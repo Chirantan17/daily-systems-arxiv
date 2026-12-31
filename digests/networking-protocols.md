@@ -1,12 +1,12 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-31 00:11 UTC`
+> Automated ArXiv index | Synced: `2026-12-31 20:29 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DC` | [ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration](http://arxiv.org/abs/2612.47152v1) | The AI-RAN paradigm envisions shared \gpu infrastructure concurrently serving \gls{ran} and \gls{ai} workloads, unlocking new revenue s... |
-| `eess.SP` | [ATLAS: Per-Terminal Agentic Uplink Scheduling for LEO Direct-to-Satellite IoT](http://arxiv.org/abs/2612.47128v1) | Energy-efficient uplink access in direct-to-satellite Internet of Things networks depends on satellite visibility, terminal mobility, a... |
-| `cs.IT` | [Information Freshness with Multi-Channel Rateless Codes](http://arxiv.org/abs/2612.47076v1) | We study a time-slotted status update system with a source, a transmitter, $c$ parallel erasure channels, and a receiver. The transmitt... |
-| `eess.SP` | [VoI-Guaranteed Task Computing for Massive IoT Under Demand and Resource Uncertainties](http://arxiv.org/abs/2612.47058v1) | In large-scale Internet of Things (IoT) deployments, efficiently allocating computing resources to IoT devices, while preserving the in... |
-| `cs.NI` | [CRI-CPRT: Collision-Resolution with Cross-Packet Retransmission for Reliable UAV Air-to-Ground Communications over the AERPAW NRDZ Testbed](http://arxiv.org/abs/2612.46918v1) | A UAV climbing from hover to cruise altitude does not just get a better wireless link; it meets a different one, with a different failu... |
+| `cs.AI` | [Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks](http://arxiv.org/abs/2612.49141v1) | Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as e... |
+| `cs.IT` | [Information Freshness With Energy Harvesting and Rateless Coding](http://arxiv.org/abs/2612.49052v1) | We consider a status update system consisting of a source, a sampler, a monitor, and an energy harvesting battery at the sampler. The c... |
+| `cs.NI` | [A Multi-Timescale Study of Throughput, Delay, Losses, and Queuing for OneWeb LEO Communications](http://arxiv.org/abs/2612.49044v1) | LEO communication networks such as Starlink and OneWeb have an unmatched ability to provide global Internet connectivity. While Starlin... |
+| `cs.NI` | [Bilevel Decision-Focused Spectrum Cartography for Robust Power Control in LEO Satellite Networks](http://arxiv.org/abs/2612.48873v1) | Spectrum cartography reconstructs spatial radio-frequency maps from sparse measurements and supports interference-aware resource alloca... |
+| `cs.NI` | [Bounding Observation Reuse in Feedback-Free Air-to-Ground Cooperative Perception](http://arxiv.org/abs/2612.48843v1) | An unmanned aerial vehicle (UAV) may repeatedly detect a car hidden from a ground vehicle. Without feedback, the UAV cannot tell which ... |
 
-*Last verified: `2026-12-31 00:11 UTC`*
+*Last verified: `2026-12-31 20:29 UTC`*
