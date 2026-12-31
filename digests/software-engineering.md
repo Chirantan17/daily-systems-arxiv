@@ -1,12 +1,12 @@
 # Software Engineering & Testing
-> Automated ArXiv index | Synced: `2026-12-29 02:06 UTC`
+> Automated ArXiv index | Synced: `2026-12-31 09:29 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.SE` | [AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models](http://arxiv.org/abs/2612.41927v1) | LLM-based coding agents can now resolve real repository issues, but they are designed around large hosted models. Developers who cannot... |
-| `cs.SE` | [Who Verifies the Agent? Agent Work Recorded as Human Inflates the Measured Effects of Coding-Agent Adoption](http://arxiv.org/abs/2612.41889v1) | Studies of what coding agents change on GitHub depend on knowing which work is human. Excluding bot accounts is not enough: Claude Code... |
-| `cs.SE` | [Agreeing to Disagree: A Case Study of Bug Resolution Misalignments in Minecraft](http://arxiv.org/abs/2612.41781v1) | Not all bugs can or should be fixed, and not all bug fixes are welcomed by users. This is particularly evident in video games, where so... |
-| `cs.CL` | [Solo or Spawn: Do Coding Agents Delegate When It Pays Off?](http://arxiv.org/abs/2612.41716v1) | Coding systems equipped with modern coding harnesses can delegate work to subagents. However, during task execution, developers have li... |
-| `cs.SE` | [Intent Debt Paid, Cognitive Debt Remains: An Empirical Study of Developer Understanding and Intent Traceability in Pre-Coding Review for LLM Coding Agents](http://arxiv.org/abs/2612.41683v1) | Context. Before coding begins, developers can review an agent's account of the task and make implicit requirements explicit. Objective.... |
+| `cs.HC` | [Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1) | AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that pr... |
+| `cs.SE` | [The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of Formally Verified Code](http://arxiv.org/abs/2612.49132v1) | Formal verification gives LLM-generated code something rare: machine-checked evidence that the code satisfies a fixed specification. A ... |
+| `cs.LG` | [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](http://arxiv.org/abs/2612.49125v1) | Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatori... |
+| `cs.SE` | [Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification](http://arxiv.org/abs/2612.49058v1) | Template-generated reasoning benchmarks can state in each question the calculation it expects. We present an executable-reasoning pipel... |
+| `cs.CL` | [Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions](http://arxiv.org/abs/2612.49042v1) | AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question i... |
 
-*Last verified: `2026-12-29 02:06 UTC`*
+*Last verified: `2026-12-31 09:29 UTC`*
