@@ -1,12 +1,12 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-29 20:43 UTC`
+> Automated ArXiv index | Synced: `2026-12-31 00:11 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.NI` | [A Theory of Collective Communications](http://arxiv.org/abs/2612.45381v1) | Collectives are core primitives for constructing distributed systems such as distributed machine learning systems. The importance of co... |
-| `cs.NI` | [Robust Covert Communications in UAV Swarm-Assisted Heterogeneous IoT Networks](http://arxiv.org/abs/2612.45292v1) | Heterogeneous Internet of Things (IoT) networks assisted by unmanned aerial vehicles (UAVs) operate across diverse protocols (e.g., WiF... |
-| `cs.NI` | [Hold-Up and Freshness-for-Access Contracts for Selfish Age-of-Information Relaying](http://arxiv.org/abs/2612.45242v1) | A sensing relay that minimizes its own age of information (AoI) forwards a source's updates only when it pays. A natural payment-free i... |
-| `cs.NI` | [Learning to Orchestrate ISAC Robots for Spatial Digital-Twin Freshness in Smart Factories](http://arxiv.org/abs/2612.44924v1) | Digital twins (DTs) can provide autonomous mobile robots with a shared view of a smart factory beyond their local sensing range, but ma... |
-| `cs.NI` | [Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems](http://arxiv.org/abs/2612.44684v1) | Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are b... |
+| `cs.DC` | [ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration](http://arxiv.org/abs/2612.47152v1) | The AI-RAN paradigm envisions shared \gpu infrastructure concurrently serving \gls{ran} and \gls{ai} workloads, unlocking new revenue s... |
+| `eess.SP` | [ATLAS: Per-Terminal Agentic Uplink Scheduling for LEO Direct-to-Satellite IoT](http://arxiv.org/abs/2612.47128v1) | Energy-efficient uplink access in direct-to-satellite Internet of Things networks depends on satellite visibility, terminal mobility, a... |
+| `cs.IT` | [Information Freshness with Multi-Channel Rateless Codes](http://arxiv.org/abs/2612.47076v1) | We study a time-slotted status update system with a source, a transmitter, $c$ parallel erasure channels, and a receiver. The transmitt... |
+| `eess.SP` | [VoI-Guaranteed Task Computing for Massive IoT Under Demand and Resource Uncertainties](http://arxiv.org/abs/2612.47058v1) | In large-scale Internet of Things (IoT) deployments, efficiently allocating computing resources to IoT devices, while preserving the in... |
+| `cs.NI` | [CRI-CPRT: Collision-Resolution with Cross-Packet Retransmission for Reliable UAV Air-to-Ground Communications over the AERPAW NRDZ Testbed](http://arxiv.org/abs/2612.46918v1) | A UAV climbing from hover to cruise altitude does not just get a better wireless link; it meets a different one, with a different failu... |
 
-*Last verified: `2026-12-29 20:43 UTC`*
+*Last verified: `2026-12-31 00:11 UTC`*
