@@ -1,5 +1,5 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-31 15:44 UTC`
+> Automated ArXiv index | Synced: `2026-12-31 20:29 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.NI` | [$μ$Sense: Towards Near-Zero-Power Sensor Networks](http://arxiv.org/abs/2612.48570v1) | The core goal of near-zero-power IoT is to reduce device power consumption to the microwatt level, enabling sensor tags and other gadge... |
 | `cs.AR` | [Ariadne: An Efficient Deadlock-Free Temporal RDA with Local Tags and Interleaved Switching](http://arxiv.org/abs/2612.48541v1) | Reconfigurable dataflow architectures (RDAs) provide an attractive substrate for compute- and control-intensive tasks by tightly coupli... |
 
-*Last verified: `2026-12-31 15:44 UTC`*
+*Last verified: `2026-12-31 20:29 UTC`*
