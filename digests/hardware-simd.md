@@ -1,5 +1,5 @@
 # Hardware Architecture & Accelerators
-> Automated ArXiv index | Synced: `2026-12-30 15:33 UTC`
+> Automated ArXiv index | Synced: `2026-12-31 00:11 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `eess.SY` | [Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators](http://arxiv.org/abs/2612.46436v1) | The integration of superconducting electrodynamics with electrically tunable two-dimensional materials offers new opportunities for act... |
 | `cs.AR` | [Budgeted Decomposition Search for Care-Aware Multi-Output Window Resynthesis](http://arxiv.org/abs/2612.46300v1) | Conventional logic optimization relies on fast small-window transformations that saturate quickly, leaving broader multi-output sharing... |
 
-*Last verified: `2026-12-30 15:33 UTC`*
+*Last verified: `2026-12-31 00:11 UTC`*
