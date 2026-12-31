@@ -1,12 +1,12 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-29 23:57 UTC`
+> Automated ArXiv index | Synced: `2026-12-31 15:44 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CR` | [Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking](http://arxiv.org/abs/2612.45368v1) | TEE-I/O admits PCIe devices, such as GPUs, into the trust boundary of a confidential virtual machine, and admission rests on device fir... |
-| `cs.CR` | [Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions](http://arxiv.org/abs/2612.45306v1) | LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization con... |
-| `cs.AI` | [EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences](http://arxiv.org/abs/2612.45258v1) | Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's ban... |
-| `cs.CR` | [Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM](http://arxiv.org/abs/2612.45199v1) | Security teams protecting Digital Public Infrastructure in resource-constrained regions, such as much of sub-Saharan Africa, face far m... |
-| `cs.CR` | [What a Compressed Model Reveals About Its Owner's Private Data](http://arxiv.org/abs/2612.45198v1) | Companies that adapt a public model to their business often release a smaller version of it. One way to shrink it, neuron absorption, r... |
+| `cs.CR` | [Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption](http://arxiv.org/abs/2612.49159v1) | Hybrid Homomorphic Encryption (HHE) combines fully homomorphic encryption with a symmetric primitive to reduce client-side overhead in ... |
+| `cs.CC` | [An Optimal Memory Lower Bound for Learning Parity with Noise](http://arxiv.org/abs/2612.49123v1) | In the parity learning problem, an unknown vector $x\in\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $... |
+| `quant-ph` | [A panoramic model of quantum information in spacetime](http://arxiv.org/abs/2612.49012v1) | Standard quantum information theory represents information by quantum states of physical systems. However, for general spacetime region... |
+| `cs.LG` | [How Robust are Diffusion Classifiers to Data Poisoning Attacks?](http://arxiv.org/abs/2612.48958v1) | Diffusion classifiers (DCs) classify based on class-conditional reconstruction errors and have demonstrated promising robustness to tes... |
+| `cs.CR` | [Separating Detection and Dissemination Agents for V2X Misbehavior Alerts Without a Roadside Unit](http://arxiv.org/abs/2612.48833v1) | When no roadside unit is in reach, connected vehicles that detect misbehavior have to warn each other directly over V2V, and each recei... |
 
-*Last verified: `2026-12-29 23:57 UTC`*
+*Last verified: `2026-12-31 15:44 UTC`*
