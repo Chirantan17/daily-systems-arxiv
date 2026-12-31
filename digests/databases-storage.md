@@ -1,12 +1,12 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2026-12-30 20:11 UTC`
+> Automated ArXiv index | Synced: `2026-12-31 23:55 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
+| `cs.CV` | [The Plankton Imaging Format (PIF): A Common Format, Library and Toolkit for Harmonizing Image Data across Instruments and Deployments](http://arxiv.org/abs/2612.49013v1) | To investigate plankton and particle dynamics in terms of species diversity, ecosystem health, and carbon fluxes, a variety of in situ ... |
+| `cs.AI` | [SQLAct: SQL as the Action Space for Web Agents](http://arxiv.org/abs/2612.47759v1) | LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, non... |
+| `cs.DB` | [From Next Steps to Destinations: Anticipating Analytical Interest in Exploratory Data Analysis](http://arxiv.org/abs/2612.47733v1) | Exploratory data analysis (EDA) is rarely aimless. Analysts usually have a goal in mind, even when they do not know exactly what it is.... |
+| `cs.DB` | [Independent Overlap-Aware Sampling on Interval Data](http://arxiv.org/abs/2612.47525v1) | Given a query interval $q$, an overlap reporting query returns all data intervals that intersect $q$. Such queries arise naturally in t... |
 | `cs.DC` | [Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment](http://arxiv.org/abs/2612.47003v1) | Work on blockchain throughput has mostly targeted execution and consensus, with parallel transaction execution, DAG-based ordering, and... |
-| `cs.DB` | [A Tractable Circuit Map For Join Queries](http://arxiv.org/abs/2612.46474v1) | One of the most fundamental tasks in database theory is evaluating join queries. Since the answer set may be exponentially large, it is... |
-| `cs.DB` | [HotBC: A Data Hotness-Aware Blockchain Storage Mechanism through Off-Chain Offloading](http://arxiv.org/abs/2612.46375v1) | Blockchain provides data security, transparency, and immutability through the synergy of decentralized ledgers, consensus protocols, an... |
-| `cs.DB` | [TS-HotIndex: Time-Series-Aware Predictive Query Indexing for Blockchain Data Retrieval](http://arxiv.org/abs/2612.46232v1) | Blockchain systems provide tamper-evident data management, and their historical data are queried repeatedly for verification, analytics... |
-| `cs.CL` | [How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents](http://arxiv.org/abs/2612.46034v1) | AI agents answer biological questions by querying databases and knowledge graphs, yet how the storage format of that knowledge affects ... |
 
-*Last verified: `2026-12-30 20:11 UTC`*
+*Last verified: `2026-12-31 23:55 UTC`*
