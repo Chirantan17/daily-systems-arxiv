@@ -1,5 +1,5 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-31 09:29 UTC`
+> Automated ArXiv index | Synced: `2026-12-31 23:55 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `physics.ao-ph` | [Loocas: a skillful small looped neural network for global weather forecasting](http://arxiv.org/abs/2612.49145v1) | A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models h... |
 | `cs.LG` | [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](http://arxiv.org/abs/2612.49125v1) | Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatori... |
 
-*Last verified: `2026-12-31 09:29 UTC`*
+*Last verified: `2026-12-31 23:55 UTC`*
