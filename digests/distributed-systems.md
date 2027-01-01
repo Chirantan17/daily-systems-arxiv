@@ -1,12 +1,12 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2026-12-30 15:33 UTC`
+> Automated ArXiv index | Synced: `2027-01-01 09:50 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.DC` | [ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration](http://arxiv.org/abs/2612.47152v1) | The AI-RAN paradigm envisions shared \gpu infrastructure concurrently serving \gls{ran} and \gls{ai} workloads, unlocking new revenue s... |
-| `cs.DC` | [Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems](http://arxiv.org/abs/2612.47113v1) | This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloadin... |
-| `eess.SP` | [VoI-Guaranteed Task Computing for Massive IoT Under Demand and Resource Uncertainties](http://arxiv.org/abs/2612.47058v1) | In large-scale Internet of Things (IoT) deployments, efficiently allocating computing resources to IoT devices, while preserving the in... |
-| `cs.NE` | [ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090](http://arxiv.org/abs/2612.47041v1) | Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consu... |
-| `cs.DC` | [Task-Based double-precision linear algebra on Tenstorrent Blackhole](http://arxiv.org/abs/2612.47031v1) | Accelerators designed for machine learning often have no double-precision (fp64) units. In this paper, we study how to use four Tenstor... |
+| `cs.DC` | [Nearly Linear Deterministic Gossiping in Directed Radio Networks](http://arxiv.org/abs/2612.51093v1) | In radio gossiping, each of $n$ stations has a message to deliver to all the others. For strongly connected directed networks of unknow... |
+| `cs.DC` | [Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving](http://arxiv.org/abs/2612.50965v1) | Attention-FFN disaggregation (AFD) serves mixture-of-experts (MoE) models by partitioning attention and feed-forward network (FFN) exec... |
+| `cs.DC` | [Global Connectivity in Implicit Graphs via Independent Local Computations: The Gaussian Moat Problem at Trillion-Prime Scale](http://arxiv.org/abs/2612.50591v1) | In 2004 Tsuchimura used 38 CPUs at 1.4 GHz for about 80 hours to determine how far one could travel from zero among the Gaussian primes... |
+| `cs.DC` | [Paper In, Proof Out: Near-Automatic Verification of Distributed Systems Proofs](http://arxiv.org/abs/2612.50512v1) | Distributed protocols such as consensus underpin critical systems, yet subtle protocol flaws can go undiscovered for years as paper pro... |
+| `cs.LG` | [MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs](http://arxiv.org/abs/2612.50342v1) | Serving trillion-parameter Mixture-of-Experts (MoE) models on unified-memory workstation clusters exposes a sharp bandwidth-versus-prec... |
 
-*Last verified: `2026-12-30 15:33 UTC`*
+*Last verified: `2027-01-01 09:50 UTC`*
