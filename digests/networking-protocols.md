@@ -1,12 +1,12 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2026-12-31 20:29 UTC`
+> Automated ArXiv index | Synced: `2027-01-01 16:02 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.AI` | [Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks](http://arxiv.org/abs/2612.49141v1) | Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as e... |
-| `cs.IT` | [Information Freshness With Energy Harvesting and Rateless Coding](http://arxiv.org/abs/2612.49052v1) | We consider a status update system consisting of a source, a sampler, a monitor, and an energy harvesting battery at the sampler. The c... |
-| `cs.NI` | [A Multi-Timescale Study of Throughput, Delay, Losses, and Queuing for OneWeb LEO Communications](http://arxiv.org/abs/2612.49044v1) | LEO communication networks such as Starlink and OneWeb have an unmatched ability to provide global Internet connectivity. While Starlin... |
-| `cs.NI` | [Bilevel Decision-Focused Spectrum Cartography for Robust Power Control in LEO Satellite Networks](http://arxiv.org/abs/2612.48873v1) | Spectrum cartography reconstructs spatial radio-frequency maps from sparse measurements and supports interference-aware resource alloca... |
-| `cs.NI` | [Bounding Observation Reuse in Feedback-Free Air-to-Ground Cooperative Perception](http://arxiv.org/abs/2612.48843v1) | An unmanned aerial vehicle (UAV) may repeatedly detect a car hidden from a ground vehicle. Without feedback, the UAV cannot tell which ... |
+| `cs.NI` | [Online Protected In-Network Service Routing with Dedicated and Shared Backup](http://arxiv.org/abs/2612.50384v1) | In-network services consume both communication and computing resources, and failure protection intensifies competition for capacity bet... |
+| `eess.SP` | [JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models](http://arxiv.org/abs/2612.50227v1) | Continuous user equipment (UE) tracking is required by many location-based services in 5G and 6G networks, but transmitting the positio... |
+| `cs.NI` | [Frozen LLMs Meet Radio: Unifying Signal Cognition and Wireless Sensing](http://arxiv.org/abs/2612.49949v1) | Integrating the Radio Frequency (RF) modality into Large Language Models (LLMs) is promising for unified electromagnetic awareness, but... |
+| `cs.NI` | [$μ$Mic: Scalable Distributed Audio Streaming with Concurrent Backscatter](http://arxiv.org/abs/2612.49693v1) | Centralized microphone arrays capture an entire room from one installation, but their performance remains coupled to source-array dista... |
+| `cs.CR` | [SpaceNASim: Contact-Aware Penetration-Testing Simulation for Satellite-Ground Systems](http://arxiv.org/abs/2612.49646v1) | Cyber attack paths in satellite-ground systems are constrained by orbital contact, yet network penetration-testing simulators commonly ... |
 
-*Last verified: `2026-12-31 20:29 UTC`*
+*Last verified: `2027-01-01 16:02 UTC`*
