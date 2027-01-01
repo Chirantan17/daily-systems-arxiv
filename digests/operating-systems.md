@@ -1,12 +1,12 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2026-12-31 20:29 UTC`
+> Automated ArXiv index | Synced: `2027-01-01 20:48 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.LG` | [In-Place Updating of Neural Network Weights in NOR Flash Memory Without Erase Operations](http://arxiv.org/abs/2612.48998v1) | Neural networks deployed on microcontrollers often need to be updated to remain accurate for new users and new classes. However, a prog... |
-| `cs.AR` | [EvolveHLS: Evolving HLS Algorithms with LLMs Across Design Families](http://arxiv.org/abs/2612.48893v1) | A high-level synthesis (HLS) compiler performs allocation, scheduling, and binding with fixed, human-written heuristics. Hyperparameter... |
-| `cs.AR` | [SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference](http://arxiv.org/abs/2612.48608v1) | Dual-system vision-language-action (VLA) policies pair a slow vision-language model (VLM) as System 2 (S2) with a fast action generator... |
-| `cs.NI` | [$μ$Sense: Towards Near-Zero-Power Sensor Networks](http://arxiv.org/abs/2612.48570v1) | The core goal of near-zero-power IoT is to reduce device power consumption to the microwatt level, enabling sensor tags and other gadge... |
-| `cs.AR` | [Ariadne: An Efficient Deadlock-Free Temporal RDA with Local Tags and Interleaved Switching](http://arxiv.org/abs/2612.48541v1) | Reconfigurable dataflow architectures (RDAs) provide an attractive substrate for compute- and control-intensive tasks by tightly coupli... |
+| `cs.AR` | [Zhima Lake: A Configurable Out-of-Order LoongArch Processor Family with SMT for FPGAs](http://arxiv.org/abs/2612.51023v1) | An FPGA prototype lets researchers measure the hardware cost of a microarchitectural change alongside its effect on program execution. ... |
+| `cs.AR` | [Low-Power GELU-Induced Dynamic Precision for Feed-Forward Networks in Transformers](http://arxiv.org/abs/2612.50566v1) | Feed-forward networks (FFNs) consume a massive portion of the computation and memory budget in modern Transformers, yet dynamic mixed-p... |
+| `cs.AR` | [A 60.6 mW 0.386 mm^2 Automatic Speech Recognition Accelerator with K/V Local Token Merging and Phase-Aware Scheduling](http://arxiv.org/abs/2612.50550v1) | Transformer-based models have revolutionized Automatic Speech Recognition (ASR) with high accuracy, but their deployment on edge device... |
+| `cs.AR` | [DRAMA++: Reverse-Engineering Asymmetric and Hierarchical DRAM Address Mappings](http://arxiv.org/abs/2612.50466v1) | Accurate DRAM address mappings are essential for microarchitectural security and performance isolation research. However, classical tim... |
+| `cs.LG` | [MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs](http://arxiv.org/abs/2612.50342v1) | Serving trillion-parameter Mixture-of-Experts (MoE) models on unified-memory workstation clusters exposes a sharp bandwidth-versus-prec... |
 
-*Last verified: `2026-12-31 20:29 UTC`*
+*Last verified: `2027-01-01 20:48 UTC`*
