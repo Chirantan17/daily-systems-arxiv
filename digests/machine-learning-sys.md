@@ -1,12 +1,12 @@
 # ML Systems & Optimization
-> Automated ArXiv index | Synced: `2026-12-31 23:55 UTC`
+> Automated ArXiv index | Synced: `2027-01-01 20:48 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
+| `cs.DC` | [Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving](http://arxiv.org/abs/2612.50965v1) | Attention-FFN disaggregation (AFD) serves mixture-of-experts (MoE) models by partitioning attention and feed-forward network (FFN) exec... |
+| `cs.LG` | [MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs](http://arxiv.org/abs/2612.50342v1) | Serving trillion-parameter Mixture-of-Experts (MoE) models on unified-memory workstation clusters exposes a sharp bandwidth-versus-prec... |
+| `cs.DC` | [AgentBridge: Efficient State Synchronization in Cloud-Edge Agent Systems](http://arxiv.org/abs/2612.50305v1) | Cloud-edge agent systems rely on information exchange to coordinate task execution. However, existing approaches often fail to provide ... |
+| `cs.SE` | [Beyond the Kernel: An Empirical Study of Sliding-Window Attention Defects in LLM Inference Engines](http://arxiv.org/abs/2612.49167v1) | Sliding-window attention and attention sinks have become standard in open-weight language models, and every major inference engine has ... |
 | `cs.LG` | [AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads](http://arxiv.org/abs/2612.48724v1) | Recent artificial intelligence regulations increasingly set legal obligations on governance-relevant properties of machine learning wor... |
-| `cs.AI` | [Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System](http://arxiv.org/abs/2612.48596v1) | Agents now run long tasks in turns, one LLM reply after another, and every turn adds frontier-model tokens to the cost of a task. The f... |
-| `cs.LG` | [WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention](http://arxiv.org/abs/2612.48034v1) | Quantizing the key-value (KV) cache to 4 bits substantially reduces memory traffic during large language model decoding. However, the r... |
-| `cs.LO` | [Mechanized Verification of Byzantine-Resilient Gradient Aggregation in Federated Learning](http://arxiv.org/abs/2612.46395v1) | Byzantine-robust aggregation rules such as Krum, the geometric median, the coordinatewise trimmed mean, Bulyan and centered clipping ar... |
-| `cs.LG` | [Privacy Leakage Before Exact Recovery: Spatiotemporal Mutual Information Bounds for Decentralized Federated Learning](http://arxiv.org/abs/2612.45970v1) | Decentralized federated learning (DFL) removes the server but does not remove privacy leakage; it redistributes leakage over the commun... |
 
-*Last verified: `2026-12-31 23:55 UTC`*
+*Last verified: `2027-01-01 20:48 UTC`*
