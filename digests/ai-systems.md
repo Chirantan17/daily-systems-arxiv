@@ -1,12 +1,12 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2026-12-31 23:55 UTC`
+> Automated ArXiv index | Synced: `2027-01-01 09:50 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `q-bio.NC` | [In-context calibration enables universal motor decoding across individuals, tasks and species](http://arxiv.org/abs/2612.49156v1) | Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across indiv... |
-| `cs.CV` | [Weight-Space 3D Object Localization on Real-World NeRFs](http://arxiv.org/abs/2612.49149v1) | We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because i... |
-| `cs.LG` | [Steering and certified editing with nearest prototypes](http://arxiv.org/abs/2612.49148v1) | Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a ... |
-| `physics.ao-ph` | [Loocas: a skillful small looped neural network for global weather forecasting](http://arxiv.org/abs/2612.49145v1) | A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models h... |
-| `cs.LG` | [FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs](http://arxiv.org/abs/2612.49125v1) | Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatori... |
+| `stat.ML` | [High-dimensional Bayesian Inversion with Black-box Simulators](http://arxiv.org/abs/2612.51164v1) | Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking c... |
+| `cond-mat.str-el` | [Supervised extrapolation of quantum many-body eigenstates with neural networks](http://arxiv.org/abs/2612.51148v1) | Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hami... |
+| `cs.LG` | [Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning](http://arxiv.org/abs/2612.51130v1) | Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alon... |
+| `cs.CV` | [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](http://arxiv.org/abs/2612.51122v1) | World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: ... |
+| `cs.CL` | [Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning](http://arxiv.org/abs/2612.51117v1) | State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model ... |
 
-*Last verified: `2026-12-31 23:55 UTC`*
+*Last verified: `2027-01-01 09:50 UTC`*
