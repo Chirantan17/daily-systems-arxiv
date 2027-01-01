@@ -1,12 +1,12 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2026-12-31 15:44 UTC`
+> Automated ArXiv index | Synced: `2027-01-01 16:02 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.CR` | [Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption](http://arxiv.org/abs/2612.49159v1) | Hybrid Homomorphic Encryption (HHE) combines fully homomorphic encryption with a symmetric primitive to reduce client-side overhead in ... |
-| `cs.CC` | [An Optimal Memory Lower Bound for Learning Parity with Noise](http://arxiv.org/abs/2612.49123v1) | In the parity learning problem, an unknown vector $x\in\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $... |
-| `quant-ph` | [A panoramic model of quantum information in spacetime](http://arxiv.org/abs/2612.49012v1) | Standard quantum information theory represents information by quantum states of physical systems. However, for general spacetime region... |
-| `cs.LG` | [How Robust are Diffusion Classifiers to Data Poisoning Attacks?](http://arxiv.org/abs/2612.48958v1) | Diffusion classifiers (DCs) classify based on class-conditional reconstruction errors and have demonstrated promising robustness to tes... |
-| `cs.CR` | [Separating Detection and Dissemination Agents for V2X Misbehavior Alerts Without a Roadside Unit](http://arxiv.org/abs/2612.48833v1) | When no roadside unit is in reach, connected vehicles that detect misbehavior have to warn each other directly over V2V, and each recei... |
+| `quant-ph` | [A Zero-Sum Characterization of Conference Key Distillation from Stabilizer Codes](http://arxiv.org/abs/2612.51143v1) | We connect conference key distillation from stabilizer codes to zero-sum combinatorics, resolving two conjectures of Makuta, Kuzaka, an... |
+| `cs.LG` | [ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks](http://arxiv.org/abs/2612.51060v1) | The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, ... |
+| `cs.CR` | [Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives](http://arxiv.org/abs/2612.50997v1) | When a language model emits a tool call, its arguments travel as JSON text and are decoded more than once: by the agent framework on th... |
+| `cs.CR` | [Semantic and Provenance-Aware Selection of Incident Response Playbooks through Attack-Graph-Based Repository Enrichment](http://arxiv.org/abs/2612.50988v1) | Security Orchestration, Automation, and Response (SOAR) platforms increasingly rely on machine-readable incident response playbooks. Ho... |
+| `cs.CR` | [An Integrated Framework for Quantum-Risk Assessment and Automated Migration of Cryptographic Code](http://arxiv.org/abs/2612.50982v1) | Fault-tolerant quantum computers could threaten public-key cryptography based on integer factorisation and discrete logarithms. Grover'... |
 
-*Last verified: `2026-12-31 15:44 UTC`*
+*Last verified: `2027-01-01 16:02 UTC`*
