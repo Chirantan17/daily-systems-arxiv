@@ -1,5 +1,5 @@
 # Databases & Data Systems
-> Automated ArXiv index | Synced: `2027-01-01 16:02 UTC`
+> Automated ArXiv index | Synced: `2027-01-02 18:54 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DB` | [STLQ++: Efficient Index Construction and Search with Topological Linkage Vector Quantization](http://arxiv.org/abs/2612.50427v1) | Multi-codebook quantization (MCQ) is widely used for approximate nearest neighbor search, enabling compact storage and fast asymmetric ... |
 | `cs.DB` | [ENDOR: The Battle of Declarative Recall in Vector Search](http://arxiv.org/abs/2612.50371v1) | Approximate Nearest Neighbor Search (ANNS) trades result quality for search time through static hyperparameters, such as efSearch for k... |
 
-*Last verified: `2027-01-01 16:02 UTC`*
+*Last verified: `2027-01-02 18:54 UTC`*
