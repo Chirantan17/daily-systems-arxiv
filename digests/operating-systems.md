@@ -1,5 +1,5 @@
 # Operating Systems & Architecture
-> Automated ArXiv index | Synced: `2027-01-01 20:48 UTC`
+> Automated ArXiv index | Synced: `2027-01-02 00:18 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.AR` | [DRAMA++: Reverse-Engineering Asymmetric and Hierarchical DRAM Address Mappings](http://arxiv.org/abs/2612.50466v1) | Accurate DRAM address mappings are essential for microarchitectural security and performance isolation research. However, classical tim... |
 | `cs.LG` | [MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs](http://arxiv.org/abs/2612.50342v1) | Serving trillion-parameter Mixture-of-Experts (MoE) models on unified-memory workstation clusters exposes a sharp bandwidth-versus-prec... |
 
-*Last verified: `2027-01-01 20:48 UTC`*
+*Last verified: `2027-01-02 00:18 UTC`*
