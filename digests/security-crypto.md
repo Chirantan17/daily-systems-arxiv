@@ -1,5 +1,5 @@
 # Cryptography & Systems Security
-> Automated ArXiv index | Synced: `2027-01-01 16:02 UTC`
+> Automated ArXiv index | Synced: `2027-01-02 14:48 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.CR` | [Semantic and Provenance-Aware Selection of Incident Response Playbooks through Attack-Graph-Based Repository Enrichment](http://arxiv.org/abs/2612.50988v1) | Security Orchestration, Automation, and Response (SOAR) platforms increasingly rely on machine-readable incident response playbooks. Ho... |
 | `cs.CR` | [An Integrated Framework for Quantum-Risk Assessment and Automated Migration of Cryptographic Code](http://arxiv.org/abs/2612.50982v1) | Fault-tolerant quantum computers could threaten public-key cryptography based on integer factorisation and discrete logarithms. Grover'... |
 
-*Last verified: `2027-01-01 16:02 UTC`*
+*Last verified: `2027-01-02 14:48 UTC`*
