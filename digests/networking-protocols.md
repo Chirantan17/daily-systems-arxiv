@@ -1,5 +1,5 @@
 # Computer Networks & Protocols
-> Automated ArXiv index | Synced: `2027-01-01 20:48 UTC`
+> Automated ArXiv index | Synced: `2027-01-02 14:48 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.NI` | [$μ$Mic: Scalable Distributed Audio Streaming with Concurrent Backscatter](http://arxiv.org/abs/2612.49693v1) | Centralized microphone arrays capture an entire room from one installation, but their performance remains coupled to source-array dista... |
 | `cs.CR` | [SpaceNASim: Contact-Aware Penetration-Testing Simulation for Satellite-Ground Systems](http://arxiv.org/abs/2612.49646v1) | Cyber attack paths in satellite-ground systems are constrained by orbital contact, yet network penetration-testing simulators commonly ... |
 
-*Last verified: `2027-01-01 20:48 UTC`*
+*Last verified: `2027-01-02 14:48 UTC`*
