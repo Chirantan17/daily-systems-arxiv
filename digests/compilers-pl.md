@@ -1,5 +1,5 @@
 # Compilers & Programming Languages
-> Automated ArXiv index | Synced: `2027-01-01 09:50 UTC`
+> Automated ArXiv index | Synced: `2027-01-02 18:55 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.PL` | [Compositional Semantics and Verified Compilation for Finite-Buffer Dynamic Dataflow Hardware](http://arxiv.org/abs/2612.48525v1) | Accelerators from dynamically scheduled high-level synthesis (HLS) and dataflow arrays execute control- and memory-intensive code effic... |
 | `cs.AR` | [SwizzleFFT: Reusable HLS Memory-Partitioning Library for Butterfly Transforms with Linear Layouts](http://arxiv.org/abs/2612.48024v1) | Butterfly transforms share regular operand-access patterns across signal processing, machine learning, and cryptography. In high-level ... |
 
-*Last verified: `2027-01-01 09:50 UTC`*
+*Last verified: `2027-01-02 18:55 UTC`*
