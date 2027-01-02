@@ -1,5 +1,5 @@
 # Distributed & Cluster Computing
-> Automated ArXiv index | Synced: `2027-01-01 09:50 UTC`
+> Automated ArXiv index | Synced: `2027-01-02 00:17 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.DC` | [Paper In, Proof Out: Near-Automatic Verification of Distributed Systems Proofs](http://arxiv.org/abs/2612.50512v1) | Distributed protocols such as consensus underpin critical systems, yet subtle protocol flaws can go undiscovered for years as paper pro... |
 | `cs.LG` | [MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs](http://arxiv.org/abs/2612.50342v1) | Serving trillion-parameter Mixture-of-Experts (MoE) models on unified-memory workstation clusters exposes a sharp bandwidth-versus-prec... |
 
-*Last verified: `2027-01-01 09:50 UTC`*
+*Last verified: `2027-01-02 00:17 UTC`*
