@@ -1,12 +1,12 @@
 # Hardware Architecture & Accelerators
-> Automated ArXiv index | Synced: `2026-12-31 00:11 UTC`
+> Automated ArXiv index | Synced: `2027-01-02 09:13 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
-| `cs.AI` | [PhotonBench: One LLM Call Is Worth a Thousand Simulations in Photonic Design](http://arxiv.org/abs/2612.46612v1) | Asking a language model once can help a design optimiser more than raising its budget from 100 to 1,000 simulations. We show this on Ph... |
-| `cs.AR` | [Shunt: Bit-Level Operand-Aware Power Modeling and Column-Shared Co-Design for GPU Tensor Cores](http://arxiv.org/abs/2612.46610v1) | Under a fixed power limit, operand values alter GPU throughput even at invariant instruction counts and L1 traffic. Counter-based power... |
-| `cs.LG` | [SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs](http://arxiv.org/abs/2612.46551v1) | Deploying small language models (0.8B-8B-A1B) on mobile devices is constrained by LPDDR5 bandwidth, RAM/storage budgets, and uneven CPU... |
-| `eess.SY` | [Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators](http://arxiv.org/abs/2612.46436v1) | The integration of superconducting electrodynamics with electrically tunable two-dimensional materials offers new opportunities for act... |
-| `cs.AR` | [Budgeted Decomposition Search for Care-Aware Multi-Output Window Resynthesis](http://arxiv.org/abs/2612.46300v1) | Conventional logic optimization relies on fast small-window transformations that saturate quickly, leaving broader multi-output sharing... |
+| `cs.AR` | [Zhima Lake: A Configurable Out-of-Order LoongArch Processor Family with SMT for FPGAs](http://arxiv.org/abs/2612.51023v1) | An FPGA prototype lets researchers measure the hardware cost of a microarchitectural change alongside its effect on program execution. ... |
+| `cs.AR` | [Low-Power GELU-Induced Dynamic Precision for Feed-Forward Networks in Transformers](http://arxiv.org/abs/2612.50566v1) | Feed-forward networks (FFNs) consume a massive portion of the computation and memory budget in modern Transformers, yet dynamic mixed-p... |
+| `cs.AR` | [A 60.6 mW 0.386 mm^2 Automatic Speech Recognition Accelerator with K/V Local Token Merging and Phase-Aware Scheduling](http://arxiv.org/abs/2612.50550v1) | Transformer-based models have revolutionized Automatic Speech Recognition (ASR) with high accuracy, but their deployment on edge device... |
+| `cs.AR` | [DRAMA++: Reverse-Engineering Asymmetric and Hierarchical DRAM Address Mappings](http://arxiv.org/abs/2612.50466v1) | Accurate DRAM address mappings are essential for microarchitectural security and performance isolation research. However, classical tim... |
+| `cs.LG` | [MXFP4-BP211: Zero-Overhead Progressive Bit-Plane Decomposition for Per-Request Precision Scaling on Unified-Memory Blackwell MoEs](http://arxiv.org/abs/2612.50342v1) | Serving trillion-parameter Mixture-of-Experts (MoE) models on unified-memory workstation clusters exposes a sharp bandwidth-versus-prec... |
 
-*Last verified: `2026-12-31 00:11 UTC`*
+*Last verified: `2027-01-02 09:13 UTC`*
