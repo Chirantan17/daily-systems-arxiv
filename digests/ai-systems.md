@@ -1,5 +1,5 @@
 # Edge AI & Vector Retrieval
-> Automated ArXiv index | Synced: `2027-01-01 09:50 UTC`
+> Automated ArXiv index | Synced: `2027-01-02 14:47 UTC`
 
 | Category | Paper Title | Abstract Preview |
 | :--- | :--- | :--- |
@@ -9,4 +9,4 @@
 | `cs.CV` | [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](http://arxiv.org/abs/2612.51122v1) | World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: ... |
 | `cs.CL` | [Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning](http://arxiv.org/abs/2612.51117v1) | State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model ... |
 
-*Last verified: `2027-01-01 09:50 UTC`*
+*Last verified: `2027-01-02 14:47 UTC`*
